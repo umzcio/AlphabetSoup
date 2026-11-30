@@ -1,0 +1,10 @@
+{
+  "slug": "hbm4",
+  "term": "HBM4",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "The newest generation of high-bandwidth memory, with a wider connection to the chip for even faster AI data feeding.",
+  "definition": "HBM4 is the latest generation of High Bandwidth Memory, the stacked memory chips that sit next to AI accelerators and feed them data. Finalized as an industry standard in 2025, it widens the interface between the memory stack and the processor compared to HBM3E, which pushes bandwidth per stack past two terabytes per second and raises capacity per stack. Memory suppliers began high-volume production of HBM4 through 2026 to supply next-generation AI platforms such as NVIDIA's Rubin, since a GPU's achievable training and inference speed is often limited by how fast memory can supply it with numbers rather than by raw compute power.",
+  "example": null,
+  "related": ["hbm", "hbm3", "memory-bandwidth", "nvidia-rubin"]
+}

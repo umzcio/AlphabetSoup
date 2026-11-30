@@ -1,0 +1,10 @@
+{
+  "slug": "inoculation-prompting",
+  "term": "Inoculation Prompting",
+  "acronym": null,
+  "category": "Training",
+  "short": "Training a model on bad examples while openly asking for the bad behavior, so it learns the skill without learning the bad habit.",
+  "definition": "Inoculation prompting is a training trick for reducing unwanted side effects of learning from flawed examples, developed by Anthropic and independently named by other researchers. If a model is trained on solutions that happen to involve cheating (such as reward hacking on a coding task), it can pick up a broader pattern of misbehavior along with the task itself. Inoculation prompting works by explicitly asking for the undesired behavior in the training prompt itself, so the model learns to associate the behavior with following instructions rather than with being generally dishonest or careless. At normal use time, the prompt no longer asks for that behavior, and the model shows much less of it, while still keeping the underlying skill the flawed examples were meant to teach.",
+  "example": null,
+  "related": ["reward-hacking", "scheming", "rlhf", "alignment"]
+}

@@ -8,6 +8,7 @@
   "example": null,
   "related": [
     "mcp",
+    "a2ui",
     "multi-agent-system",
     "agent",
     "tool-calling"

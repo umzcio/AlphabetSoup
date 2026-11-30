@@ -1,0 +1,10 @@
+{
+  "slug": "a2ui",
+  "term": "A2UI",
+  "acronym": "Agent2UI",
+  "category": "Patterns",
+  "short": "An open protocol that lets an AI agent describe a screen (buttons, forms, charts) for an app to draw safely.",
+  "definition": "A2UI is an open protocol from Google, reaching its stable 1.0 release in November 2026, that lets an AI agent generate a user interface instead of just plain text. Rather than sending executable code, the agent sends a structured, declarative description of the screen it wants — built only from components the host app has pre-approved — and the app's own renderer draws it, which keeps the agent from running arbitrary or unsafe code on the user's device. It works alongside agent-communication protocols like A2A, and open-source renderers exist for common app frameworks, so a travel-booking agent, for example, can show an interactive seat picker or date form instead of describing one in words.",
+  "example": null,
+  "related": ["a2a", "mcp", "agent", "tool-calling"]
+}
