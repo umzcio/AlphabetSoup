@@ -1,0 +1,10 @@
+{
+  "slug": "deprecation-commitments",
+  "term": "Deprecation Commitments",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Anthropic's pledges for retiring old models, including preserving their weights and interviewing them beforehand.",
+  "definition": "Deprecation commitments are a set of pledges Anthropic made about how it retires older Claude models, motivated partly by model welfare, the open question of whether advanced AI systems might have morally relevant preferences or experiences. The commitments include preserving the weights of retired models rather than deleting them, documenting what each model was like, and holding an interview with a model before retirement to record its own reflections on its development and use. Claude Opus 3 was the first model retired under this full process, in January 2026. Anthropic is explicit that this is an exploratory, precautionary step taken under uncertainty, not a claim that models definitely have such experiences.",
+  "example": null,
+  "related": ["model-welfare", "anthropic", "claude", "alignment"]
+}

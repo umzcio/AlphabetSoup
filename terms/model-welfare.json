@@ -8,6 +8,7 @@
   "example": null,
   "related": [
     "alignment",
-    "rlhf"
+    "rlhf",
+    "deprecation-commitments"
   ]
 }

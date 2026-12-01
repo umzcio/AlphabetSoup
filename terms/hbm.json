@@ -8,6 +8,7 @@
   "example": null,
   "related": [
     "hbm3",
+    "hbm4",
     "memory-bandwidth",
     "gpu",
     "h100"

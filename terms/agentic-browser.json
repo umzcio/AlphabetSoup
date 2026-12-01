@@ -1,0 +1,10 @@
+{
+  "slug": "agentic-browser",
+  "term": "Agentic Browser",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "A web browser with a built-in AI agent that can click, fill forms, and complete tasks across sites for you.",
+  "definition": "An agentic browser is a web browser built around an AI agent that can act on pages on a user's behalf — clicking buttons, filling out forms, comparing options across tabs, and completing multi-step tasks like booking or shopping — rather than just displaying pages for a human to operate. Examples include Perplexity's Comet, OpenAI's ChatGPT Atlas, and The Browser Company's Dia. Because the agent can take real actions using a person's logged-in sessions, agentic browsers raise the same prompt-injection and oversight concerns as other autonomous agents: a malicious or booby-trapped webpage can try to feed the agent hidden instructions that look like normal page content.",
+  "example": null,
+  "related": ["agent", "computer-use", "prompt-injection", "indirect-prompt-injection"]
+}
