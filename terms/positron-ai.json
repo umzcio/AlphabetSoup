@@ -1,0 +1,10 @@
+{
+  "slug": "positron-ai",
+  "term": "Positron AI",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "An AI hardware startup building inference chips designed to hold huge amounts of memory per chip.",
+  "definition": "Positron AI is an AI hardware startup, founded by former Groq and Lambda engineers, that designs chips built only to run already-trained models (inference), not to train them. Its pitch against NVIDIA centers on memory: by packing much more memory onto and around each chip than a typical GPU, Positron's hardware can keep a bigger model's weights close at hand, which it says lowers cost and power use per answer generated for large models. Its first system, Atlas, is already shipping; a more advanced chip, Asimov, is in development. The company has raised large funding rounds as demand grows for cheaper ways to run AI models at scale.",
+  "example": null,
+  "related": ["asic", "nvidia", "inference", "accelerator", "groq"]
+}
