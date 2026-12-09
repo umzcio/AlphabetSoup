@@ -1,0 +1,10 @@
+{
+  "slug": "etched",
+  "term": "Etched",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "An AI hardware startup building a chip, Sohu, that only runs transformer models but runs them very fast.",
+  "definition": "Etched is an AI hardware startup that took a narrower bet than most chipmakers: instead of a flexible, general-purpose chip, it designed Sohu to run one family of model architecture, the transformer, which underlies almost all of today's large language models. By hard-wiring the chip around that one job, Etched aims to run transformer models much faster and cheaper than general-purpose GPUs, at the cost of being unable to run other kinds of AI models at all. The company has raised large rounds of funding and signed sizable sales contracts as cloud providers and AI labs look for alternatives to NVIDIA for running (not training) trained models at scale.",
+  "example": null,
+  "related": ["asic", "nvidia", "inference", "accelerator", "groq"]
+}
