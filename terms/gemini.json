@@ -11,6 +11,7 @@
     "gemini-flash",
     "gemini-ultra",
     "multimodal-model",
-    "tpu"
+    "tpu",
+    "nano-banana"
   ]
 }

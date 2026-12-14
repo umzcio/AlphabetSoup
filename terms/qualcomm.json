@@ -1,0 +1,16 @@
+{
+  "slug": "qualcomm",
+  "term": "Qualcomm",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A mobile-chip company that entered the AI data-center market with its AI200 and AI250 accelerators.",
+  "definition": "Qualcomm is a chipmaker long known for mobile phone processors that, in late 2025, entered the AI data-center hardware market long dominated by NVIDIA and AMD. Its AI200 and AI250 accelerator cards are built around Qualcomm's Hexagon NPUs (chips specialized for AI workloads) and are aimed at running already-trained models efficiently (inference) rather than training them from scratch. The AI250 in particular uses a near-memory computing design meant to move data to and from memory much faster, which matters because feeding data fast enough is often a bigger bottleneck than raw computing power. Qualcomm sells the chips both as standalone cards and as part of full liquid-cooled server racks, and has said it plans to release new data-center hardware yearly.",
+  "example": null,
+  "related": [
+    "npu",
+    "accelerator",
+    "inference",
+    "nvidia",
+    "amd"
+  ]
+}

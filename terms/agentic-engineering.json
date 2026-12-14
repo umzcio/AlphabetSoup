@@ -1,0 +1,16 @@
+{
+  "slug": "agentic-engineering",
+  "term": "Agentic Engineering",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "Directing AI coding agents to plan, write, test, and fix whole pieces of software, with a person reviewing the results.",
+  "definition": "Agentic engineering is a way of building software where a person sets goals, breaks down the work, and reviews results while one or more AI coding agents handle the planning, writing, testing, and debugging of real, multi-step tasks. It is often described as the successor to vibe coding: instead of casually steering an assistant line by line, the engineer manages agents the way a lead manages a team, focusing on judgment, architecture, and verification rather than typing every change. The term was popularized by AI researcher Andrej Karpathy, who coined 'vibe coding' and later argued the field needed a more deliberate name for this more structured, professional practice.",
+  "example": null,
+  "related": [
+    "vibe-coding",
+    "agentic-coding",
+    "agent",
+    "spec-driven-development",
+    "claude-code"
+  ]
+}
