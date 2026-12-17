@@ -1,0 +1,15 @@
+{
+  "slug": "spec-driven-development",
+  "term": "Spec-Driven Development",
+  "acronym": "SDD",
+  "category": "Patterns",
+  "short": "Writing a clear, detailed spec of what software should do before an AI agent writes any code.",
+  "definition": "Spec-driven development is a practice for working with AI coding agents where a person first writes a structured specification describing what the software should do, how it should behave, and what counts as done, before the agent writes any code. The spec becomes the shared source of truth: the agent plans and implements against it, and the human reviews and refines the spec rather than reviewing code line by line. Proponents argue this scales better than casual, conversational coding as AI agents take on larger, more independent chunks of a project, since a clear spec catches misunderstandings early and gives the agent something concrete to check its own work against.",
+  "example": null,
+  "related": [
+    "agentic-engineering",
+    "vibe-coding",
+    "agent",
+    "code-generation"
+  ]
+}

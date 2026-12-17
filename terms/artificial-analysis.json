@@ -1,0 +1,15 @@
+{
+  "slug": "artificial-analysis",
+  "term": "Artificial Analysis",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "An independent site that benchmarks AI models on intelligence, speed, and price so people can compare them.",
+  "definition": "Artificial Analysis is an independent organization that runs its own tests across many AI models from different companies and publishes the results on a public leaderboard. Its best-known output is the Artificial Analysis Intelligence Index, a single score that blends results from several separate benchmarks (covering things like reasoning, coding, and general knowledge) so models can be ranked and compared at a glance. Because model makers' own benchmark claims can be selective, third-party trackers like this are widely cited in AI journalism and by buyers trying to weigh a model's capability against its speed and cost.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "leaderboard",
+    "evaluation",
+    "frontier-model"
+  ]
+}
