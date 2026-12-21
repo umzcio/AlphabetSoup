@@ -1,0 +1,17 @@
+{
+  "slug": "amazon-ergo",
+  "term": "Amazon Ergo",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Amazon's first in-house open-weight AI model, a huge model built mainly for coding and other AI-agent work.",
+  "definition": "Amazon Ergo is Amazon's first large language model built fully in-house and released with open weights, meaning anyone can download and run it. Announced in December 2026, it uses a mixture-of-experts design with 1.1 trillion parameters in total but activates only a small slice of them for any given request, which keeps it affordable to run despite its size. Amazon built Ergo mainly for agentic work such as coding assistants and automated business tasks, and it is available through AWS Bedrock and, for those with the hardware to run it, as a free download. Its release marked Amazon joining Chinese labs and Meta in offering a frontier-scale open-weight model, rather than keeping its best models closed.",
+  "example": null,
+  "related": [
+    "amazon",
+    "amazon-web-services",
+    "open-weights",
+    "moe",
+    "agentic-ai",
+    "trainium"
+  ]
+}

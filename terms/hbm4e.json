@@ -1,0 +1,15 @@
+{
+  "slug": "hbm4e",
+  "term": "HBM4E",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "An enhanced version of HBM4 memory, with higher speed and capacity, sampling in late 2026 for next-generation AI chips.",
+  "definition": "HBM4E is a faster, higher-capacity update to HBM4, the stacked memory that sits next to AI accelerator chips and feeds them data. Memory makers SK hynix and Samsung both began shipping sample stacks in 2026, pushing per-pin speeds higher and stacking more memory layers to raise both bandwidth and total capacity per stack compared with HBM4. It is expected to supply next-generation AI accelerators such as NVIDIA's Rubin Ultra and AMD's upcoming Instinct chips, continuing the pattern where each new HBM generation removes a bottleneck that would otherwise leave an accelerator's compute cores waiting for data.",
+  "example": null,
+  "related": [
+    "hbm4",
+    "hbm3",
+    "memory-bandwidth",
+    "nvidia-rubin"
+  ]
+}

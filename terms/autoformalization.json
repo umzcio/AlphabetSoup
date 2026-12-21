@@ -1,0 +1,15 @@
+{
+  "slug": "autoformalization",
+  "term": "Autoformalization",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "Using AI to turn an informal math statement or proof into a precise form that a computer can automatically check.",
+  "definition": "Autoformalization is the process of translating ordinary mathematical writing — the kind found in papers and textbooks — into a strict, formal language that a proof-checking program, such as Lean, can verify step by step. It matters because AI models increasingly produce ambitious mathematical claims and proofs, and plain-language proofs are hard to double-check by eye at scale. Running a claim through autoformalization and a proof checker gives a much stronger guarantee that it is actually correct, rather than just plausible-sounding. Formalizing an entire research paper is still hard, since a generated formal version can compile successfully while subtly misstating the original claim, so human review of the translation remains an important safeguard.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "hallucination",
+    "reasoning-model",
+    "chain-of-thought"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "meta-universal-brain-model",
+  "term": "Universal Brain Model",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "A Meta AI model that learns to read brain-activity recordings, built to handle five different kinds of brain-signal data at once.",
+  "definition": "The Universal Brain Model is a foundation model from Meta AI designed to make sense of brain-activity recordings. Instead of building a separate model for each recording method, it uses one shared core that can take in five different types of brain data — including EEG and fMRI — by giving each type its own small translation layer before the data reaches the shared part of the model. Meta trained it on a large public collection of brain recordings and released the code and evaluation tools openly, though the pretrained weights are licensed for research and non-commercial use only. It is aimed at researchers studying the brain and building brain-computer interfaces, not at diagnosing medical conditions.",
+  "example": null,
+  "related": [
+    "meta-ai",
+    "foundation-model",
+    "multimodal-model",
+    "open-weights",
+    "embodied-ai"
+  ]
+}

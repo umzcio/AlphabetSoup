@@ -4,7 +4,7 @@
   "acronym": null,
   "category": "Models & Products",
   "short": "Google's popular AI image generation and editing model, built on Gemini.",
-  "definition": "Nano Banana is the nickname for Google's AI image generation and editing model, officially a version of Gemini's image capability. It turns text prompts into images, edits existing photos, and can blend several input images together, and it became known for keeping a person or character looking consistent across edits. Google has since released follow-up versions (such as Nano Banana Pro and Nano Banana 2) built on newer Gemini models, and its outputs carry an invisible SynthID watermark so they can be identified as AI-generated. It is available free in the Gemini app and through paid plans and developer tools.",
+  "definition": "Nano Banana is the nickname for Google's AI image generation and editing model, officially a version of Gemini's image capability. It turns text prompts into images, edits existing photos, and can blend several input images together, and it became known for keeping a person or character looking consistent across edits. Google has released several follow-up versions built on newer Gemini models — including Nano Banana Pro, Nano Banana 2, and, as of December 2026, Nano Banana 3, which added editable image layers, the ability to edit a single object without disturbing the rest of the scene, and upscaling up to 8K. Its outputs carry an invisible SynthID watermark so they can be identified as AI-generated, and it is available free in the Gemini app and through paid plans and developer tools.",
   "example": null,
   "related": [
     "gemini",

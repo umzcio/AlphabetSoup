@@ -1,0 +1,15 @@
+{
+  "slug": "tokenmaxxing",
+  "term": "Tokenmaxxing",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Using as many AI tokens as possible at work to look productive or AI-savvy, whether or not it actually helps.",
+  "definition": "Tokenmaxxing is workplace slang for deliberately running up how many AI tokens (the small chunks of text a model processes) you use, as a way to appear productive, engaged with AI tools, or ahead of coworkers. Some companies even tracked token usage as an informal productivity metric and encouraged employees to compete on it. Critics point out that token volume says nothing about whether the AI's output was actually useful, and by late 2026 the trend was already fading as employers focused more on AI costs and real results than on raw usage numbers.",
+  "example": null,
+  "related": [
+    "ai-slop",
+    "workslop",
+    "token",
+    "agentic-ai"
+  ]
+}
