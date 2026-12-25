@@ -1,0 +1,16 @@
+{
+  "slug": "ai-audit",
+  "term": "AI Audit",
+  "acronym": "Algorithmic Audit",
+  "category": "Evaluation",
+  "short": "A check of an AI system, often by outsiders, for unfair results, errors or broken rules.",
+  "definition": "An AI audit may test a system with many sample cases, look at the data behind it, or check how a company manages it. A bias audit, for example, compares how often a hiring tool selects men and women or people of different races. New York City has required one for such tools since 2023, though state auditors found in December 2025 that the city's enforcement was weak. In September 2026 California passed laws to approve independent reviewers of AI systems and to keep a public register of AI auditors, both due to start in 2027.",
+  "example": null,
+  "related": [
+    "algorithmic-hiring",
+    "bias",
+    "ai-impact-assessment",
+    "conformity-assessment",
+    "evaluation"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "false-positive",
+  "term": "False Positive",
+  "acronym": "False Alarm",
+  "category": "Evaluation",
+  "short": "A wrong 'yes', such as a real email marked as spam; a wrong 'no' is a false negative.",
+  "definition": "A false positive is an alarm that shouldn't have gone off: a healthy person told they may be ill, an honest essay flagged as AI-written, a stranger matched to a suspect's face. The opposite mistake, missing something that is there, is a false negative. Any system that sorts things into yes and no can make both, and making it stricter usually trades one for the other. Which error is worse depends on the use. When the real cases are very rare, most alarms can be false even with an accurate test.",
+  "example": null,
+  "related": [
+    "confusion-matrix",
+    "precision",
+    "recall",
+    "decision-threshold",
+    "ai-detector"
+  ]
+}

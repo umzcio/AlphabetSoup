@@ -1,0 +1,15 @@
+{
+  "slug": "lost-in-the-middle",
+  "term": "Lost in the Middle",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A model's habit of missing facts in the middle of a long text while catching those at the start and end.",
+  "definition": "Lost in the Middle is the title of a 2023 study that placed a needed fact at different points in a long text. The language models tested found it more often when it stood near the beginning or the end. The result shows that being able to take in a long document isn't the same as using all of it well. Models released since then do better on simple versions of this test, but the advice still holds: put the most important material first or last, and give a model only what it needs.",
+  "example": null,
+  "related": [
+    "context-window",
+    "context-rot",
+    "needle-in-a-haystack",
+    "long-context-modeling"
+  ]
+}

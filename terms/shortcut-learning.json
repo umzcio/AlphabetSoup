@@ -1,0 +1,16 @@
+{
+  "slug": "shortcut-learning",
+  "term": "Shortcut Learning",
+  "acronym": "Clever Hans Effect",
+  "category": "Evaluation",
+  "short": "When a model gets right answers for the wrong reason, like spotting cows by the grass behind them.",
+  "definition": "Shortcut learning happens when an easy clue in the training data does the job of the real one. Models have recognized cows by their pastures, and lung disease by marks that a particular hospital leaves on its X-rays. Test scores look fine as long as the clue is present, and collapse when it isn't. It is also called the Clever Hans effect, after a German horse of the early 1900s that seemed to do arithmetic but was reading its questioner's body language.",
+  "example": null,
+  "related": [
+    "data-leakage",
+    "generalization",
+    "saliency-map",
+    "out-of-distribution",
+    "overfitting"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "international-mathematical-olympiad",
+  "term": "International Mathematical Olympiad",
+  "acronym": "IMO",
+  "category": "Evaluation",
+  "short": "The top math contest for school students, now also used to show how well AI can reason.",
+  "definition": "The International Mathematical Olympiad is a yearly contest, first held in 1959, where up to six students per country each work alone on six very hard problems and write out full proofs. The problems are fresh each time, so an AI tested right away can't have seen the answers. In 2025 the contest's own graders gave a Google DeepMind model a gold-medal score, and OpenAI claimed one for its model. In July 2026 the Chinese companies Huawei and Xiaohongshu said theirs had a perfect score, as did seven of the 666 students. Such results show skill at set problems, which isn't the same as making discoveries.",
+  "example": null,
+  "related": [
+    "aime",
+    "frontiermath",
+    "reasoning-model",
+    "benchmark-saturation",
+    "autoformalization"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "remote-labor-index",
+  "term": "Remote Labor Index",
+  "acronym": "RLI",
+  "category": "Evaluation",
+  "short": "A test of how many real freelance projects, such as design or data work, AI agents can finish as well as a paid human.",
+  "definition": "The Remote Labor Index is a benchmark published in October 2025 by the nonprofit Center for AI Safety and the company Scale AI. It uses 240 jobs that freelancers had already done, among them product designs, animations and building plans, and human reviewers judge whether a reasonable client would accept the AI's version instead. The best agent managed 2.5 percent at launch, and the project's site showed about 53 percent in December 2026. Physical work and talks with clients were left out, so this isn't the share of all jobs AI could do.",
+  "example": null,
+  "related": [
+    "gdpval",
+    "knowledge-work",
+    "ai-job-displacement",
+    "agent-benchmark",
+    "scale-ai"
+  ]
+}

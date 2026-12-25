@@ -1,0 +1,15 @@
+{
+  "slug": "ablation-study",
+  "term": "Ablation Study",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "Taking one part out of a system and testing it again, to see how much that part mattered.",
+  "definition": "An ablation study finds out which parts of a system do the work. Researchers remove or switch off one piece at a time, such as a training trick or a type of data, and measure how much worse the results get. If nothing changes, that piece wasn't needed. The word comes from medicine, where ablation means removing tissue. Many AI papers include such a study, because a new model usually changes several things at once and readers want to know which one made the difference.",
+  "example": null,
+  "related": [
+    "evaluation",
+    "baseline",
+    "benchmark",
+    "abliteration"
+  ]
+}

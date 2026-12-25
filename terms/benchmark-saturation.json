@@ -1,0 +1,16 @@
+{
+  "slug": "benchmark-saturation",
+  "term": "Benchmark Saturation",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "When top models all score near the maximum on a test, so it no longer shows which one is better.",
+  "definition": "A benchmark is saturated when there is no room left to improve on it. If every leading model gets about 95 percent, the small differences may come from luck or from mistakes in the test itself. This has happened to one popular test after another, including MMLU and HumanEval, sometimes within a few years of their release. Researchers answer with harder tests, such as Humanity's Last Exam or FrontierMath, and with tasks that look more like real work.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "mmlu",
+    "humaneval",
+    "humanitys-last-exam",
+    "benchmaxxing"
+  ]
+}

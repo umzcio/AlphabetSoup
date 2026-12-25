@@ -1,0 +1,15 @@
+{
+  "slug": "calibration",
+  "term": "Calibration",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "How well a model's stated confidence matches how often it is actually right.",
+  "definition": "A model is well calibrated if its confidence can be taken at face value: of all the times it says '70 percent sure', it should be right about 70 percent of the time. Weather forecasters are a good example of people who come close. Many AI models are overconfident, and language models in particular can sound certain while being wrong. Good calibration tells people when to double-check, and a model that can honestly say 'I don't know' is more useful than one that always guesses.",
+  "example": null,
+  "related": [
+    "confidence-score",
+    "hallucination",
+    "evaluation",
+    "probability"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "captcha",
+  "term": "CAPTCHA",
+  "acronym": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+  "category": "Evaluation",
+  "short": "A small online test, like picking out traffic lights, meant to tell people from bots.",
+  "definition": "A CAPTCHA asks a visitor to do something that is easy for people and hard for programs. Early ones showed twisted letters, later ones photos of traffic lights or crosswalks. It is a kind of reversed Turing test, in which a computer judges whether you are human. The answers were put to use as well, helping to digitize books and train image recognition. AI can now solve many of these puzzles, so a lot of sites no longer show one and judge by other signs, such as how a visitor moves the mouse.",
+  "example": null,
+  "related": [
+    "turing-test",
+    "image-recognition",
+    "computer-use",
+    "data-labeling"
+  ]
+}

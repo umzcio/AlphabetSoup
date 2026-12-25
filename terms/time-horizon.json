@@ -1,0 +1,16 @@
+{
+  "slug": "time-horizon",
+  "term": "Time Horizon",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "How long a task takes a human expert when an AI can finish it about half the time; a gauge of AI progress.",
+  "definition": "A time horizon is a measure introduced in 2025 by METR, a nonprofit that tests AI agents. METR times skilled people on tasks, mostly in software, and finds the task length at which an AI succeeds in half its tries, so a two-hour horizon says how hard the task is, not how long the AI works. Its 2025 paper found the figure had doubled about every seven months since 2019, but real jobs are messier than test tasks. The best models then outgrew the tasks, so METR added harder ones and in November 2026 put the doubling time at about 3.6 months.",
+  "example": null,
+  "related": [
+    "metr",
+    "long-horizon-evaluation",
+    "agent-benchmark",
+    "ai-timelines",
+    "swe-bench"
+  ]
+}

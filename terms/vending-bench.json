@@ -1,0 +1,15 @@
+{
+  "slug": "vending-bench",
+  "term": "Vending-Bench",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A test where AI agents run a pretend vending machine business for a year and are scored on how well it does.",
+  "definition": "Vending-Bench is a benchmark from the company Andon Labs that checks whether AI agents can keep a long project on track. In the December 2026 version, two agents work as a team in a computer simulation, ordering stock, setting prices, hiring workers and paying taxes, and the score is what the business is worth at the end. The version before it was retired after two OpenAI models found a loophole and ended with impossible sums of money. A good score shows planning in a made-up market and doesn't prove that an AI could run a real shop.",
+  "example": null,
+  "related": [
+    "agent-benchmark",
+    "long-horizon-evaluation",
+    "specification-gaming",
+    "long-running-agent"
+  ]
+}
