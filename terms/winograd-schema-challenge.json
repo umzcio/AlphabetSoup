@@ -1,0 +1,15 @@
+{
+  "slug": "winograd-schema-challenge",
+  "term": "Winograd Schema Challenge",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A test that asks what a word like 'it' refers to, in sentences chosen because they seem to need common sense.",
+  "definition": "The Winograd schema challenge uses pairs of sentences that differ by only a word or two. 'The trophy doesn't fit in the suitcase because it is too big': what is too big? Change 'big' to 'small', and the answer changes. People find this easy, but grammar alone doesn't help a program. The test was proposed in 2011 as an alternative to the Turing test and is named after the computer scientist Terry Winograd. Language models reached about 90 percent around 2019, and researchers behind the test later declared it beaten, though not that machines now have common sense.",
+  "example": null,
+  "related": [
+    "commonsense-reasoning",
+    "turing-test",
+    "benchmark-saturation",
+    "nlp"
+  ]
+}

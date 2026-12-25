@@ -1,0 +1,15 @@
+{
+  "slug": "bayes-theorem",
+  "term": "Bayes' Theorem",
+  "acronym": "Bayes' Rule",
+  "category": "Foundations",
+  "short": "A rule for updating how likely something is when new evidence comes in.",
+  "definition": "Bayes' theorem, named after an 18th-century English minister, says how to combine what you believed before with what you have just learned. If a disease is very rare, you may still be more likely healthy than ill after a good test comes back positive, and the formula tells you by how much. It is used in spam filters and medical testing, and a whole branch of machine learning, called Bayesian methods, is built on it. There a model keeps track of how sure it is and updates that as data arrives.",
+  "example": null,
+  "related": [
+    "probability",
+    "naive-bayes",
+    "probability-distribution",
+    "calibration"
+  ]
+}

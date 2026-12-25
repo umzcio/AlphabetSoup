@@ -1,0 +1,16 @@
+{
+  "slug": "data-mining",
+  "term": "Data Mining",
+  "acronym": null,
+  "category": "Data",
+  "short": "Searching large collections of data for useful patterns that weren't obvious before.",
+  "definition": "Data mining looks through large amounts of data for things worth knowing, such as which products are bought together, which payments look like fraud, or which customers are about to leave. It draws on statistics, databases, and machine learning, and the word was popular well before the present AI boom. Finding a pattern is only the start: with enough data some patterns appear by pure chance, so they have to be tested. Digging through personal data also raises privacy questions.",
+  "example": null,
+  "related": [
+    "big-data",
+    "data-science",
+    "clustering",
+    "anomaly-detection",
+    "predictive-analytics"
+  ]
+}

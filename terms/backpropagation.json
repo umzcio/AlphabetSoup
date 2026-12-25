@@ -10,6 +10,7 @@
     "gradient-descent",
     "loss-function",
     "neural-network",
-    "optimizer"
+    "optimizer",
+    "forward-pass"
   ]
 }

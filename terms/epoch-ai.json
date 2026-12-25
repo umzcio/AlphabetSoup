@@ -1,0 +1,16 @@
+{
+  "slug": "epoch-ai",
+  "term": "Epoch AI",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A research institute that tracks the growth of AI, including computing power, costs, abilities and effects on the economy.",
+  "definition": "Epoch AI is a nonprofit that grew out of a volunteer project, begun in 2021, to collect figures on machine learning models. It publishes free databases and charts, for instance on how fast the computing power used for training grows or where large data centers are being built, and it runs its own tests of released models. Stanford University and the UK government have worked with it. In early 2025 it was criticized for revealing late that OpenAI had paid for its math test FrontierMath, and one of its founders called the delay a mistake.",
+  "example": null,
+  "related": [
+    "frontiermath",
+    "scaling-laws",
+    "benchmark",
+    "metr",
+    "compute"
+  ]
+}

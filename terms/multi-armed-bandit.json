@@ -1,0 +1,15 @@
+{
+  "slug": "multi-armed-bandit",
+  "term": "Multi-Armed Bandit",
+  "acronym": null,
+  "category": "Training",
+  "short": "The puzzle of choosing between options with unknown payoffs, like slot machines, while learning which is best.",
+  "definition": "The multi-armed bandit is named after slot machines, once nicknamed 'one-armed bandits'. Imagine a row of them that pay out at different, unknown rates, and a limited number of coins. Each coin either tests a machine or goes into the best one so far. Websites face this when they choose which headline to show, and medical trials face it too. An ordinary A/B test splits people evenly until the end, while a bandit method shifts toward the better option as results come in.",
+  "example": null,
+  "related": [
+    "exploration-and-exploitation",
+    "reinforcement-learning",
+    "ab-test",
+    "recommendation-system"
+  ]
+}

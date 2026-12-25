@@ -1,0 +1,16 @@
+{
+  "slug": "gradient",
+  "term": "Gradient",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A set of numbers showing which way, and how strongly, to nudge each weight to change the error.",
+  "definition": "A gradient is like a compass for training a neural network. Picture standing on a foggy hillside and feeling with your feet which way is steepest: the gradient gives that direction for every weight in the network at once. Training calculates it with a method called backpropagation and then moves each weight a small step the opposite way, so that the error goes down. Repeating this many times is gradient descent. Gradients that become tiny or huge on their way through a deep network are a classic cause of trouble.",
+  "example": null,
+  "related": [
+    "gradient-descent",
+    "backpropagation",
+    "loss-function",
+    "weights",
+    "vanishing-gradient"
+  ]
+}

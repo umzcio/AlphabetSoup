@@ -1,0 +1,15 @@
+{
+  "slug": "intelligence-explosion",
+  "term": "Intelligence Explosion",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "The idea that an AI able to build better AIs could set off a runaway jump in intelligence.",
+  "definition": "The intelligence explosion was described in 1965 by the British mathematician I. J. Good. If a machine could design a better machine than people can, the better one could design a still better one, and intelligence would shoot up. Good called the first such machine 'the last invention that man need ever make', provided that it stayed under control. Some researchers see early signs in AI that helps to write AI software. Others expect limits, because experiments, chips, and energy take time that no amount of cleverness removes.",
+  "example": null,
+  "related": [
+    "recursive-self-improvement",
+    "technological-singularity",
+    "superintelligence",
+    "ai-timelines"
+  ]
+}

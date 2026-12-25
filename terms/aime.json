@@ -11,6 +11,7 @@
     "reasoning-model",
     "gsm8k",
     "chain-of-thought",
-    "evaluation"
+    "evaluation",
+    "international-mathematical-olympiad"
   ]
 }

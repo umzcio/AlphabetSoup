@@ -1,0 +1,16 @@
+{
+  "slug": "ai-drug-discovery",
+  "term": "AI Drug Discovery",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Using AI to find disease targets and design possible medicines, which must still be proven safe and effective in human trials.",
+  "definition": "AI drug discovery covers models that predict the shape of proteins, estimate which molecules will stick to them, and propose new ones, which can speed up a search that normally takes years. As of December 2026, no new medicine that came mainly from machine learning had been approved for sale, though some lists count a cancer drug designed with computer simulations, approved in the US that September. One of the furthest along, rentosertib for a lung disease, began a final-stage trial in China in 2026 after a hopeful small trial. So far, such molecules have failed about as often as others when tested for whether they work.",
+  "example": null,
+  "related": [
+    "alphafold",
+    "ai-for-science",
+    "generative-ai",
+    "self-driving-lab",
+    "machine-learning"
+  ]
+}

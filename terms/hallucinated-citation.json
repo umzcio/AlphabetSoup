@@ -1,0 +1,15 @@
+{
+  "slug": "hallucinated-citation",
+  "term": "Hallucinated Citation",
+  "acronym": "Fake Citation",
+  "category": "Safety & Alignment",
+  "short": "A reference to a book, article or court case that an AI made up and that doesn't exist.",
+  "definition": "A hallucinated citation looks right, with a believable title, author, and date, because a language model writes what sounds likely instead of looking it up. In a well-known US case of 2023, two lawyers were fined after handing in a court filing with decisions that ChatGPT had invented. By December 2026 a public database listed more than 2,400 court cases worldwide in which someone had relied on material made up by AI, and a 2026 study found a sharp rise in nonexistent references in research papers. The only sure check is to find the source and read it.",
+  "example": null,
+  "related": [
+    "hallucination",
+    "citation",
+    "grounding",
+    "ai-literacy"
+  ]
+}

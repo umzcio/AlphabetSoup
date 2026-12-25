@@ -10,6 +10,8 @@
     "interpretability",
     "responsible-ai",
     "fairness",
-    "ai-governance"
+    "ai-governance",
+    "black-box",
+    "shap"
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "slug": "garbage-in-garbage-out",
+  "term": "Garbage In, Garbage Out",
+  "acronym": "GIGO",
+  "category": "Data",
+  "short": "The saying that a system fed bad data will give bad results, however clever it is.",
+  "definition": "Garbage in, garbage out, or GIGO, is a saying from the early days of computing. A program follows its instructions faithfully, so wrong numbers at the start give wrong numbers at the end. It fits machine learning especially well, because a model takes its whole picture of the world from its training data. Mistakes, gaps, and prejudices in that data show up in its answers, often in a polished form that hides where they came from. That is why choosing and cleaning data takes up so much of the work in AI projects.",
+  "example": null,
+  "related": [
+    "training-data",
+    "data-cleaning",
+    "data-curation",
+    "bias"
+  ]
+}

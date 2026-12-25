@@ -1,0 +1,15 @@
+{
+  "slug": "nudify-app",
+  "term": "Nudify App",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "An app that uses AI to turn an ordinary photo of someone into a fake nude, usually without their consent.",
+  "definition": "A nudify app can be a phone app, a website, or a feature inside a chatbot, and what it produces is a sexual deepfake. The pictures can cause lasting anxiety, depression, and shame, particularly for women and girls, and cases have been reported at schools. Since December 2026 the EU has banned AI systems made for this, as well as those that allow it without proper safeguards. In England and Wales, making or supplying such a tool has been a crime since June 2026, and in the US it is a crime to share the pictures without consent.",
+  "example": null,
+  "related": [
+    "deepfake",
+    "take-it-down-act",
+    "prohibited-ai-practices",
+    "eu-ai-act"
+  ]
+}

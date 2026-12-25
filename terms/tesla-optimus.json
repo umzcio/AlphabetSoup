@@ -1,0 +1,16 @@
+{
+  "slug": "tesla-optimus",
+  "term": "Tesla Optimus",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Tesla's human-shaped robot, meant to do dull, repetitive or dangerous work. Tesla says factory production began in 2026.",
+  "definition": "Tesla Optimus is a walking robot with two arms and hands, announced in 2021 and guided by AI related to the software in Tesla's cars. Tesla said in October 2026 that robots were coming off a production line in California, but as of December 2026 they were not for sale, and earlier target dates have slipped. At a 2024 event, staff steered the robots from a distance, and Tesla was criticized for not making that clear. The company says much work remains before the robot can do many kinds of tasks on its own.",
+  "example": null,
+  "related": [
+    "humanoid-robot",
+    "teleoperation",
+    "physical-ai",
+    "boston-dynamics",
+    "full-self-driving"
+  ]
+}

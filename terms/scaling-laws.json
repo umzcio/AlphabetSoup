@@ -10,6 +10,7 @@
     "compute-optimal",
     "pretraining",
     "parameter",
-    "loss-function"
+    "loss-function",
+    "bitter-lesson"
   ]
 }

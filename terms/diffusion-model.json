@@ -10,6 +10,7 @@
     "generative-ai",
     "neural-network",
     "stability-ai",
-    "clip"
+    "clip",
+    "diffusion-transformer"
   ]
 }

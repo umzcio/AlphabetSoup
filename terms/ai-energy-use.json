@@ -1,0 +1,17 @@
+{
+  "slug": "ai-energy-use",
+  "term": "AI Energy Use",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "The electricity needed to train and run AI, and the effect that has on power grids, bills and the climate.",
+  "definition": "AI energy use is the power that data centers draw for AI work, and estimates vary, since few companies publish figures and the same buildings also run email, video, and much else. The International Energy Agency estimates that data centers of all kinds used about 1.5% of the world's electricity in 2024, and it expects strong growth. A short text answer takes little, while making video or running an agent can take hundreds of times more. Where data centers cluster, new power plants and lines may be needed, and people argue over who should pay.",
+  "example": null,
+  "related": [
+    "datacenter",
+    "power-efficiency-ai",
+    "ai-water-use",
+    "compute",
+    "liquid-cooling",
+    "orbital-data-center"
+  ]
+}

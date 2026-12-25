@@ -1,0 +1,15 @@
+{
+  "slug": "outlier",
+  "term": "Outlier",
+  "acronym": null,
+  "category": "Data",
+  "short": "A value far away from the rest, which may be a mistake or the most interesting case.",
+  "definition": "An outlier is a data point that doesn't fit with the others, such as a house listed for one dollar or a card payment from the other side of the world. It can be a typing error that should be removed, because even one extreme value can pull an average or a model off course. It can also be exactly what you are looking for: fraud, a machine about to break, a rare disease. Deciding which it is takes knowledge of the subject, and removing odd cases too quickly can hide a real problem.",
+  "example": null,
+  "related": [
+    "anomaly-detection",
+    "data-cleaning",
+    "mean-squared-error",
+    "dataset"
+  ]
+}

@@ -11,6 +11,7 @@
     "embedding",
     "semantic-search",
     "chromadb",
-    "rag"
+    "rag",
+    "approximate-nearest-neighbor-search"
   ]
 }

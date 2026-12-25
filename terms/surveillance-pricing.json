@@ -1,0 +1,15 @@
+{
+  "slug": "surveillance-pricing",
+  "term": "Surveillance Pricing",
+  "acronym": "Personalized Pricing",
+  "category": "Safety & Alignment",
+  "short": "Using a shopper's personal data to set the price that this particular person sees.",
+  "definition": "Surveillance pricing can use where you are, what you looked at online, or what you bought before, so two people may be charged different prices for the same thing. In ordinary dynamic pricing, a price goes up and down for everyone. New York State has required a notice next to such prices since November 2025, Maryland has banned them for groceries at large stores since October 2026, and a wider ban in New York City starts in December 2027. New York's governor vetoed a statewide ban in December 2026, saying it could stop honest businesses from offering discounts.",
+  "example": null,
+  "related": [
+    "data-privacy",
+    "automated-decision-making",
+    "recommendation-system",
+    "personally-identifiable-information"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "openai-daybreak",
+  "term": "OpenAI Daybreak",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "OpenAI's cybersecurity program: AI tools that find and fix weak spots in software, with the strongest kept for approved defenders.",
+  "definition": "OpenAI Daybreak is a set of tools and access rules for people who protect software. Any developer can use its code checker in Codex, OpenAI's coding tool. Two further levels need approval, because the same skills could help criminals: Blue, where models refuse fewer security questions, and Red, which adds models trained to find and test real attacks. Daybreak started in May 2026, weeks after Anthropic's similar Project Glasswing, and both aim to repair software before attackers with AI tools break in.",
+  "example": null,
+  "related": [
+    "project-glasswing",
+    "ai-cybersecurity",
+    "openai-codex",
+    "fairwind",
+    "dual-use"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "digital-replica",
+  "term": "Digital Replica",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "A realistic computer-made copy of a real person's voice or likeness.",
+  "definition": "A digital replica is what US laws and entertainment contracts call an AI voice that sounds like a real singer, or a scanned actor placed in a scene they never filmed. It can be made with permission: the US actors' union contract for film and TV has generally required since 2023 that the actor agrees and is paid. Made without consent, it is much the same as a deepfake. Tennessee's ELVIS Act, in force since July 2024, protects a person's voice as well as their name and image, while a US-wide bill, the NO FAKES Act, had not become law as of December 2026.",
+  "example": null,
+  "related": [
+    "voice-cloning",
+    "deepfake",
+    "ai-avatar",
+    "synthetic-media"
+  ]
+}

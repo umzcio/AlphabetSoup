@@ -1,0 +1,16 @@
+{
+  "slug": "ghost-work",
+  "term": "Ghost Work",
+  "acronym": null,
+  "category": "Data",
+  "short": "The often hidden, low-paid human work behind AI, such as labeling data and checking disturbing content.",
+  "definition": "Ghost work is a name for work done by people behind services that look automatic. It comes from a 2019 book of that title by the researchers Mary Gray and Siddharth Suri. Such workers label pictures, rate chatbot answers, transcribe speech, and review violent or abusive material so that models learn to avoid it. Many work for contractors in countries such as Kenya, India, and the Philippines, often for low pay and with little protection. Some have organized to demand better conditions. The term is a reminder that 'artificial' intelligence still rests on a great deal of human labor.",
+  "example": null,
+  "related": [
+    "data-labeling",
+    "annotation",
+    "human-feedback",
+    "rlhf",
+    "amazon-mechanical-turk"
+  ]
+}

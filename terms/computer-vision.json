@@ -10,6 +10,7 @@
     "object-detection",
     "image-segmentation",
     "vision-transformer",
-    "multimodal-model"
+    "multimodal-model",
+    "imagenet"
   ]
 }

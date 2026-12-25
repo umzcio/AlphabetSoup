@@ -11,6 +11,7 @@
     "orchestrator",
     "tool-use",
     "scaffolding",
-    "human-in-the-loop"
+    "human-in-the-loop",
+    "n8n"
   ]
 }

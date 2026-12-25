@@ -1,0 +1,16 @@
+{
+  "slug": "owasp-top-10-llm",
+  "term": "OWASP Top 10 for LLM Applications",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A widely used list of the ten most serious security risks in software built on language models.",
+  "definition": "The OWASP Top 10 for LLM Applications is a guide from OWASP, a nonprofit that works on software security and is known for a similar list for websites. It first came out in 2023, and the 2026 edition was published in August 2026. That edition puts prompt injection first, where text fed to a model tricks it into breaking its rules, followed by leaks of sensitive information. The list is advice, not a law or a certificate, and a separate one covers AI agents that take actions on their own.",
+  "example": null,
+  "related": [
+    "prompt-injection",
+    "memory-poisoning",
+    "data-poisoning",
+    "system-prompt-leakage",
+    "red-teaming"
+  ]
+}

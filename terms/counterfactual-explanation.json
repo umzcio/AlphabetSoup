@@ -1,0 +1,16 @@
+{
+  "slug": "counterfactual-explanation",
+  "term": "Counterfactual Explanation",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Explaining a decision by what would have changed it: 'With $5,000 more income, your loan would be approved.'",
+  "definition": "A counterfactual explanation answers the question most people really have: what would have to be different? It looks for the smallest change to the input that flips the result, and it doesn't require anyone to understand the model's inner workings. That makes it useful for people who were refused a loan or a job interview. It has limits. There are often many possible changes, some of them impossible in practice, such as being younger, and a change that sways the model may not matter in real life.",
+  "example": null,
+  "related": [
+    "explainability",
+    "fairness",
+    "black-box",
+    "shap",
+    "automated-decision-making"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "international-ai-safety-report",
+  "term": "International AI Safety Report",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A review by over 100 experts of what science knows about the abilities and risks of general-purpose AI.",
+  "definition": "The International AI Safety Report grew out of the first AI summit in 2023, where governments asked for a shared set of facts. It asks what general-purpose AI can do, which risks that brings, and how they can be reduced. More than 30 countries and bodies such as the UN and the EU named advisers for it, but the report recommends no particular policy and doesn't speak for those governments. The first edition came out in January 2025 and the second in February 2026, with shorter updates in between.",
+  "example": null,
+  "related": [
+    "ai-safety",
+    "ai-summit",
+    "frontier-model",
+    "existential-risk"
+  ]
+}

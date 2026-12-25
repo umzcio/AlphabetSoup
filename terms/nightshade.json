@@ -1,0 +1,16 @@
+{
+  "slug": "nightshade",
+  "term": "Nightshade",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A free tool that subtly alters artworks so that AI models trained on them without consent learn the wrong things.",
+  "definition": "Nightshade is a program released in January 2024 by researchers at the University of Chicago, which artists can run on an image before posting it. The changes are hard for people to see, but a model trained on enough of these images starts to mix things up, for instance drawing a handbag when asked for a cow. The makers want to make it costly to take art without permission, while their companion tool Glaze hides an artist's personal style. Neither is foolproof: in 2025 other researchers showed a way to detect and remove both.",
+  "example": null,
+  "related": [
+    "data-poisoning",
+    "web-scraping",
+    "ai-and-copyright",
+    "text-to-image",
+    "ai-art"
+  ]
+}

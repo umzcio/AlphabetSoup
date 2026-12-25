@@ -1,0 +1,16 @@
+{
+  "slug": "openai-o1",
+  "term": "OpenAI o1",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "OpenAI's first reasoning model, from September 2024, trained to spend time thinking before it answers.",
+  "definition": "OpenAI o1 is a model that writes a long private chain of steps, tries different approaches and checks its work before it replies. Until then, models had mostly improved by growing larger and learning from more data. With o1, OpenAI showed that extra computing time during the answer also gives better results in math, science and coding, though replies are slower and cost more. Other labs followed within months, among them DeepSeek with R1, and OpenAI moved on to o3 and GPT-5 before it switched o1 off for software developers in October 2026.",
+  "example": null,
+  "related": [
+    "reasoning-model",
+    "chain-of-thought",
+    "test-time-compute",
+    "o3",
+    "deepseek-r1"
+  ]
+}

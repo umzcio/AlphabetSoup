@@ -1,0 +1,16 @@
+{
+  "slug": "ai-companion",
+  "term": "AI Companion",
+  "acronym": "Companion Chatbot",
+  "category": "Models & Products",
+  "short": "A chatbot made to act as a friend, partner or confidant rather than to get tasks done.",
+  "definition": "An AI companion is an app built to keep up a personal relationship: it has a personality, remembers what you tell it, and is always there to talk, as with Replika or Character.AI. Some users find it comforting, but studies disagree on loneliness. Some saw a short-term drop. In a 2026 trial with students, two weeks with a friendly bot helped no more than a one-line diary, and in a larger French experiment daily chats with AI left people slightly lonelier. Critics warn of dependence and of harm to teenagers, the subject of several lawsuits. California has required safeguards since January 2026, and stricter rules for children follow in 2027.",
+  "example": null,
+  "related": [
+    "chatbot",
+    "character-ai",
+    "sb-243",
+    "ai-psychosis",
+    "griefbot"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "google-antigravity",
+  "term": "Google Antigravity",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Google's software-building tool in which AI agents write, run and test code while a person supervises.",
+  "definition": "Google Antigravity is a platform for software work that came out in November 2025, first as a code editor. In May 2026 Google added a desktop app where one person can set several agents to work at once and follow their progress, along with a version for the terminal, the text window programmers type commands into. The terminal version replaced Gemini CLI for individual users. Antigravity runs mainly on Google's Gemini models, and in its strictest setting the agents must ask before they act.",
+  "example": null,
+  "related": [
+    "gemini",
+    "coding-agent",
+    "agentic-coding",
+    "claude-code",
+    "human-approval-gate"
+  ]
+}

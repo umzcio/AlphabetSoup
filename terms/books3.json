@@ -1,0 +1,16 @@
+{
+  "slug": "books3",
+  "term": "Books3",
+  "acronym": null,
+  "category": "Data",
+  "short": "A collection of books copied from a piracy site and used to train AI, now central to authors' complaints.",
+  "definition": "Books3 is a set of nearly 200,000 books in plain text that a programmer put online in 2020 so that small projects could compete with OpenAI. It came from Bibliotik, a site for pirated e-books, and became part of The Pile, a larger collection used to train language models. In 2023 The Atlantic reported that Meta had used it to train Llama and published a searchable list of the authors. It was taken down that year after a complaint from a Danish anti-piracy group, but copies remained, and authors have sued companies including Apple over its use.",
+  "example": null,
+  "related": [
+    "the-pile",
+    "ai-and-copyright",
+    "fair-use",
+    "training-data",
+    "llama"
+  ]
+}

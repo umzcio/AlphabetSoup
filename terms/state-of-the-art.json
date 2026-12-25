@@ -1,0 +1,15 @@
+{
+  "slug": "state-of-the-art",
+  "term": "State of the Art",
+  "acronym": "SOTA",
+  "category": "Evaluation",
+  "short": "The best result anyone has achieved so far on a given task or test.",
+  "definition": "State of the art, shortened to SOTA, is a claim about rank. A model that sets a record on a test is 'SOTA' on that test until another one beats it, which in AI can be a matter of weeks. The label says nothing about other tasks, about cost, or about whether the test reflects real use. In advertising the phrase has lost most of its meaning, so it is worth asking which test was used, who ran it, and when.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "leaderboard",
+    "baseline",
+    "frontier-model"
+  ]
+}

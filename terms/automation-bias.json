@@ -1,0 +1,15 @@
+{
+  "slug": "automation-bias",
+  "term": "Automation Bias",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "People's tendency to trust a computer's suggestion too much, even when their own eyes or judgment say otherwise.",
+  "definition": "Automation bias is the habit of accepting what a machine says without checking it. It was first studied in pilots and other people who watch over automated systems, and it now matters to anyone who relies on AI: a doctor may follow a wrong suggestion, or a driver may stop watching the road. The risk grows when a system is right most of the time, because people stop looking. It is one reason why putting a human in the loop doesn't make a system safe by itself.",
+  "example": null,
+  "related": [
+    "human-in-the-loop",
+    "cognitive-offloading",
+    "hallucination",
+    "ai-ethics"
+  ]
+}

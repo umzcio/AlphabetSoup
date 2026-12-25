@@ -1,0 +1,16 @@
+{
+  "slug": "temporary-chat",
+  "term": "Temporary Chat",
+  "acronym": "Incognito Chat",
+  "category": "Data",
+  "short": "A chatbot conversation that stays out of your history and isn't used for training, though the company may still keep a copy for a while.",
+  "definition": "A temporary chat is a mode you switch on before you start typing, handy for a one-off or personal question. Once you leave it you usually can't open it again, and the chatbot doesn't add it to its memory of you. ChatGPT and Gemini call it Temporary Chat, and Claude calls it an incognito chat. Gone from your screen doesn't mean deleted: as of December 2026, OpenAI may keep a copy for up to 30 days, Anthropic keeps one for 30 days by default and Google for around two months.",
+  "example": null,
+  "related": [
+    "data-privacy",
+    "memory",
+    "custom-instructions",
+    "zero-data-retention",
+    "chatbot"
+  ]
+}

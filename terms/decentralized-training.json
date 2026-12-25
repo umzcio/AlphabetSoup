@@ -1,0 +1,15 @@
+{
+  "slug": "decentralized-training",
+  "term": "Decentralized Training",
+  "acronym": null,
+  "category": "Training",
+  "short": "Training one AI model on computers spread across the internet instead of inside one big data center.",
+  "definition": "Decentralized training splits the work of building a model among machines in different places, which may belong to different people. The hard part is communication. Inside a data center chips exchange results constantly over very fast links, while ordinary internet connections are far slower, so methods are needed that let each machine work alone for longer. Groups such as Prime Intellect and Nous Research have trained language models this way. Supporters hope it lets people without huge data centers take part, though as of 2026 the results are much smaller than the leading models.",
+  "example": null,
+  "related": [
+    "distributed-training",
+    "federated-learning",
+    "datacenter",
+    "open-weights"
+  ]
+}

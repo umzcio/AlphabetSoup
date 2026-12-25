@@ -1,0 +1,16 @@
+{
+  "slug": "background-agent",
+  "term": "Background Agent",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "An AI agent that works on a task by itself, often in the cloud, while you do something else.",
+  "definition": "A background agent is an AI agent you give a job and then leave alone, unlike one you guide step by step in a chat. It's most common in programming: you describe a bug, the agent works on its own copy of the project on a remote computer, and later you get a proposed change to review. Several can run at once, even with your laptop closed, but nobody is watching along, so the result needs a careful check. Examples are OpenAI's Codex Cloud and the cloud agents in Grok Build, the tool called Cursor until November 2026.",
+  "example": null,
+  "related": [
+    "coding-agent",
+    "long-running-agent",
+    "agentic-coding",
+    "plan-mode",
+    "cursor"
+  ]
+}

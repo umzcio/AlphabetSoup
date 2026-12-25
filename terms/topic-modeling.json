@@ -1,0 +1,15 @@
+{
+  "slug": "topic-modeling",
+  "term": "Topic Modeling",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Sorting a big pile of texts by theme automatically, by spotting words that tend to appear together.",
+  "definition": "Topic modeling finds out what a large collection of texts is about without anyone reading it first. If 'goal', 'match', and 'coach' keep turning up together, the program puts them in one group, which a person might then name 'sports'. A single text can belong to several topics at once. Historians use it on old newspapers, and companies use it on customer comments. The groups are only patterns of words, so they need a human eye, and a different setting can give different topics. Language models are now often used to name or refine them.",
+  "example": null,
+  "related": [
+    "nlp",
+    "unsupervised-learning",
+    "clustering",
+    "data-mining"
+  ]
+}

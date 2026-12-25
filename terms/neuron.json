@@ -1,0 +1,16 @@
+{
+  "slug": "neuron",
+  "term": "Neuron",
+  "acronym": "Artificial Neuron",
+  "category": "Foundations",
+  "short": "The basic unit of a neural network: it adds up weighted inputs and passes on a single number.",
+  "definition": "An artificial neuron is a tiny calculation, loosely inspired by nerve cells in the brain. It takes several numbers, multiplies each by a weight that says how much it counts, adds them up, and passes the result through an activation function that decides how strongly to respond. One neuron can do very little. Connect thousands or millions of them in layers, adjust all the weights during training, and the network can learn to recognize faces or continue a sentence. Nobody programs what a single neuron should do.",
+  "example": null,
+  "related": [
+    "neural-network",
+    "layer",
+    "weights",
+    "activation-function",
+    "perceptron"
+  ]
+}

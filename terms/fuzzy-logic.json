@@ -1,0 +1,15 @@
+{
+  "slug": "fuzzy-logic",
+  "term": "Fuzzy Logic",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Reasoning with degrees, such as 'fairly warm', instead of only true or false.",
+  "definition": "Fuzzy logic lets a statement be partly true. In ordinary logic a room is either warm or not, while here a room at 70 degrees Fahrenheit can be 0.6 warm. A controller can then follow soft rules like 'if it is fairly warm, turn the heating down a little', which gives smooth behavior instead of sudden switching. Lotfi Zadeh introduced the idea in 1965, and in the 1980s and 1990s it ran subway trains, cameras, and washing machines, especially in Japan. It differs from probability: it describes how well a word fits, not how likely something is.",
+  "example": null,
+  "related": [
+    "probability",
+    "expert-system",
+    "symbolic-ai",
+    "rule-based-system"
+  ]
+}

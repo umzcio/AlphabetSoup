@@ -10,6 +10,8 @@
     "deep-learning",
     "machine-learning",
     "transformer",
-    "attention"
+    "attention",
+    "neuron",
+    "layer"
   ]
 }

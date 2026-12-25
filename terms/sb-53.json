@@ -1,0 +1,16 @@
+{
+  "slug": "sb-53",
+  "term": "SB 53",
+  "acronym": "Transparency in Frontier Artificial Intelligence Act",
+  "category": "Safety & Alignment",
+  "short": "A California law making developers of the most powerful AI models publish safety plans and report serious incidents.",
+  "definition": "SB 53 applies to 'frontier' models, which it defines by the enormous amount of computing used to train them. Since January 2026, companies that build them and take in more than $500 million a year must publish how they judge and reduce the risk of a catastrophe, such as a model helping to make a biological weapon or escaping its developer's control. Serious safety incidents must be reported to the state within 15 days, and employees who warn about dangers are protected. Breaking the rules can cost a large developer up to $1 million per violation.",
+  "example": null,
+  "related": [
+    "frontier-model",
+    "raise-act",
+    "frontier-safety-framework",
+    "ai-preemption",
+    "ai-governance"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "bag-of-words",
+  "term": "Bag of Words",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Treating a text as a count of its words, ignoring their order.",
+  "definition": "The bag-of-words method throws all the words of a text into a bag and counts them. 'Dog bites man' and 'man bites dog' look exactly the same to it. That sounds crude, but for jobs such as spotting spam or sorting news by subject, the words alone often say enough. It was a standard starting point for language programs for many years, because it turns any text into numbers that simple methods can work with. Later approaches, from word embeddings to transformers, brought back order and context.",
+  "example": null,
+  "related": [
+    "tf-idf",
+    "nlp",
+    "naive-bayes",
+    "word2vec"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "moravecs-paradox",
+  "term": "Moravec's Paradox",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "What is hard for people, like chess, can be easy for computers, while what a toddler can do is hard.",
+  "definition": "Moravec's paradox is named after the robotics researcher Hans Moravec, who wrote about it in the 1980s. Computers soon played good chess and did algebra, yet walking across a room, recognizing a face, or folding a shirt defeated them. His explanation was evolution: seeing and moving were perfected over hundreds of millions of years, so they feel effortless to us, while abstract thinking is a recent addition. It helps explain why AI could draft a contract before a robot could reliably clear the table.",
+  "example": null,
+  "related": [
+    "robotics",
+    "embodied-ai",
+    "deep-blue",
+    "jagged-frontier",
+    "robotic-manipulation"
+  ]
+}

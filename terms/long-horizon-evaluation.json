@@ -10,6 +10,7 @@
     "agent-benchmark",
     "agent",
     "evaluation",
-    "benchmark"
+    "benchmark",
+    "vending-bench"
   ]
 }

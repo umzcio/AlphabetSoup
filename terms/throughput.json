@@ -11,6 +11,7 @@
     "tokens-per-second",
     "continuous-batching",
     "tensor-parallelism",
-    "utilization"
+    "utilization",
+    "mlperf"
   ]
 }

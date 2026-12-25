@@ -1,0 +1,15 @@
+{
+  "slug": "baseline",
+  "term": "Baseline",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A simple method or earlier result that a new model has to beat to show it is worth using.",
+  "definition": "A baseline gives a result something to be measured against. '85 percent accurate' sounds good, until you learn that always guessing the most common answer gets 84. Baselines can be very simple, such as yesterday's value as a forecast for tomorrow, or strong, such as the best earlier model. A fair comparison gives the baseline the same care as the new method, and results are sometimes inflated because that wasn't done. When a product claims to be better, the first question is: better than what?",
+  "example": null,
+  "related": [
+    "benchmark",
+    "evaluation",
+    "ablation-study",
+    "state-of-the-art"
+  ]
+}

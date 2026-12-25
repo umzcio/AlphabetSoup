@@ -1,0 +1,16 @@
+{
+  "slug": "next-token-prediction",
+  "term": "Next-Token Prediction",
+  "acronym": "Next-Word Prediction",
+  "category": "Training",
+  "short": "The guessing game language models learn from: given the text so far, which word or word-piece comes next?",
+  "definition": "Next-token prediction is how most language models are trained and how they write. In training, the model sees the start of a text, guesses the next token (a word or part of one), and is adjusted so that the right one becomes more likely, over and over on enormous amounts of text. To guess well it has to pick up grammar, facts, and some reasoning along the way. When it writes, it adds one token at a time, each based on what came before. That is why people compare chatbots to autocomplete, though how much understanding lies behind the guesses is debated.",
+  "example": null,
+  "related": [
+    "token",
+    "autoregressive-model",
+    "pretraining",
+    "llm",
+    "stochastic-parrot"
+  ]
+}

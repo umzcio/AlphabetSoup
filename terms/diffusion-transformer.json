@@ -1,0 +1,16 @@
+{
+  "slug": "diffusion-transformer",
+  "term": "Diffusion Transformer",
+  "acronym": "DiT",
+  "category": "Architectures",
+  "short": "An image or video generator that cleans up noise using a transformer, the design behind chatbots.",
+  "definition": "A diffusion transformer, or DiT, joins two ideas. Like other diffusion models it starts from random noise and removes it step by step until a picture appears. The part that does the cleaning is a transformer, which cuts the picture into small patches and works out how they relate, much as a chatbot does with words. Introduced in a 2022 paper, the design gets better in a predictable way as it grows, and it has replaced the older U-Net in many image and video generators, including OpenAI's Sora.",
+  "example": null,
+  "related": [
+    "diffusion-model",
+    "transformer",
+    "u-net",
+    "latent-diffusion",
+    "sora"
+  ]
+}

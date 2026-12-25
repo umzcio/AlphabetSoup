@@ -1,0 +1,16 @@
+{
+  "slug": "memory-chip-shortage",
+  "term": "Memory Chip Shortage",
+  "acronym": "RAMmageddon",
+  "category": "Hardware & Systems",
+  "short": "The shortage since 2025 of ordinary memory chips, as makers turn to AI data centers, raising prices of PCs and phones.",
+  "definition": "The memory chip shortage is a worldwide lack of DRAM and flash, the chips that hold data in computers, phones, and game consoles. Samsung, SK hynix, and Micron make most of the world's DRAM, and they have moved production toward the faster memory used in AI servers, which earns them more. As prices rose, device makers charged more or fitted less storage. In late 2026 some chip makers expected the shortage to last until 2028 or longer, while the research firm TrendForce expected flash prices to start falling in early 2027 and those of consumer DRAM late that year.",
+  "example": null,
+  "related": [
+    "hbm",
+    "hbm4",
+    "datacenter",
+    "sk-hynix",
+    "ai-pc"
+  ]
+}

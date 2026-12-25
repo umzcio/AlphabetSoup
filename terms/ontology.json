@@ -1,0 +1,15 @@
+{
+  "slug": "ontology",
+  "term": "Ontology",
+  "acronym": null,
+  "category": "Data",
+  "short": "An agreed list of the things in a subject and how they relate, written so computers can use it.",
+  "definition": "An ontology spells out what exists in some area and how it fits together. A medical one might say that the flu is an infection, that infections have symptoms, and that 'influenza' means the same thing. With such a map, programs from different hospitals can exchange records without mixing things up. The word comes from philosophy, where it means the study of what exists. An ontology gives the kinds of things and their possible links, while a knowledge graph fills it with actual facts. Making one takes patience, because experts have to agree.",
+  "example": null,
+  "related": [
+    "knowledge-graph",
+    "symbolic-ai",
+    "knowledge-base",
+    "graphrag"
+  ]
+}

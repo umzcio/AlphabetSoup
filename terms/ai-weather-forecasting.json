@@ -1,0 +1,16 @@
+{
+  "slug": "ai-weather-forecasting",
+  "term": "AI Weather Forecasting",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Predicting the weather with a model trained on decades of past weather, rather than by simulating the physics step by step.",
+  "definition": "AI weather forecasting uses models that have learned from about 40 years of records how one state of the atmosphere tends to lead to the next. Once trained, a model can make a 10-day forecast in about a minute, while ordinary forecasts need a supercomputer. Europe's main forecast center, ECMWF, has run one beside its physics-based model since February 2025 and says it does better on many measures, including the paths of tropical storms. A 2026 study found that physics-based models were still better at predicting record heat, cold, and wind.",
+  "example": null,
+  "related": [
+    "ai-for-science",
+    "google-deepmind",
+    "predictive-analytics",
+    "digital-twin",
+    "time-series"
+  ]
+}

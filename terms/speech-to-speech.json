@@ -10,6 +10,7 @@
     "speech-to-text",
     "tts",
     "omni-model",
-    "speech-language-model"
+    "speech-language-model",
+    "voice-agent"
   ]
 }

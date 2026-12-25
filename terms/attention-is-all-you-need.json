@@ -1,0 +1,16 @@
+{
+  "slug": "attention-is-all-you-need",
+  "term": "Attention Is All You Need",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "The 2017 Google research paper that introduced the transformer, the design behind today's chatbots.",
+  "definition": "Attention Is All You Need was written by eight researchers, most of them at Google, to improve machine translation. Earlier systems read a sentence word by word. The paper dropped that and relied on attention, which lets a model look at all words at once and weigh how they relate, so that much of the work can be done side by side and training goes much faster. The title plays on a Beatles song. The transformer it introduced became the basis of BERT, GPT, Claude, and Gemini, and all eight authors later left Google, many of them to start AI companies.",
+  "example": null,
+  "related": [
+    "transformer",
+    "attention",
+    "bert",
+    "gpt",
+    "machine-translation"
+  ]
+}

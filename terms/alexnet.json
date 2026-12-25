@@ -1,0 +1,16 @@
+{
+  "slug": "alexnet",
+  "term": "AlexNet",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "The neural network whose big win in a 2012 image contest convinced many researchers to turn to deep learning.",
+  "definition": "AlexNet was built at the University of Toronto by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton. In the 2012 ImageNet contest it got about 15 percent of the pictures wrong by the contest's measure, while the next best entry got about 26 percent wrong. It had eight layers with weights to learn and was trained on two graphics cards made for video games. Few of its ideas were entirely new, but together with a large dataset and fast chips they worked far better than expected, and within a few years most image recognition used neural networks.",
+  "example": null,
+  "related": [
+    "imagenet",
+    "cnn",
+    "deep-learning",
+    "gpu",
+    "computer-vision"
+  ]
+}

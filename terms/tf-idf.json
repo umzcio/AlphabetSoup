@@ -1,0 +1,16 @@
+{
+  "slug": "tf-idf",
+  "term": "TF-IDF",
+  "acronym": "Term Frequency-Inverse Document Frequency",
+  "category": "Foundations",
+  "short": "A score for how much a word matters in a document: common there, but rare elsewhere.",
+  "definition": "TF-IDF is a classic way to find the words that make a text special. It counts how often a word appears in a document and lowers the score for words that appear in nearly every document. In an article on volcanoes, 'the' scores almost nothing and 'lava' scores high. Search engines have long used it to rank pages, and BM25, a refined version of the idea, is still widely used. It knows nothing about meaning, so 'lava' and 'magma' are unrelated to it, but it is fast and easy to explain.",
+  "example": null,
+  "related": [
+    "bm25",
+    "nlp",
+    "keyword-search",
+    "information-retrieval",
+    "bag-of-words"
+  ]
+}

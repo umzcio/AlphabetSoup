@@ -11,6 +11,7 @@
     "openrouter",
     "llm",
     "openai-api",
-    "ollama"
+    "ollama",
+    "ai-gateway"
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "slug": "oecd-ai-principles",
+  "term": "OECD AI Principles",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Shared guidelines for trustworthy AI, adopted in 2019 and now backed by dozens of countries. They are not binding law.",
+  "definition": "The OECD AI Principles come from the Organisation for Economic Co-operation and Development, a group of mostly wealthy countries. They say that AI should benefit people, respect human rights, be open about how it works, be safe, and have someone answerable for it, and they add advice for governments, such as investing in research. They were updated in May 2024 and had 47 backers in December 2026, the EU among them. Laws and guidance in the EU and the US have taken up the OECD's definition of an AI system.",
+  "example": null,
+  "related": [
+    "responsible-ai",
+    "ai-ethics",
+    "ai-governance",
+    "nist-ai-rmf"
+  ]
+}

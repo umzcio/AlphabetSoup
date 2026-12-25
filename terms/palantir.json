@@ -1,0 +1,16 @@
+{
+  "slug": "palantir",
+  "term": "Palantir",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A US software company that helps armies, governments and firms combine their data and act on it with AI.",
+  "definition": "Palantir is a company, founded in 2003, whose software draws scattered records, maps and sensor data into one view that staff can search and act on. The US military uses its Maven Smart System to pick targets, NATO has bought a version, and other customers include the US immigration agency ICE, England's health service and private firms. Amnesty International and other rights groups say its tools enable mass surveillance and deportations. Palantir answers that customers control their data, which it handles only on their instructions.",
+  "example": null,
+  "related": [
+    "surveillance-ai",
+    "autonomous-weapons",
+    "predictive-policing",
+    "data-privacy",
+    "forward-deployed-engineer"
+  ]
+}

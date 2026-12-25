@@ -11,6 +11,7 @@
     "leaderboard",
     "benchmark-contamination",
     "mmlu",
-    "ground-truth"
+    "ground-truth",
+    "benchmark-saturation"
   ]
 }

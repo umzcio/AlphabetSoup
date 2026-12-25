@@ -1,0 +1,15 @@
+{
+  "slug": "dead-internet-theory",
+  "term": "Dead Internet Theory",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The claim, begun as a conspiracy theory, that most of what is online now comes from bots rather than people.",
+  "definition": "The dead internet theory says that real people have largely left the internet and that bots now talk mostly to each other. It spread from online forums around 2021, in a version that also imagined a deliberate plot, for which there is no evidence. The milder observation behind it is taken more seriously: automated traffic, fake accounts, and AI-written posts make up a large share of what is online. People often mention the theory when they come across AI slop or comment sections full of bots.",
+  "example": null,
+  "related": [
+    "ai-slop",
+    "synthetic-media",
+    "moltbook",
+    "model-collapse"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "voice-mode",
+  "term": "Voice Mode",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "A way to talk with a chatbot out loud and hear it answer, instead of typing.",
+  "definition": "Voice mode is a feature of chatbot apps that turns a chat into a spoken conversation, useful when your hands are busy. Early versions turned your speech into text, wrote a reply and read it aloud, while some later ones can listen as they talk, so you can interrupt them as you would a person. Claude has a voice mode, Google's is called Gemini Live, and OpenAI's is ChatGPT Voice, which retired its older Standard and Advanced versions in December 2026. What is said is usually saved as text in your chat history.",
+  "example": null,
+  "related": [
+    "full-duplex-voice",
+    "speech-to-text",
+    "tts",
+    "voice-agent",
+    "virtual-assistant"
+  ]
+}

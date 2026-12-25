@@ -11,6 +11,7 @@
     "pretraining-corpus",
     "common-crawl",
     "corpus",
-    "training-data"
+    "training-data",
+    "books3"
   ]
 }

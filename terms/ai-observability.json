@@ -1,0 +1,16 @@
+{
+  "slug": "ai-observability",
+  "term": "AI Observability",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "Being able to see from the outside what an AI system did, step by step, and why it went wrong.",
+  "definition": "AI observability is the practice of recording what happens inside an AI app while it runs, so that people can look back at any request. The record, called a trace and kept in a tool such as LangSmith, lists each question sent to the model, each outside tool it used, the time and cost, and the answer. If a travel bot books the wrong date, the trace can show whether it misread the request or got bad data from the airline. This matters more than with ordinary software, because an AI may take different steps each time for the same question.",
+  "example": null,
+  "related": [
+    "telemetry",
+    "model-monitoring",
+    "llmops",
+    "weave",
+    "evaluation"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "lidar",
+  "term": "LiDAR",
+  "acronym": "Light Detection and Ranging",
+  "category": "Hardware & Systems",
+  "short": "A sensor that measures distance by timing reflected laser light, building a 3D picture of what is around it.",
+  "definition": "LiDAR is a sensing method much like radar, but with pulses of laser light, often invisible, in place of radio waves. It works in the dark, but it can't see colors or read signs, and heavy rain can confuse it. Map makers use it from aircraft, and it is built into some robot vacuums and Apple's iPhone Pro models. In self-driving cars its value is debated: Waymo combines it with cameras and radar, while Tesla relies on cameras alone.",
+  "example": null,
+  "related": [
+    "autonomous-vehicle",
+    "depth-estimation",
+    "slam",
+    "waymo",
+    "computer-vision"
+  ]
+}

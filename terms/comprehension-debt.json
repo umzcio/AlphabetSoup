@@ -1,0 +1,16 @@
+{
+  "slug": "comprehension-debt",
+  "term": "Comprehension Debt",
+  "acronym": "Cognitive Debt",
+  "category": "Patterns",
+  "short": "The growing gap between how much code AI has written and how much of it people still understand.",
+  "definition": "Comprehension debt is the loss of understanding that builds up when a team accepts code from AI faster than anyone can properly read it. Like money owed, it can go unnoticed for a while and then cost a lot, for example when something breaks and nobody can explain how that part works. It's easy to miss, because the code may look tidy and pass its tests. Some writers call it cognitive debt, a name that is also used for people's own thinking getting weaker when AI does the work.",
+  "example": null,
+  "related": [
+    "vibe-coding",
+    "agentic-engineering",
+    "code-review-ai",
+    "cognitive-offloading",
+    "agentic-coding"
+  ]
+}

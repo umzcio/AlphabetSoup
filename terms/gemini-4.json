@@ -1,0 +1,16 @@
+{
+  "slug": "gemini-4",
+  "term": "Gemini 4",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Google's AI model generation of autumn 2026, with versions named after elements, such as Argon and Neon.",
+  "definition": "Gemini 4 is a family of Google models for writing, coding and long tasks done in many steps. The first, Argon, went to selected security specialists on September 30, 2026 and to software developers and paying users two weeks later, because Google wanted feedback on its safeguards before a wide release. Carbon, for the hardest work, and Neon followed, and Hydrogen, a faster version, brought Gemini 4 to everyone in the Gemini app and Google Search in November. In December 2026 Google dropped the number, so the models that came next are simply called Gemini Titanium and Gemini Helium.",
+  "example": null,
+  "related": [
+    "gemini",
+    "gemini-flash",
+    "google-deepmind",
+    "fairwind",
+    "frontier-model"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "active-learning",
+  "term": "Active Learning",
+  "acronym": null,
+  "category": "Training",
+  "short": "Letting a model choose which examples people should label next, so fewer labels are needed.",
+  "definition": "Active learning saves on the most expensive part of many AI projects, human labeling. The model looks through unlabeled examples, points to the ones it is least sure about, and asks a person for the answer to just those. A doctor then labels a few hundred unusual scans instead of thousands of ordinary ones. It works best when labels cost a lot and raw data is plentiful. One drawback is that the chosen examples aren't typical, so they can give a skewed picture of the whole.",
+  "example": null,
+  "related": [
+    "labeling",
+    "data-labeling",
+    "supervised-learning",
+    "human-in-the-loop"
+  ]
+}

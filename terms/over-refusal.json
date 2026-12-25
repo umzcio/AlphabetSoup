@@ -1,0 +1,16 @@
+{
+  "slug": "over-refusal",
+  "term": "Over-Refusal",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "When an AI turns down a harmless request because it looks like a harmful one.",
+  "definition": "Over-refusal is the opposite mistake to giving dangerous help. A model that has been trained to be careful may be put off by a single word, refusing to explain how to 'kill' a stuck computer program or to discuss a crime novel. It makes the tool less useful, and it can shut out people with good reasons to ask, such as nurses, teachers, and security researchers. Developers measure both kinds of mistake, because lowering one tends to raise the other.",
+  "example": null,
+  "related": [
+    "refusal",
+    "safety-classifier",
+    "guardrails",
+    "alignment-tax",
+    "helpfulness"
+  ]
+}

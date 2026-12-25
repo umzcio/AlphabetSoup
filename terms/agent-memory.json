@@ -10,6 +10,8 @@
     "memory",
     "episodic-memory",
     "memory-persistence",
-    "context-window"
+    "context-window",
+    "working-memory",
+    "procedural-memory"
   ]
 }

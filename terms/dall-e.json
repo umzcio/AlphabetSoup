@@ -3,8 +3,8 @@
   "term": "DALL-E",
   "acronym": null,
   "category": "Models & Products",
-  "short": "OpenAI's family of text-to-image models that generate pictures from descriptions.",
-  "definition": "DALL-E is OpenAI's family of text-to-image models that generate pictures from plain-language descriptions and support editing, variations, and inpainting (redrawing just a selected part of an image). Later versions moved to a diffusion approach (building an image by gradually clearing away random noise) and improved how closely results follow the prompt, partly by training on richer image captions. DALL-E is integrated into ChatGPT and offered through OpenAI's image API, and remains a widely used proprietary image system.",
+  "short": "OpenAI's first family of text-to-image models, introduced in 2021 and retired in 2026.",
+  "definition": "DALL-E was OpenAI's family of models that generate pictures from plain-language descriptions. The first version appeared in 2021, and DALL-E 2, a year later, helped make AI image generation widely known. Later versions used a diffusion approach (building an image by gradually clearing away random noise) and followed prompts more closely, partly by training on richer image captions. OpenAI has since moved to its GPT Image models, which make the pictures in ChatGPT. It shut off DALL-E 2 and DALL-E 3 for software developers in May 2026.",
   "example": null,
   "related": [
     "openai",

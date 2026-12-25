@@ -1,0 +1,16 @@
+{
+  "slug": "neolab",
+  "term": "Neolab",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A young AI company, usually started by well-known researchers, that raises large sums for long-term research before it has products.",
+  "definition": "A neolab is a research startup, typically led by people who left OpenAI, Google DeepMind, Meta or a university to try an approach that the big labs aren't betting on. Some want models that learn how the physical world behaves, others want systems that improve themselves. Safe Superintelligence, Thinking Machines Lab, Reflection AI and AMI Labs are often given as examples, but investors and reporters use the word loosely. Supporters see room for fresh ideas, while skeptics point out that most of these companies have little or nothing to sell.",
+  "example": null,
+  "related": [
+    "safe-superintelligence",
+    "thinking-machines-lab",
+    "world-model",
+    "neocloud",
+    "ai-bubble"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "oracle",
+  "term": "Oracle",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A US database and cloud company that has become a major builder of data centers for AI, including OpenAI's Stargate.",
+  "definition": "Oracle is a software company, founded in 1977, whose databases keep records for banks, shops and governments. Its business changed when AI companies began to rent computing power from it, above all OpenAI, which signed a contract for several years in 2025. In December 2026 Oracle said its large Stargate site in Abilene, Texas, was finished. It spends more on data centers than its business brings in and covers the gap with loans, share sales and money from customers, so investors treat it as a sign of whether the AI boom can pay off.",
+  "example": null,
+  "related": [
+    "project-stargate",
+    "openai",
+    "datacenter",
+    "ai-bubble",
+    "circular-ai-financing"
+  ]
+}

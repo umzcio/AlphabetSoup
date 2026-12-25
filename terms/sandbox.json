@@ -10,6 +10,7 @@
     "agent-sandbox",
     "agent-permissioning",
     "guardrails",
-    "capability-boundary"
+    "capability-boundary",
+    "code-interpreter"
   ]
 }

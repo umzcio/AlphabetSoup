@@ -11,6 +11,7 @@
     "quantization",
     "ollama",
     "lm-studio",
-    "safetensors"
+    "safetensors",
+    "q4-k-m"
   ]
 }

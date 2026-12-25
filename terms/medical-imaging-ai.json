@@ -1,0 +1,16 @@
+{
+  "slug": "medical-imaging-ai",
+  "term": "Medical Imaging AI",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "AI that examines X-rays, scans and other medical pictures and flags signs of disease for a clinician to check.",
+  "definition": "Medical imaging AI is trained on large sets of images that doctors have already labeled, and hospitals use it to move urgent cases to the front or mark suspicious spots. The strongest evidence comes from breast screening: in a Swedish trial of about 106,000 women, reported in full in 2026, AI helped doctors find more cancers without more false alarms and with less reading work. That was one system in one country, and many such tools do worse on images from other hospitals. In most uses a doctor still makes the diagnosis.",
+  "example": null,
+  "related": [
+    "computer-vision",
+    "image-recognition",
+    "image-segmentation",
+    "automation-bias",
+    "ai-scribe"
+  ]
+}

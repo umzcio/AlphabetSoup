@@ -1,0 +1,16 @@
+{
+  "slug": "procedural-memory",
+  "term": "Procedural Memory",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "An AI agent's stored know-how: the steps and rules for doing a task, rather than facts or past events.",
+  "definition": "Procedural memory is how an AI agent remembers how to do things. In people it is what lets you ride a bike without thinking about it. In an agent it can be a written set of instructions, a saved routine that worked before, or habits learned in training. It is usually named together with semantic memory, which holds facts, and episodic memory, which holds past events. Keeping good procedures means that the agent doesn't have to work out the same job from scratch each time.",
+  "example": null,
+  "related": [
+    "agent-memory",
+    "semantic-memory",
+    "episodic-memory",
+    "skills",
+    "working-memory"
+  ]
+}

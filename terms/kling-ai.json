@@ -1,0 +1,16 @@
+{
+  "slug": "kling-ai",
+  "term": "Kling AI",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A video-making AI from the Chinese company Kuaishou that turns text or pictures into short clips.",
+  "definition": "Kling AI is an online tool, first opened in June 2024, made by Kuaishou, which also runs one of China's big short-video apps. Users describe a scene or upload a picture, and later versions also add speech and sound and keep a character looking the same from shot to shot. Filmmakers, advertisers and social media creators use it, and its rivals include ByteDance's Seedance and Google's Gemini Omni. In 2026 Kling was split off as a company with outside investors, in which Kuaishou still held about two thirds that November.",
+  "example": null,
+  "related": [
+    "video-generation",
+    "seedance",
+    "gemini-omni",
+    "runway",
+    "image-to-video"
+  ]
+}

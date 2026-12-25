@@ -10,6 +10,8 @@
     "cluster",
     "compute-node",
     "liquid-cooling",
-    "gpu"
+    "gpu",
+    "hyperscaler",
+    "ai-energy-use"
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "slug": "ai-gateway",
+  "term": "AI Gateway",
+  "acronym": "LLM Gateway",
+  "category": "Frameworks & Tools",
+  "short": "A checkpoint between an organization's apps and AI models that tracks use, limits cost and handles failures.",
+  "definition": "An AI gateway is a service that sits in the middle, so that every request a company's software sends to models such as Claude or Gemini goes through one place. There, staff can see who uses what, set spending limits, screen out certain content and have requests sent to another model if the first one is down. It can also hold the secret keys for each AI provider, so that they needn't be copied into every app. Cloudflare's AI Gateway and the open-source LiteLLM are two examples.",
+  "example": null,
+  "related": [
+    "litellm",
+    "openrouter",
+    "rate-limit",
+    "ai-observability",
+    "api"
+  ]
+}

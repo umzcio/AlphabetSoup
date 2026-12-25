@@ -11,6 +11,7 @@
     "accelerator",
     "tpu",
     "phi-silica",
-    "gpu"
+    "gpu",
+    "ai-pc"
   ]
 }

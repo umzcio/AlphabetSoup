@@ -1,0 +1,16 @@
+{
+  "slug": "generative-engine-optimization",
+  "term": "Generative Engine Optimization",
+  "acronym": "GEO",
+  "category": "Patterns",
+  "short": "Shaping web content so that AI search tools and chatbots are more likely to mention or cite it.",
+  "definition": "Generative engine optimization, or GEO, is the AI-age cousin of search engine optimization (SEO). SEO tries to get a page high up in a list of links, while GEO tries to get it quoted or named inside an answer written by AI. Typical advice is to state facts clearly, give sources, and build pages that software can read easily. How much it helps is uncertain. AI companies say little about how their systems pick sources, and Google wrote in 2026 that for its own AI answers this work is 'still SEO'. GEO is also called answer engine optimization, or AEO.",
+  "example": null,
+  "related": [
+    "answer-engine",
+    "ai-overviews",
+    "zero-click-search",
+    "crawl",
+    "google"
+  ]
+}

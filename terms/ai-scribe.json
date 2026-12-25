@@ -1,0 +1,16 @@
+{
+  "slug": "ai-scribe",
+  "term": "AI Scribe",
+  "acronym": "Ambient Scribe",
+  "category": "Models & Products",
+  "short": "Software that listens to a medical visit and drafts the notes for the clinician to check and correct.",
+  "definition": "An AI scribe records the conversation, turns it into text, and sorts it into a medical note with symptoms, findings, and a plan. The aim is less typing and more attention for the patient. In a trial at UCLA published in 2025, one of two products cut the time spent on notes by nearly 10% while the other made no clear difference, and doctors sometimes found mistakes that mattered, most often things left out. So the clinician has to check the draft before signing it, and patients should be told that they are being recorded.",
+  "example": null,
+  "related": [
+    "speech-to-text",
+    "summarization",
+    "ai-notetaker",
+    "hallucination",
+    "human-in-the-loop"
+  ]
+}

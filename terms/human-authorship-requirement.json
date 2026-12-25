@@ -1,0 +1,15 @@
+{
+  "slug": "human-authorship-requirement",
+  "term": "Human Authorship Requirement",
+  "acronym": null,
+  "category": "Data",
+  "short": "The US rule that only work created by a person can be copyrighted, so purely AI-made pictures or text can't be.",
+  "definition": "The human authorship requirement comes from long-standing US copyright law, which treats only human beings as authors. It doesn't rule out work made with AI's help: the US Copyright Office says people keep the rights to the parts they created, such as their own drawing or the way they arranged the results, though typing prompts is not enough by itself. In 2025 a US appeals court applied the rule to a picture whose only listed author was a machine, and in March 2026 the Supreme Court declined to review the case. How much human input is enough is judged case by case.",
+  "example": null,
+  "related": [
+    "ai-and-copyright",
+    "ai-art",
+    "generative-ai",
+    "image-generation"
+  ]
+}

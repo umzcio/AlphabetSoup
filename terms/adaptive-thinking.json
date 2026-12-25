@@ -1,0 +1,15 @@
+{
+  "slug": "adaptive-thinking",
+  "term": "Adaptive Thinking",
+  "acronym": null,
+  "category": "Inference & Serving",
+  "short": "When an AI model decides for itself whether to answer at once or think first, and for how long.",
+  "definition": "With adaptive thinking, a model judges how hard a question is and spends effort to match. A greeting gets an instant reply, while a tricky proof gets a long stretch of reasoning first. Many earlier reasoning models thought before every answer, or left it to the user to pick a mode or set a limit. Letting the model decide saves time and money on easy questions, but it can guess wrong and rush something that needed more thought. Some products still let people ask for more or less effort.",
+  "example": null,
+  "related": [
+    "reasoning-model",
+    "thinking-budget",
+    "reasoning-tokens",
+    "overthinking"
+  ]
+}

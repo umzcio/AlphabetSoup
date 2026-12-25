@@ -1,0 +1,16 @@
+{
+  "slug": "robotaxi",
+  "term": "Robotaxi",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A taxi that drives itself, usually ordered through an app, with no human driver at the wheel.",
+  "definition": "A robotaxi is a self-driving car that carries paying passengers inside a set area, while staff at a control center can help it if it gets confused. As of December 2026 robotaxis ran in more than a dozen US cities, led by Waymo, and in several cities in China. A 2026 study by a US insurance research group found that Waymo's cars crashed less often than human drivers. Critics point to cars that blocked fire trucks or passed stopped school buses, and to the jobs of taxi drivers.",
+  "example": null,
+  "related": [
+    "waymo",
+    "autonomous-vehicle",
+    "levels-of-driving-automation",
+    "lidar",
+    "object-detection"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "one-hot-encoding",
+  "term": "One-Hot Encoding",
+  "acronym": null,
+  "category": "Data",
+  "short": "Turning a category such as a color into a row of 0s with a single 1 marking which one it is.",
+  "definition": "One-hot encoding is a way to give categories to a program that only understands numbers. With the colors red, green, and blue, red becomes 1 0 0, green 0 1 0, and blue 0 0 1. Simply numbering them 1, 2, 3 would suggest that blue is 'more' than red, which makes no sense. The method is easy to understand, but it gets unwieldy with thousands of categories. For words it also says nothing about meaning, so language models use embeddings instead, where similar words get similar numbers.",
+  "example": null,
+  "related": [
+    "feature-engineering",
+    "embedding",
+    "vector",
+    "classification"
+  ]
+}

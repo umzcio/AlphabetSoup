@@ -1,0 +1,15 @@
+{
+  "slug": "forward-deployed-engineer",
+  "term": "Forward-Deployed Engineer",
+  "acronym": "FDE",
+  "category": "Organizations",
+  "short": "An engineer from a software or AI company who works closely with a customer to get its product running there.",
+  "definition": "A forward-deployed engineer, or FDE, works inside a customer's organization instead of at the software company's own desks. They learn how the customer works, connect the product to its data and systems, and build whatever is missing. Palantir made the role known, and AI companies such as OpenAI and Anthropic hire for it too, because getting useful results from AI often takes more fitting-in than people expect. The name borrows from the military, where 'forward deployed' means stationed close to the action.",
+  "example": null,
+  "related": [
+    "palantir",
+    "openai",
+    "anthropic",
+    "workflow-automation"
+  ]
+}

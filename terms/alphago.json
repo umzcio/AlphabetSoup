@@ -1,0 +1,16 @@
+{
+  "slug": "alphago",
+  "term": "AlphaGo",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "The DeepMind program that beat Go champion Lee Sedol in 2016, years earlier than experts expected.",
+  "definition": "AlphaGo was built by DeepMind, a London company owned by Google, to play the board game Go, which has far too many positions to calculate through. It learned from human games and then by playing against itself. In March 2016 it beat Lee Sedol, one of the world's best players, by four games to one in Seoul. One of its moves, known as 'move 37', looked like a mistake and turned out to be brilliant. A later version, AlphaZero, learned Go, chess, and shogi from the rules alone, without any human games.",
+  "example": null,
+  "related": [
+    "google-deepmind",
+    "reinforcement-learning",
+    "monte-carlo-tree-search",
+    "self-play",
+    "deep-blue"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "data-drift",
+  "term": "Data Drift",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "When the data a model sees in use no longer looks like the data it was trained on.",
+  "definition": "Data drift is a change in what comes in. A shop's model trained on summer orders meets winter ones, or a camera is replaced and every picture looks slightly different. The model itself hasn't changed, but it now works on unfamiliar ground, and its answers can get worse without any error message. Teams watch for drift by comparing incoming data with the training data, and retrain when the gap grows. It is closely related to concept drift, where the link between the input and the right answer changes.",
+  "example": null,
+  "related": [
+    "concept-drift",
+    "model-monitoring",
+    "out-of-distribution",
+    "mlops"
+  ]
+}

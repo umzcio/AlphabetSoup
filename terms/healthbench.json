@@ -1,0 +1,16 @@
+{
+  "slug": "healthbench",
+  "term": "HealthBench",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "OpenAI's test of how well AI handles health conversations, graded with checklists written by doctors.",
+  "definition": "HealthBench is a set of 5,000 realistic but invented chats, released in May 2025 and free for others to use. An AI writes the next reply in each one, and another AI grades it against points written for that case by a group of 262 physicians, such as whether it tells someone with alarming symptoms to get emergency care. HealthBench Professional, for questions that clinicians ask, followed in April 2026. A high score means that replies contain what doctors look for on paper, not that patients end up healthier.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "rubric",
+    "llm-as-judge",
+    "medical-imaging-ai",
+    "ai-scribe"
+  ]
+}

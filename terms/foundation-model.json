@@ -10,6 +10,7 @@
     "llm",
     "self-supervised-learning",
     "fine-tuning",
-    "frontier-model"
+    "frontier-model",
+    "tabular-foundation-model"
   ]
 }

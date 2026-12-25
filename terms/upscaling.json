@@ -1,0 +1,16 @@
+{
+  "slug": "upscaling",
+  "term": "Upscaling",
+  "acronym": "Super-Resolution",
+  "category": "Multimodal",
+  "short": "Making a small or blurry picture or video larger and sharper, with AI filling in detail that was not in the original.",
+  "definition": "Upscaling is the process of adding pixels to an image or video. Older methods just blend the pixels already there, while AI has learned from many pictures what fine detail usually looks like and adds its best guess. Games use it through software such as NVIDIA's DLSS, and photo apps, TVs, and image generators have similar tools. The added detail can look convincing and still be wrong, so a sharpened picture can't prove what a blurry face looked like, and in 2024 a judge in Washington State barred AI-enhanced video from a murder trial.",
+  "example": null,
+  "related": [
+    "image-editing",
+    "image-to-image",
+    "inpainting",
+    "image-generation",
+    "nvidia"
+  ]
+}

@@ -10,6 +10,7 @@
     "sgd",
     "learning-rate",
     "backpropagation",
-    "optimizer"
+    "optimizer",
+    "gradient"
   ]
 }

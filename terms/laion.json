@@ -1,0 +1,16 @@
+{
+  "slug": "laion",
+  "term": "LAION",
+  "acronym": "Large-scale Artificial Intelligence Open Network",
+  "category": "Data",
+  "short": "A German nonprofit known for huge lists of web images with captions, used to train Stable Diffusion.",
+  "definition": "LAION is a group that publishes free datasets for AI research. Its best-known one, LAION-5B from 2022, holds no pictures but more than five billion web addresses of pictures, each with the text found beside it. In December 2023 Stanford researchers found links to child abuse images in it, and LAION withdrew it and put out a cleaned version in August 2024. A photographer sued LAION in Germany over a copied photo and lost in two courts. In December 2026 Germany's highest civil court put the case on hold and asked the EU's top court how the copyright rules apply.",
+  "example": null,
+  "related": [
+    "stable-diffusion",
+    "common-crawl",
+    "clip",
+    "ai-and-copyright",
+    "training-data"
+  ]
+}

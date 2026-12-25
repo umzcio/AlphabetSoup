@@ -1,0 +1,15 @@
+{
+  "slug": "contrastive-learning",
+  "term": "Contrastive Learning",
+  "acronym": null,
+  "category": "Training",
+  "short": "Teaching a model by showing which things belong together and which don't, such as a photo and its caption.",
+  "definition": "In contrastive learning a model sees pairs. For pairs that match, such as a photo of a dog and the words 'a brown dog', it is adjusted so that both end up close together in its internal space of numbers. Pairs that don't match are pushed apart. No one has to label every picture by hand, because the pairing itself is the lesson. CLIP, which links images and text, was trained this way on hundreds of millions of pairs, and so were many of the embedding models behind search.",
+  "example": null,
+  "related": [
+    "clip",
+    "embedding",
+    "self-supervised-learning",
+    "embedding-model"
+  ]
+}

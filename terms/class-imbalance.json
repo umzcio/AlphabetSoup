@@ -1,0 +1,16 @@
+{
+  "slug": "class-imbalance",
+  "term": "Class Imbalance",
+  "acronym": null,
+  "category": "Data",
+  "short": "When one kind of example is far rarer than another, so a model can look accurate yet miss the rare cases.",
+  "definition": "Class imbalance is common where the interesting cases are rare, as with fraud, disease, or equipment failure. If 1 payment in 1,000 is fraudulent, a model that always says 'fine' is 99.9 percent accurate and completely useless. Accuracy alone is therefore misleading. People ask instead how many of the rare cases were caught (recall) and how many of the alarms were right (precision). Remedies include collecting or generating more rare examples, using fewer of the common ones, or making mistakes on the rare group count for more during training.",
+  "example": null,
+  "related": [
+    "accuracy",
+    "precision",
+    "recall",
+    "data-augmentation",
+    "classification"
+  ]
+}

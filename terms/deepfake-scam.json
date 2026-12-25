@@ -1,0 +1,15 @@
+{
+  "slug": "deepfake-scam",
+  "term": "Deepfake Scam",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Fraud that uses a faked voice, face or video of someone you trust to get money or information.",
+  "definition": "A deepfake scam gives an old trick a convincing disguise: a 'grandchild' calls in tears and needs money, or a 'boss' on a video call orders an urgent payment. When it happens by phone or voice message it is also called vishing, short for 'voice phishing'. In 2024 an employee of the engineering firm Arup in Hong Kong sent about $25 million to criminals after a video call with faked colleagues. The FBI advises people to hang up, call back on a number they have looked up themselves, and agree on a secret word with their family.",
+  "example": null,
+  "related": [
+    "voice-cloning",
+    "deepfake",
+    "deepfake-detection",
+    "liars-dividend"
+  ]
+}

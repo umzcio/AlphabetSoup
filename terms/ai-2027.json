@@ -1,0 +1,16 @@
+{
+  "slug": "ai-2027",
+  "term": "AI 2027",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A widely read 2025 forecast, told as a story, of AI racing past human ability within a few years.",
+  "definition": "AI 2027 is a scenario published in April 2025 by a small group that includes the former OpenAI researcher Daniel Kokotajlo. Month by month it describes AI systems that speed up AI research itself, a race between the United States and China, and two possible endings, one of them the end of humanity. The authors presented it as a best guess, not a certainty. They moved their expected dates later during 2025 and earlier again in 2026. It was read by politicians and widely covered in the press. Critics find its pace unrealistic and its numbers weakly supported.",
+  "example": null,
+  "related": [
+    "ai-timelines",
+    "recursive-self-improvement",
+    "intelligence-explosion",
+    "ai-race",
+    "ai-as-normal-technology"
+  ]
+}

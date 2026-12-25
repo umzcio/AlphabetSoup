@@ -1,0 +1,16 @@
+{
+  "slug": "ai-notetaker",
+  "term": "AI Notetaker",
+  "acronym": "AI Meeting Assistant",
+  "category": "Models & Products",
+  "short": "A tool that records or joins a meeting, writes down what is said and sums it up.",
+  "definition": "An AI notetaker turns speech into text, works out who said what, and uses a language model to pull out the main points and tasks. Some are built into Zoom, Microsoft Teams, or Google Meet, while others join the call as an extra participant. The summaries can contain mistakes, so someone who was there should check them. Some US states, such as California and Illinois, require everyone's consent before a conversation is recorded, and some universities ban outside notetakers because they send private talks to another company.",
+  "example": null,
+  "related": [
+    "speech-to-text",
+    "summarization",
+    "ai-scribe",
+    "speaker-diarization",
+    "shadow-ai"
+  ]
+}

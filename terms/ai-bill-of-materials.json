@@ -1,0 +1,16 @@
+{
+  "slug": "ai-bill-of-materials",
+  "term": "AI Bill of Materials",
+  "acronym": "AI-BOM",
+  "category": "Safety & Alignment",
+  "short": "An ingredient list for an AI system, naming the models, data and software it is made from.",
+  "definition": "An AI bill of materials is a structured record kept for an AI system that says where its training data came from, how its models were made and which outside software it relies on. It extends the software bill of materials, which security teams use to see quickly whether a product contains a part with a known flaw. In May 2026 the US cyber agency CISA and partners from the other G7 countries and the EU published suggested minimum contents. The guidance is voluntary, and its authors say a list alone isn't enough to keep a system secure.",
+  "example": null,
+  "related": [
+    "model-card",
+    "data-lineage",
+    "ai-governance",
+    "dataset-datasheet",
+    "owasp-top-10-llm"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "wake-word",
+  "term": "Wake Word",
+  "acronym": "Hotword",
+  "category": "Multimodal",
+  "short": "The word or phrase, such as 'Alexa' or 'Hey Siri', that a device listens for before it starts paying attention.",
+  "definition": "A wake word is the cue that tells a voice assistant the next words are meant for it. A small program on the device listens for that one sound all the time, and the device is meant to send audio to the company's servers only after a match. Mistakes happen: a 2020 study found hundreds of other words and sounds, many of them from TV shows and news, that set off smart speakers by accident, so private talk can reach a company without anyone noticing. Speakers such as Amazon's Echo have a button that switches the microphones off.",
+  "example": null,
+  "related": [
+    "virtual-assistant",
+    "speech-recognition",
+    "edge-ai",
+    "alexa",
+    "siri"
+  ]
+}

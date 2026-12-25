@@ -1,0 +1,16 @@
+{
+  "slug": "confidence-score",
+  "term": "Confidence Score",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A number a model gives with its answer to say how sure it is, which isn't proof that it's right.",
+  "definition": "A confidence score goes with a model's prediction, for example '94 percent cat'. Programs use it to decide what happens next: a document scanner may accept high scores and send low ones to a person. The number comes from the model itself, so it can be wrong in both directions, and many models are too sure of themselves, above all on things unlike their training data. How well such scores match reality is called calibration. When a chatbot writes that it is 90 percent certain, that is text and not a measurement.",
+  "example": null,
+  "related": [
+    "calibration",
+    "classifier",
+    "decision-threshold",
+    "probability",
+    "logits"
+  ]
+}

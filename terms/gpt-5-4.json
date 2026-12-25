@@ -11,6 +11,7 @@
     "gpt",
     "gpt-4o",
     "multimodal-model",
-    "reasoning-model"
+    "reasoning-model",
+    "gpt-5"
   ]
 }

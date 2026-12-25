@@ -1,0 +1,16 @@
+{
+  "slug": "ai-pause-letter",
+  "term": "AI Pause Letter",
+  "acronym": "Pause Giant AI Experiments",
+  "category": "Safety & Alignment",
+  "short": "A March 2023 open letter asking labs to stop training the most powerful AI systems for six months.",
+  "definition": "The AI pause letter, titled 'Pause Giant AI Experiments', was published by the Future of Life Institute shortly after GPT-4 came out. It asked all labs to stop training systems more powerful than GPT-4 for at least six months, and governments to step in if they didn't. More than 30,000 people signed, among them Elon Musk and the AI researchers Yoshua Bengio and Stuart Russell. No major lab paused in response. Critics called it impractical or said that it fed the hype, but it helped move worries about advanced AI into public debate.",
+  "example": null,
+  "related": [
+    "ai-safety",
+    "gpt-4",
+    "existential-risk",
+    "ai-governance",
+    "ai-race"
+  ]
+}

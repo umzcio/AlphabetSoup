@@ -11,6 +11,7 @@
     "foundation-model",
     "pretraining",
     "domain-adaptation",
-    "continued-pretraining"
+    "continued-pretraining",
+    "meta-learning"
   ]
 }

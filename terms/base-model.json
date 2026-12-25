@@ -1,0 +1,16 @@
+{
+  "slug": "base-model",
+  "term": "Base Model",
+  "acronym": "Pretrained Model",
+  "category": "Training",
+  "short": "A model fresh from its first big training on raw text, before it is taught to chat or follow instructions.",
+  "definition": "A base model has learned from huge amounts of text to predict what comes next, and nothing more. Ask it a question and it may answer, or it may carry on with a list of similar questions, because it continues text instead of helping a person. Further training on examples and feedback turns it into an 'instruct' or 'chat' model, the kind behind chatbots. Developers like base models as a starting point for their own versions, which is why open-weight models are often published in both forms.",
+  "example": null,
+  "related": [
+    "pretraining",
+    "post-training",
+    "instruction-tuning",
+    "fine-tuning",
+    "open-weights"
+  ]
+}

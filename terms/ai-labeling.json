@@ -1,0 +1,16 @@
+{
+  "slug": "ai-labeling",
+  "term": "AI Labeling",
+  "acronym": "AI Disclosure",
+  "category": "Safety & Alignment",
+  "short": "Telling people that something was made by AI, or that they are talking to a machine.",
+  "definition": "AI labeling can be a note on a picture, a notice at the start of a chat, or a hidden marker in a file that software can read. The EU AI Act began to require all three in August 2026: deepfakes must be labeled, chatbots must say they are AI unless that is obvious, and AI tools must mark what they make, though older tools had until December to add the marks. China's detailed labeling rules took effect in September 2025, and California has required hidden markers in AI-made pictures, video, and sound since August 2026. Someone who wants to deceive can still leave a label off or strip it out.",
+  "example": null,
+  "related": [
+    "watermarking",
+    "content-credentials",
+    "synthetic-media",
+    "ai-detector",
+    "eu-ai-act"
+  ]
+}

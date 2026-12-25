@@ -11,6 +11,7 @@
     "evaluation",
     "ground-truth",
     "safety-eval",
-    "human-feedback"
+    "human-feedback",
+    "healthbench"
   ]
 }

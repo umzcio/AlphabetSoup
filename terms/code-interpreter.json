@@ -1,0 +1,16 @@
+{
+  "slug": "code-interpreter",
+  "term": "Code Interpreter",
+  "acronym": "Code Execution",
+  "category": "Patterns",
+  "short": "A tool that lets a chatbot write and run code in a safe space to do sums, read files or draw charts.",
+  "definition": "A code interpreter is a tool that gives a chatbot a small computer of its own, usually cut off from the internet and from your machine. Language models are unreliable at long sums, so instead of guessing, the model writes a short program, runs it and reads the result, and it can try again if the program fails. OpenAI used the name for a ChatGPT feature in 2023 and still does for developers, while Anthropic calls its version code execution. The answer can still be wrong if the program misreads your file or your question.",
+  "example": null,
+  "related": [
+    "tool-use",
+    "sandbox",
+    "code-generation",
+    "jupyter-notebook",
+    "program-of-thought"
+  ]
+}

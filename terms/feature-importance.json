@@ -1,0 +1,15 @@
+{
+  "slug": "feature-importance",
+  "term": "Feature Importance",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A ranking of which inputs a model relies on most when it makes predictions.",
+  "definition": "Feature importance tells you what a model pays attention to overall. For house prices, location and size might come out on top and the color of the door at the bottom. One simple way to measure it is to shuffle the values of one input and see how much worse the predictions get. The ranking helps people find mistakes, drop useless data, and notice when a model leans on something it shouldn't. It describes the model and not the world: an input can rank high without causing anything.",
+  "example": null,
+  "related": [
+    "feature",
+    "explainability",
+    "shap",
+    "random-forest"
+  ]
+}

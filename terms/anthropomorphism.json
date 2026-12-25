@@ -1,0 +1,16 @@
+{
+  "slug": "anthropomorphism",
+  "term": "Anthropomorphism",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Seeing human feelings, thoughts or intentions in something that isn't human, such as a chatbot.",
+  "definition": "Anthropomorphism is the human habit of treating things as if they were people, from naming a car to feeling that a chatbot cares. With chatbots the pull is strong, because they answer in fluent, friendly sentences and often say 'I'. The same reaction to computers is called the ELIZA effect, after a simple 1960s chatbot that some users confided in. It can make AI pleasant to use, but it can also lead people to trust it too much, grow attached to it, or assume that it understands more than it does.",
+  "example": null,
+  "related": [
+    "eliza",
+    "chatbot",
+    "ai-companion",
+    "ai-consciousness",
+    "ai-psychosis"
+  ]
+}

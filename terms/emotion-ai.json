@@ -1,0 +1,15 @@
+{
+  "slug": "emotion-ai",
+  "term": "Emotion AI",
+  "acronym": "Affective Computing",
+  "category": "Safety & Alignment",
+  "short": "AI that tries to read how people feel from their face, voice or words. How well it works is disputed.",
+  "definition": "Emotion AI, part of a research field called affective computing, matches signals such as a frown or a raised voice to labels like 'angry' or 'happy'. It has been tried in classrooms, in testing how viewers respond to ads, and in games. The doubt is whether such signals show what someone feels: a 2019 review of the research found that faces alone are not a reliable guide, and the EU AI Act cites similar concerns. Since February 2025 the EU has banned reading emotions at work and in schools, except for medical or safety reasons.",
+  "example": null,
+  "related": [
+    "sentiment-analysis",
+    "facial-recognition",
+    "prohibited-ai-practices",
+    "ai-companion"
+  ]
+}

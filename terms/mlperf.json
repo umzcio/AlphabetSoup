@@ -1,0 +1,16 @@
+{
+  "slug": "mlperf",
+  "term": "MLPerf",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "A shared set of speed tests for comparing how fast computers train and run AI models.",
+  "definition": "MLPerf is a family of benchmarks started in 2018 by engineers from companies and universities and run by their joint organization, MLCommons. Chip makers, server makers and cloud companies do the same AI job under the same rules, such as training a model to a set quality, and competitors review the results before they are published. The scores show how fast a system is, not how good an AI's answers are. Taking part is voluntary, so a company can choose which results to send in and which to put in its press release.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "nvidia",
+    "gpu",
+    "throughput",
+    "inference"
+  ]
+}

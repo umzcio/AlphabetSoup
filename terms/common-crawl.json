@@ -11,6 +11,7 @@
     "c4",
     "the-pile",
     "pretraining-corpus",
-    "data-filtering"
+    "data-filtering",
+    "laion"
   ]
 }

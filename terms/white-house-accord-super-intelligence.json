@@ -1,0 +1,15 @@
+{
+  "slug": "white-house-accord-super-intelligence",
+  "term": "White House Accord on Super Intelligence",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A voluntary pledge of September 2026 in which leading US AI companies promised checks and audits on their strongest models.",
+  "definition": "The White House Accord on Super Intelligence was signed by the US president and leaders of Google, Anthropic, Meta, OpenAI, xAI, and NVIDIA; 'Super Intelligence' is the US government's name for AI. Each company is to watch its models for dangers such as cyberattacks or help with weapons, have an internal team and an outside auditor check those controls, and let a board committee oversee the work. The accord isn't legally binding and names no regulator or penalty. In December 2026 Amazon and Microsoft joined, and all eight companies said they would have an outside auditor in place by the end of the year.",
+  "example": null,
+  "related": [
+    "si-terminology",
+    "frontier-model",
+    "ai-audit",
+    "frontier-safety-framework"
+  ]
+}

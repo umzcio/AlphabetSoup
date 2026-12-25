@@ -1,0 +1,15 @@
+{
+  "slug": "capability-overhang",
+  "term": "Capability Overhang",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The gap between what an AI can already do and what people have so far got it to do.",
+  "definition": "A capability overhang exists when a technology is more able than its everyday use suggests. With AI, abilities often turn up after release, when someone finds a better way to ask, adds tools, or builds a product around the model. ChatGPT is the usual example: developers had been able to use similar models for months, and a simple chat window made millions of people notice. Safety researchers use the term as a warning, since abilities that nobody has noticed can surface suddenly.",
+  "example": null,
+  "related": [
+    "frontier-model",
+    "emergent-abilities",
+    "scaffolding",
+    "prompt-engineering"
+  ]
+}

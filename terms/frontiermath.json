@@ -10,6 +10,7 @@
     "benchmark",
     "evaluation",
     "reasoning-model",
-    "gpqa"
+    "gpqa",
+    "epoch-ai"
   ]
 }

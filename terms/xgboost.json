@@ -1,0 +1,16 @@
+{
+  "slug": "xgboost",
+  "term": "XGBoost",
+  "acronym": "Extreme Gradient Boosting",
+  "category": "Frameworks & Tools",
+  "short": "A popular free tool that builds many small decision trees in turn to make predictions from tables of data.",
+  "definition": "XGBoost is an open-source library for gradient boosting, a method that adds one small decision tree after another, each correcting the mistakes of those before it. Released in 2014, it became famous for its part in winning many data science competitions, and banks, insurers, and shops use it for predictions such as which loans will be repaid. For tables of numbers and categories it is often as good as a neural network or better, while being quicker to train and easier to inspect.",
+  "example": null,
+  "related": [
+    "gradient-boosting",
+    "decision-tree",
+    "ensemble-learning",
+    "random-forest",
+    "kaggle"
+  ]
+}

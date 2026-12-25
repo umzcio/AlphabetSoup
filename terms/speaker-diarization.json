@@ -1,0 +1,16 @@
+{
+  "slug": "speaker-diarization",
+  "term": "Speaker Diarization",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "Working out who spoke when in a recording, so a transcript can label each speaker.",
+  "definition": "Speaker diarization, named after the word 'diary', cuts a recording into stretches of speech and groups the ones that sound like the same voice. The result is usually 'Speaker 1' and 'Speaker 2' rather than names, unless the tool has a sample of someone's voice or a person fills them in. Meeting note-takers, interview software, and call centers use it together with speech-to-text. It makes more mistakes when people talk over each other, so it is wise to check the labels before quoting anyone.",
+  "example": null,
+  "related": [
+    "speech-to-text",
+    "asr",
+    "whisper",
+    "ai-notetaker",
+    "ai-scribe"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "zero-data-retention",
+  "term": "Zero Data Retention",
+  "acronym": "ZDR",
+  "category": "Data",
+  "short": "An agreement that an AI provider won't store a customer's prompts and answers once a request is done.",
+  "definition": "Zero data retention is a term in a business contract with an AI company, meant for organizations that handle sensitive data. Normally a provider may keep requests for a while, often 30 days, to check for misuse, and this term stops that. It has limits: the provider must approve it, some features and models aren't covered, and content can still be kept if the law requires it or misuse is suspected. Ordinary personal accounts don't get it, so a private person using ChatGPT or Claude shouldn't assume it applies.",
+  "example": null,
+  "related": [
+    "data-privacy",
+    "data-governance",
+    "temporary-chat",
+    "api",
+    "personally-identifiable-information"
+  ]
+}

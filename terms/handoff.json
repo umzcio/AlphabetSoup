@@ -1,0 +1,16 @@
+{
+  "slug": "handoff",
+  "term": "Handoff",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "One AI agent passing a task, with what is known so far, to another agent or to a person.",
+  "definition": "A handoff is the moment when an AI agent stops and someone or something better suited takes over. A shop's first agent might work out that a customer wants money back, then send them to an agent that handles refunds, along with the order number and what has been said. Many customer-service bots hand over to a human when the customer asks for one or when the bot can't tell what they need. What gets passed along matters, because without the history the customer has to start again.",
+  "example": null,
+  "related": [
+    "agent-swarm",
+    "agents-sdk",
+    "routing-agent",
+    "customer-service-ai",
+    "human-in-the-loop"
+  ]
+}

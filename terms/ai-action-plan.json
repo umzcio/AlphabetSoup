@@ -1,0 +1,16 @@
+{
+  "slug": "ai-action-plan",
+  "term": "AI Action Plan",
+  "acronym": "America's AI Action Plan",
+  "category": "Safety & Alignment",
+  "short": "The US government's July 2025 plan for leading in AI through fewer rules, more data centers and AI exports.",
+  "definition": "The AI Action Plan sets out more than 90 steps for federal agencies under three headings: speed up innovation, build infrastructure, and lead abroad. It asks for faster permits for data centers and chip factories, support for open-source and open-weight models, stricter enforcement of chip export controls, and government contracts only for language models free of what it calls ideological bias. It is a plan, not a law. In a Brookings Institution review, one writer welcomed its support for open models, while several others said it pays too little attention to safety and accountability.",
+  "example": null,
+  "related": [
+    "ai-race",
+    "export-controls",
+    "ai-preemption",
+    "open-weights",
+    "datacenter"
+  ]
+}

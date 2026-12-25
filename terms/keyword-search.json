@@ -1,0 +1,15 @@
+{
+  "slug": "keyword-search",
+  "term": "Keyword Search",
+  "acronym": "Lexical Search",
+  "category": "Patterns",
+  "short": "Finding documents that contain the words you typed, rather than ones with a similar meaning.",
+  "definition": "Keyword search looks for exact words. It is quick, easy to understand, and hard to beat for names, product codes, and error messages, where one precise term matters. Its weakness is wording: a search for 'car' misses a page that only says 'automobile'. Semantic search, which compares meanings, has the opposite strengths, so many systems combine the two in what is called hybrid search. BM25 is the standard method for ranking keyword results.",
+  "example": null,
+  "related": [
+    "semantic-search",
+    "hybrid-search",
+    "bm25",
+    "information-retrieval"
+  ]
+}

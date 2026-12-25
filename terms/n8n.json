@@ -1,0 +1,16 @@
+{
+  "slug": "n8n",
+  "term": "n8n",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "A tool for linking apps and AI models into automated workflows by connecting boxes on a screen.",
+  "definition": "n8n, pronounced 'n-eight-n', is a program for automating office chores, first released in 2019 by a Berlin company of the same name. When an email arrives, for example, it can have an AI model sum it up and post the summary in a team chat, and some steps can be AI agents that choose what to do next. People can run it on their own computer or pay for an online version. The code is public, but the license bars selling it as a rival service, so the company calls it fair-code rather than open source.",
+  "example": null,
+  "related": [
+    "workflow-automation",
+    "agentic-workflow",
+    "webhook",
+    "robotic-process-automation",
+    "connector"
+  ]
+}

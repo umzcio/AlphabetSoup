@@ -1,0 +1,16 @@
+{
+  "slug": "probability-distribution",
+  "term": "Probability Distribution",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A list or curve showing every possible outcome and how likely each one is.",
+  "definition": "A probability distribution spreads 100 percent over everything that could happen. For a fair die, each of the six faces gets one sixth. A language model does something similar at every step: it gives each word in its vocabulary a probability and then picks one, and settings such as temperature make that choice bolder or safer. Seeing the whole distribution instead of only the top answer tells you how sure the model is. Learning a distribution well enough to draw fresh examples from it is also the idea behind generative AI.",
+  "example": null,
+  "related": [
+    "probability",
+    "softmax",
+    "logits",
+    "sampling",
+    "temperature"
+  ]
+}

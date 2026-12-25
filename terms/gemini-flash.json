@@ -11,6 +11,7 @@
     "google-deepmind",
     "gemini-ultra",
     "latency",
-    "context-window"
+    "context-window",
+    "gemini-4"
   ]
 }

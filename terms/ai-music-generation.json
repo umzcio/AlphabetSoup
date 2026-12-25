@@ -1,0 +1,16 @@
+{
+  "slug": "ai-music-generation",
+  "term": "AI Music Generation",
+  "acronym": "Text-to-Music",
+  "category": "Multimodal",
+  "short": "Making songs or instrumental music with AI, often from a short written description of the style and words.",
+  "definition": "AI music generation relies on models trained on recorded music: in an app such as Suno, a line like 'sad country song about a lost dog' becomes a finished track, sung and played. The streaming service Deezer said in July 2026 that AI tracks had passed half of its daily uploads, though they made up only a few percent of listening. The big record companies sued Suno and a rival, Udio, in 2024 for training on their songs without permission. Some have since signed license deals, but Universal and Sony were still suing Suno in December 2026.",
+  "example": null,
+  "related": [
+    "suno",
+    "ai-and-copyright",
+    "generative-ai",
+    "voice-cloning",
+    "ai-art"
+  ]
+}

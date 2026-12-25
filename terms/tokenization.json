@@ -11,6 +11,7 @@
     "tokenizer",
     "byte-pair-encoding",
     "vocabulary",
-    "context-window"
+    "context-window",
+    "stemming-and-lemmatization"
   ]
 }

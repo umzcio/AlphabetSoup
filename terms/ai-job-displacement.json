@@ -1,0 +1,15 @@
+{
+  "slug": "ai-job-displacement",
+  "term": "AI Job Displacement",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "People losing their jobs because machines or software, now including AI, take over the work.",
+  "definition": "AI job displacement is the loss of jobs when AI takes over tasks that people were paid to do, such as customer support, translation, or routine office work. How large the effect will be is disputed. Some heads of AI companies expect heavy losses, especially in entry-level office jobs. Many economists expect a smaller or slower change and point out that earlier waves of automation also created new kinds of work. AI often replaces parts of a job before it replaces the whole job, and it is hard to tell how many layoffs blamed on AI are really caused by it.",
+  "example": null,
+  "related": [
+    "automation",
+    "knowledge-work",
+    "gdpval",
+    "remote-labor-index"
+  ]
+}

@@ -10,6 +10,7 @@
     "data-curation",
     "pretraining-corpus",
     "distillation",
-    "fine-tuning"
+    "fine-tuning",
+    "peak-data"
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "slug": "monte-carlo-tree-search",
+  "term": "Monte Carlo Tree Search",
+  "acronym": "MCTS",
+  "category": "Patterns",
+  "short": "Choosing a move by playing out many possible futures and focusing on the branches that look best.",
+  "definition": "Monte Carlo tree search plans ahead by trying things out. From the present position it tries a move, imagines how things could go on, notes whether that went well, and repeats this thousands of times, spending more tries on moves that keep doing well. It needs no complete map of the game, which would be impossible for Go. AlphaGo combined it with neural networks that suggested good moves and judged positions. Researchers have also used it to let language models explore several lines of reasoning before answering.",
+  "example": null,
+  "related": [
+    "alphago",
+    "reinforcement-learning",
+    "language-agent-tree-search",
+    "planning",
+    "tree-of-thoughts"
+  ]
+}

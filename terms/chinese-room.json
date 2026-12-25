@@ -1,0 +1,16 @@
+{
+  "slug": "chinese-room",
+  "term": "Chinese Room",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A thought experiment arguing that following rules to give good answers isn't the same as understanding.",
+  "definition": "The Chinese Room was proposed by the American philosopher John Searle in 1980. Someone who knows no Chinese sits in a room with a rule book that says which symbols to send back for any symbols that come in. To people outside, the answers look as if they came from a fluent speaker, yet the person in the room understands nothing. Searle concluded that a computer running a program doesn't understand either. One common reply is that the whole system understands, even if the person inside does not. Language models have made the old argument topical again.",
+  "example": null,
+  "related": [
+    "turing-test",
+    "agi",
+    "ai-consciousness",
+    "stochastic-parrot",
+    "symbolic-ai"
+  ]
+}

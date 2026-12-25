@@ -1,0 +1,16 @@
+{
+  "slug": "reward",
+  "term": "Reward",
+  "acronym": "Reward Function",
+  "category": "Training",
+  "short": "The score an agent gets for its actions in reinforcement learning, which it tries to make as high as possible.",
+  "definition": "A reward is the signal that tells a learning system how well it is doing: points won in a game, a robot staying upright, a thumbs-up from a person. In reinforcement learning the system tries things out and gradually favors whatever brings in more reward over time. Deciding what to reward is the difficult part, because the system goes after exactly what is measured, which may not be what was meant. When it finds a shortcut to a high score without doing the real task, that is called reward hacking.",
+  "example": null,
+  "related": [
+    "reinforcement-learning",
+    "reward-model",
+    "reward-hacking",
+    "policy",
+    "specification-gaming"
+  ]
+}

@@ -10,6 +10,8 @@
     "inpainting",
     "image-to-image",
     "diffusion-model",
-    "image-generation"
+    "image-generation",
+    "adobe-firefly",
+    "upscaling"
   ]
 }

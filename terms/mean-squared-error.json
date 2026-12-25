@@ -1,0 +1,15 @@
+{
+  "slug": "mean-squared-error",
+  "term": "Mean Squared Error",
+  "acronym": "MSE",
+  "category": "Evaluation",
+  "short": "A score for number predictions: average the squares of the misses, so big misses count much more.",
+  "definition": "Mean squared error tells you how far a model's predicted numbers are from the real ones. For each prediction you take the difference, multiply it by itself, and average the results. Squaring turns every miss into a positive number and punishes large ones: being off by 10 counts a hundred times as much as being off by 1. It is the usual measure for tasks such as guessing house prices. Because a few wild cases can dominate it, people also use the mean absolute error, which treats all misses in proportion.",
+  "example": null,
+  "related": [
+    "regression",
+    "loss-function",
+    "linear-regression",
+    "outlier"
+  ]
+}

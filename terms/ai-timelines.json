@@ -1,0 +1,16 @@
+{
+  "slug": "ai-timelines",
+  "term": "AI Timelines",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Guesses about when AI will reach milestones, such as matching people at most kinds of work.",
+  "definition": "AI timelines are forecasts, and they differ enormously. In surveys of AI researchers the answers range from a few years to more than a century, and the middle of those estimates has moved closer over time. Heads of AI companies tend to name earlier dates than outside experts. Much depends on the definition, because 'human-level AI' can mean many things. People with 'short timelines' often argue for urgent safety work. Predictions of machines as smart as people have been made since the 1950s, and the early ones were wrong.",
+  "example": null,
+  "related": [
+    "agi",
+    "ai-2027",
+    "superintelligence",
+    "p-doom",
+    "scaling-laws"
+  ]
+}

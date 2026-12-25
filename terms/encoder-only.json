@@ -11,6 +11,7 @@
     "encoder-decoder",
     "embedding",
     "classification",
-    "semantic-search"
+    "semantic-search",
+    "bert"
   ]
 }

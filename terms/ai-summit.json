@@ -1,0 +1,15 @@
+{
+  "slug": "ai-summit",
+  "term": "AI Summit",
+  "acronym": "AI Safety Summit",
+  "category": "Safety & Alignment",
+  "short": "A series of world meetings on AI, begun at Bletchley Park in 2023 and held since in Seoul, Paris and New Delhi.",
+  "definition": "The AI Summit brings together governments, AI companies, and researchers. At the first, 28 countries and the EU, with the US and China among them, agreed to work together on the risks of the most advanced AI. Later meetings put more weight on economic growth and on sharing AI's benefits, and the word 'safety' left the name. The declarations aren't binding, and the US and UK declined to sign the one from Paris in 2025; the fifth summit is planned for Geneva in June 2027.",
+  "example": null,
+  "related": [
+    "ai-safety",
+    "ai-governance",
+    "international-ai-safety-report",
+    "ai-safety-institute"
+  ]
+}

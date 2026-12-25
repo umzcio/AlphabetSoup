@@ -1,0 +1,16 @@
+{
+  "slug": "intel",
+  "term": "Intel",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A long-standing US chip maker, best known for PC processors, that also builds AI chips and makes chips for other companies.",
+  "definition": "Intel, founded in 1968, is the company whose processors have run most PCs since the 1980s. NVIDIA overtook it in AI, because training models suits graphics chips better than ordinary processors. As of December 2026 Intel was preparing a graphics chip made for running finished models in data centers, and it was seeking more orders to make other companies' chips in its US factories, as TSMC does. In August 2025 the US government took about 10 percent of the company, turning promised grants into shares, an unusual step meant to keep advanced chip making in the country.",
+  "example": null,
+  "related": [
+    "nvidia",
+    "amd",
+    "cpu",
+    "chips-act",
+    "tsmc"
+  ]
+}

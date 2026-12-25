@@ -1,0 +1,15 @@
+{
+  "slug": "slopaganda",
+  "term": "Slopaganda",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Low-quality propaganda made with generative AI and spread widely online; Oxford's Word of the Year for 2026.",
+  "definition": "Slopaganda blends 'slop', careless AI-made content, with 'propaganda'. The word dates from the 1920s, when it meant something poorly made, and took on its AI sense around 2024. Unlike a deepfake that tries to pass as real, slopaganda is often plainly absurd, and works by stirring feelings and repeating a simple message. AI makes it cheap to produce in bulk and to aim at particular groups, and Oxford's editors say it can shape how people see the world even when it is obviously fake.",
+  "example": null,
+  "related": [
+    "ai-slop",
+    "deepfake",
+    "synthetic-media",
+    "liars-dividend"
+  ]
+}

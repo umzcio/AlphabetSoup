@@ -1,0 +1,16 @@
+{
+  "slug": "decision-threshold",
+  "term": "Decision Threshold",
+  "acronym": "Classification Threshold",
+  "category": "Evaluation",
+  "short": "The cutoff score above which a system says yes; moving it trades false alarms for missed cases.",
+  "definition": "A decision threshold is the line between yes and no. Many models only give a score, and someone has to choose the cutoff. A spam filter might block everything above 0.9. Lower the cutoff and it catches more spam, along with more genuine mail. Raise it and the reverse happens. The right place depends on which mistake is worse, so a cancer test is set differently from a music recommendation. It is a human choice with real consequences, and when a system treats groups differently, it is one of the first things to look at.",
+  "example": null,
+  "related": [
+    "classifier",
+    "confidence-score",
+    "false-positive",
+    "roc-auc",
+    "precision"
+  ]
+}

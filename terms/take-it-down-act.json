@@ -1,0 +1,15 @@
+{
+  "slug": "take-it-down-act",
+  "term": "Take It Down Act",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A US law that makes online platforms remove intimate images shared without consent, AI fakes included, within 48 hours of a request.",
+  "definition": "The Take It Down Act, signed in May 2025, made it a federal crime to share, or threaten to share, an intimate picture of someone without their consent, real or AI-made. Since May 2026, social media, messaging, image-sharing, and gaming services must also let people report such pictures and must look for identical copies. The Federal Trade Commission, the US consumer watchdog, can seek fines from services that don't comply. Digital rights groups such as the Electronic Frontier Foundation warn that the short deadline will push services to remove lawful posts too.",
+  "example": null,
+  "related": [
+    "nudify-app",
+    "deepfake",
+    "deepfake-detection",
+    "synthetic-media"
+  ]
+}

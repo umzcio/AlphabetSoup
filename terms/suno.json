@@ -1,0 +1,16 @@
+{
+  "slug": "suno",
+  "term": "Suno",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "An app that makes complete songs, with singing and instruments, from a written description.",
+  "definition": "Suno is a music generator from a US company, open to the public since December 2023, that turns pasted lyrics or a described style into a finished track you can edit or extend. In 2024 record labels sued Suno and its rival Udio for copying songs to train their models. Udio settled with Universal and Warner in late 2025, and Suno settled with Warner, which licensed its music to it. Universal and Sony sued Suno again in September 2026, claiming that its newer models learned from the older ones, while Suno says it used licensed music and songs made by its users.",
+  "example": null,
+  "related": [
+    "ai-music-generation",
+    "ai-and-copyright",
+    "training-data",
+    "data-license",
+    "elevenlabs"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "asml",
+  "term": "ASML",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "The Dutch company that is the only maker of the extreme ultraviolet light machines needed to print the most advanced chips.",
+  "definition": "ASML is a company that builds lithography machines, which use light to print the tiny patterns of a chip onto a disc of silicon. The finest patterns need extreme ultraviolet light (EUV), which its machines make by hitting droplets of molten tin with a laser 50,000 times a second. TSMC and other makers of leading AI chips depend on them, and Dutch rules, backed by US pressure, bar their sale to China. In December 2026 the US Congress passed a bill meant to limit sales and repairs of ASML's less advanced machines there too, but on December 24 it still needed the president's signature.",
+  "example": null,
+  "related": [
+    "tsmc",
+    "export-controls",
+    "chips-act",
+    "nvidia",
+    "intel"
+  ]
+}

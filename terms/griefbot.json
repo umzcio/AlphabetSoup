@@ -1,0 +1,16 @@
+{
+  "slug": "griefbot",
+  "term": "Griefbot",
+  "acronym": "Deadbot",
+  "category": "Models & Products",
+  "short": "A chatbot that imitates a person who has died, built from the messages and recordings they left behind.",
+  "definition": "A griefbot is software that lets mourners chat with an AI version of someone they have lost. A language model is given the person's texts, emails, or social media posts and answers in a similar style, sometimes with a cloned voice or a moving face. A few small studies found that it comforted some mourners, but nobody knows whether it helps or harms over time, and some experts fear it could make a loss harder to accept. Ethicists also ask whether the dead person agreed, and whether a company might use a loved one's voice to sell things.",
+  "example": null,
+  "related": [
+    "ai-companion",
+    "voice-cloning",
+    "digital-replica",
+    "deepfake",
+    "data-privacy"
+  ]
+}

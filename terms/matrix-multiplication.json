@@ -1,0 +1,16 @@
+{
+  "slug": "matrix-multiplication",
+  "term": "Matrix Multiplication",
+  "acronym": "Matmul",
+  "category": "Foundations",
+  "short": "Combining two grids of numbers into a new one; most of the work an AI chip does is this calculation, over and over.",
+  "definition": "Matrix multiplication takes two tables of numbers and combines the rows of one with the columns of the other into a third. It is how a layer of a neural network applies all its weights to its input in a single step. Running a large language model means doing an enormous number of these for every word. Each one consists of many small multiplications that don't depend on each other, so they can be done side by side. That is what GPUs and AI chips are built for, and why they beat ordinary processors at this job.",
+  "example": null,
+  "related": [
+    "gpu",
+    "tensor",
+    "tpu",
+    "accelerator",
+    "flops"
+  ]
+}

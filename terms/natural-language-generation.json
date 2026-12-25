@@ -1,0 +1,16 @@
+{
+  "slug": "natural-language-generation",
+  "term": "Natural Language Generation",
+  "acronym": "NLG",
+  "category": "Foundations",
+  "short": "The part of language technology that writes text, from weather reports to chatbot answers.",
+  "definition": "Natural language generation, or NLG, turns information into sentences. For decades practical systems filled in templates or followed hand-written rules, for example to write weather reports and later short news items about company results and sports scores from tables of numbers. The text was stiff, but every fact came straight from the data. Language models write far more freely about almost anything, and can state things the data never said. Where accuracy matters, many systems give the model the facts first and check the text against them.",
+  "example": null,
+  "related": [
+    "nlp",
+    "natural-language-understanding",
+    "llm",
+    "hallucination",
+    "summarization"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "alexa",
+  "term": "Alexa",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Amazon's voice assistant for Echo speakers and other devices; Alexa+ is the newer version built on generative AI.",
+  "definition": "Alexa is a voice assistant that Amazon introduced with its first Echo speaker in 2014. A device listens for a wake word, such as its name, and then sends the request to Amazon's computers, which answer it, play music or switch on the lights. Alexa+, open to everyone in the United States since February 2026 and offered in a dozen other countries by that October, mostly as an early test, runs on large language models from Amazon and Anthropic, so it can hold a conversation and finish tasks such as booking a ride. Having microphones in the home has long raised privacy worries.",
+  "example": null,
+  "related": [
+    "virtual-assistant",
+    "amazon",
+    "wake-word",
+    "siri",
+    "google-assistant"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "imitation-learning",
+  "term": "Imitation Learning",
+  "acronym": "Learning from Demonstration",
+  "category": "Training",
+  "short": "Teaching a robot or AI a task by having it copy examples of someone doing it, instead of by rules or trial and error.",
+  "definition": "Imitation learning trains a system on recordings of an expert at work, such as a person steering a robot arm to fold a towel. The system learns to do what the expert did in each situation. Its simplest form is called behavior cloning. It is faster and safer than letting a robot learn by failing thousands of times, but small errors can add up: once the robot ends up in a position the examples never showed, it doesn't know what to do. Many projects combine it with reinforcement learning for that reason.",
+  "example": null,
+  "related": [
+    "robotics",
+    "reinforcement-learning",
+    "teleoperation",
+    "robotic-manipulation",
+    "vision-language-action-model"
+  ]
+}

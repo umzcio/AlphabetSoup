@@ -10,6 +10,7 @@
     "unsupervised-learning",
     "embedding",
     "feature",
-    "classification"
+    "classification",
+    "topic-modeling"
   ]
 }

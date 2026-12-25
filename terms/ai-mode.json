@@ -1,0 +1,16 @@
+{
+  "slug": "ai-mode",
+  "term": "AI Mode",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A part of Google Search that answers questions in a chat-like conversation instead of a list of links.",
+  "definition": "AI Mode is a tab in Google Search run by the company's Gemini models. It splits a question into smaller ones, searches for all of them at once and writes a single reply with links, after which you can ask more by text, voice or picture. It opened to everyone in the United States in May 2025 and later in most other countries. It is often confused with AI Overviews, the short summaries above ordinary results, but a follow-up question to an overview also leads into AI Mode, on phones since January 2026 and by that May on computers too.",
+  "example": null,
+  "related": [
+    "ai-overviews",
+    "answer-engine",
+    "google",
+    "gemini",
+    "perplexity-ai"
+  ]
+}

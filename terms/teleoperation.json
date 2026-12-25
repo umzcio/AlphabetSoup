@@ -1,0 +1,16 @@
+{
+  "slug": "teleoperation",
+  "term": "Teleoperation",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A person controlling a robot from a distance, to do a job or to record examples the robot can learn from.",
+  "definition": "Teleoperation is remote control in which a person watches through cameras and moves the robot with a joystick, a virtual-reality headset, or a matching pair of arms. It has long been used where people can't safely go, such as nuclear sites, the deep sea, and space. In AI it has a second use: each session records what the robot saw and how it moved, and models learn from those recordings to do the task alone. Videos don't always say whether a robot is acting alone, so one that seems clever may have a person behind it.",
+  "example": null,
+  "related": [
+    "humanoid-robot",
+    "imitation-learning",
+    "robotics",
+    "tesla-optimus",
+    "robotic-manipulation"
+  ]
+}

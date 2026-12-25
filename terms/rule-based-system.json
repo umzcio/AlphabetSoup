@@ -1,0 +1,16 @@
+{
+  "slug": "rule-based-system",
+  "term": "Rule-Based System",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Software that decides by following if-then rules people wrote, instead of learning from examples.",
+  "definition": "A rule-based system does what its authors spelled out: if the amount is over 1,000 dollars, ask a manager. Tax software, thermostats, and many phone menus work like this. Everything it does can be explained and checked, and it behaves the same way every time. It can't handle cases nobody thought of, and thousands of rules become hard to maintain. Many products combine both worlds, with a learned model making suggestions and fixed rules setting the limits.",
+  "example": null,
+  "related": [
+    "expert-system",
+    "symbolic-ai",
+    "decision-tree",
+    "guardrails",
+    "automation"
+  ]
+}

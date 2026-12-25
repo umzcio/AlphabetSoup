@@ -1,0 +1,15 @@
+{
+  "slug": "raise-act",
+  "term": "RAISE Act",
+  "acronym": "Responsible AI Safety and Education Act",
+  "category": "Safety & Alignment",
+  "short": "A New York law on safety plans and incident reports for the most powerful AI models, starting January 1, 2027.",
+  "definition": "The RAISE Act sets rules for developers of frontier models, much like California's SB 53. Those with yearly sales above $500 million must register with the state and publish how they handle the risk of catastrophic harm. Developers must report serious safety incidents within 72 hours, compared with 15 days in California, to an office created for this in the state's Department of Financial Services. The governor signed a first version in December 2025 and a heavily reworked one in March 2026, with fines of up to $1 million, or $3 million for repeat violations.",
+  "example": null,
+  "related": [
+    "sb-53",
+    "frontier-model",
+    "ai-preemption",
+    "ai-governance"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "hyperscaler",
+  "term": "Hyperscaler",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "One of the few giant cloud companies, like Amazon, Microsoft and Google, that run data centers on an enormous scale.",
+  "definition": "A hyperscaler is a cloud provider so large that it can keep adding computers as demand grows and rent them to customers around the world. There is no agreed list: Oracle and Alibaba are sometimes counted, and so is Meta, which builds mainly for its own apps. Hyperscalers come up often in AI news because they pay for much of the world's data center building, and because many AI companies rent their chips. Younger firms that mainly rent out AI chips are called neoclouds.",
+  "example": null,
+  "related": [
+    "neocloud",
+    "cloud-computing",
+    "datacenter",
+    "amazon-web-services",
+    "google-cloud"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "ai-consciousness",
+  "term": "AI Consciousness",
+  "acronym": "Artificial Consciousness",
+  "category": "Safety & Alignment",
+  "short": "The open question of whether a machine could ever have feelings or experiences of its own.",
+  "definition": "AI consciousness is about whether there could be something it is like to be an AI, as there is something it is like to be you. There is no agreed test for it, because even for people and animals science doesn't agree on what consciousness is. A chatbot saying that it has feelings proves little, since it learned to talk from people who do. In 2022 Google dismissed an engineer who had publicly claimed that its chatbot LaMDA was sentient. The company said that the engineer had broken its data security rules. Many experts doubt that present systems are conscious, while some think the chance is worth taking seriously.",
+  "example": null,
+  "related": [
+    "model-welfare",
+    "chinese-room",
+    "anthropomorphism",
+    "turing-test"
+  ]
+}

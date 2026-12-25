@@ -1,0 +1,16 @@
+{
+  "slug": "benchmaxxing",
+  "term": "Benchmaxxing",
+  "acronym": null,
+  "category": "Evaluation",
+  "short": "Slang for tuning a model to score high on well-known tests rather than to be more useful.",
+  "definition": "Benchmaxxing is an accusation more often than a boast. It means that a model was shaped to do well on popular tests, for example by training on questions very similar to the test ones, so that its scores look better than its everyday performance. The ending '-maxxing' comes from internet slang for pushing one thing to the limit, as in tokenmaxxing. It is a case of Goodhart's law: once a score becomes the goal, it stops being a good measure. Trying a model on your own tasks is the best protection.",
+  "example": null,
+  "related": [
+    "benchmark",
+    "goodharts-law",
+    "benchmark-contamination",
+    "leaderboard",
+    "tokenmaxxing"
+  ]
+}

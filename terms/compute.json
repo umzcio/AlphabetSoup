@@ -1,0 +1,16 @@
+{
+  "slug": "compute",
+  "term": "Compute",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "The computing power used to train or run AI, treated as a resource that can be bought, measured and run short of.",
+  "definition": "Compute means the chips that do AI's calculations and the time they spend on them. Elsewhere the word is a verb, but people in AI also use it as a noun, like 'fuel', so 'we need more compute' means 'we need more chips, or more hours on them'. It can be counted in calculations done, in hours of chip time, or in the electricity a data center can supply. Training a large model can take thousands of chips for weeks, and more compute has usually made models better, so companies compete for it and the US limits exports of advanced chips.",
+  "example": null,
+  "related": [
+    "gpu",
+    "flops",
+    "scaling-laws",
+    "datacenter",
+    "export-controls"
+  ]
+}

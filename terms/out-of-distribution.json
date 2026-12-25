@@ -1,0 +1,15 @@
+{
+  "slug": "out-of-distribution",
+  "term": "Out-of-Distribution",
+  "acronym": "OOD",
+  "category": "Evaluation",
+  "short": "Describes input unlike anything in a model's training data, where its answers are less reliable.",
+  "definition": "Out-of-distribution means outside the range of what a model was trained on, and not simply new to it. A self-driving car trained in sunny cities meets a snowstorm, or a model that sorts cats and dogs is shown a truck. Models rarely notice by themselves that they are out of their depth, and may give a confident wrong answer. How a system copes with the unfamiliar is therefore a better test than how it does on familiar examples. Engineers add checks that spot strange input and hand it to a person, and they widen the training data where they can.",
+  "example": null,
+  "related": [
+    "generalization",
+    "data-drift",
+    "confidence-score",
+    "training-data"
+  ]
+}

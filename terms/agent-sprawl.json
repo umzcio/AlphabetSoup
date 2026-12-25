@@ -1,0 +1,16 @@
+{
+  "slug": "agent-sprawl",
+  "term": "Agent Sprawl",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "AI agents multiplying across an organization faster than anyone can keep track of them.",
+  "definition": "Agent sprawl is what happens when teams each set up their own AI agents without a shared plan. A company may end up with three agents answering the same customer questions, each with its own cost and its own access to customer data, plus others left running after their project ended, and nobody sure who answers for their mistakes. It differs from shadow AI, which means tools staff use without approval, because approved agents can pile up too. The usual advice is to keep a central list with an owner for each agent.",
+  "example": null,
+  "related": [
+    "agent",
+    "shadow-ai",
+    "agent-identity",
+    "ai-governance",
+    "multi-agent-system"
+  ]
+}

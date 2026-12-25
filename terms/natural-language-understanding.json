@@ -1,0 +1,15 @@
+{
+  "slug": "natural-language-understanding",
+  "term": "Natural Language Understanding",
+  "acronym": "NLU",
+  "category": "Foundations",
+  "short": "The part of language technology that works out what a person means, not just which words they used.",
+  "definition": "Natural language understanding, or NLU, turns a sentence into something a program can act on. From 'wake me at seven tomorrow' it has to find the wish, setting an alarm, and the details, the day and time. Voice assistants and customer service systems long had a separate part for this, built for a fixed list of requests. Large language models handle it together with everything else. Whether they understand in a human sense is debated, so 'understanding' here means that the system responds correctly to what was meant.",
+  "example": null,
+  "related": [
+    "nlp",
+    "natural-language-generation",
+    "virtual-assistant",
+    "conversational-ai"
+  ]
+}

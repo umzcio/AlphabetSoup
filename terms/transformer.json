@@ -10,6 +10,7 @@
     "attention",
     "kv-cache",
     "llm",
-    "embedding"
+    "embedding",
+    "attention-is-all-you-need"
   ]
 }

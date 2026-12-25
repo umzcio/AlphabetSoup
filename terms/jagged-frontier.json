@@ -1,0 +1,15 @@
+{
+  "slug": "jagged-frontier",
+  "term": "Jagged Frontier",
+  "acronym": "Jagged Intelligence",
+  "category": "Foundations",
+  "short": "The uneven edge of what AI can do: it handles some hard tasks well yet fails at others that look easier.",
+  "definition": "The jagged frontier describes how hard it is to guess what an AI system will be good at. The same model may solve a difficult math problem and then miscount the letters in a word, because the line between what it can and can't do doesn't follow what people find easy or hard. The phrase comes from a 2023 study in which consultants using AI did better on tasks inside that line and worse on a task just outside it. The practical lesson is to test AI on your own work before relying on it.",
+  "example": null,
+  "related": [
+    "moravecs-paradox",
+    "benchmark",
+    "hallucination",
+    "capability-overhang"
+  ]
+}

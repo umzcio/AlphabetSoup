@@ -1,0 +1,16 @@
+{
+  "slug": "full-self-driving",
+  "term": "Full Self-Driving",
+  "acronym": "FSD",
+  "category": "Models & Products",
+  "short": "Tesla's driver-assistance system; despite the name, the driver must watch the road and be ready to take over.",
+  "definition": "Full Self-Driving is Tesla software that steers, changes lanes, stops at lights, and parks. As of December 2026 the version for ordinary Teslas was sold as 'Full Self-Driving (Supervised)' in the US and, after German regulators objected, as 'Tesla Assisted Driving' in Europe. It is Level 2 driver assistance, so the person at the wheel is still the driver. Tesla's robotaxis in parts of Texas and Florida use a version with nobody driving. In December 2025 California regulators found that Tesla had used the name in a misleading way, and a US safety agency has been investigating crashes in poor visibility, one of them fatal.",
+  "example": null,
+  "related": [
+    "levels-of-driving-automation",
+    "robotaxi",
+    "autonomous-vehicle",
+    "automation-bias",
+    "computer-vision"
+  ]
+}

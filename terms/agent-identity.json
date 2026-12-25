@@ -1,0 +1,16 @@
+{
+  "slug": "agent-identity",
+  "term": "Agent Identity",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A separate digital ID for an AI agent, so systems can tell which agent is acting and what it may do.",
+  "definition": "Agent identity is the practice of giving each AI agent its own account in an organization's computer systems, like a staff badge, instead of letting it borrow a person's login. The organization can then limit what the agent may open, trace each action to it and switch it off without locking anyone else out. An agent that pays invoices, for example, could reach the billing system but not the staff records. Microsoft offers this as Entra Agent ID, and the US standards agency NIST began work on voluntary standards for AI agents in February 2026.",
+  "example": null,
+  "related": [
+    "agent-permissioning",
+    "delegated-authority",
+    "agent-sprawl",
+    "agent-card",
+    "ai-governance"
+  ]
+}

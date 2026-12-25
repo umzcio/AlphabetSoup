@@ -1,0 +1,16 @@
+{
+  "slug": "markov-chain",
+  "term": "Markov Chain",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A process in which the next step depends only on where things stand now, not on how they got there.",
+  "definition": "A Markov chain moves from state to state by chance. If it is sunny today, there may be an 80 percent chance of sun tomorrow, whatever the weather was last week. It is named after the Russian mathematician Andrey Markov, who in 1913 used it to study the order of vowels and consonants in a Russian poem. Early text generators picked each word by looking only at the one or two before it, which gives sentences that start well and lose the thread. Large language models look back over thousands of words instead.",
+  "example": null,
+  "related": [
+    "probability",
+    "autoregressive-model",
+    "markov-decision-process",
+    "n-gram",
+    "language-model"
+  ]
+}

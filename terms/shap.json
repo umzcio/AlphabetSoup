@@ -1,0 +1,16 @@
+{
+  "slug": "shap",
+  "term": "SHAP",
+  "acronym": "SHapley Additive exPlanations",
+  "category": "Safety & Alignment",
+  "short": "A method that shows how much each input pushed a model's prediction up or down.",
+  "definition": "SHAP explains a single prediction by sharing out the credit among the inputs. For a refused loan it might show that a short credit history pushed the score down a lot and a steady job pushed it up a little. The idea comes from game theory, which worked out in the 1950s how to divide a team's winnings fairly among its players. It works with almost any model, but it only describes what the model relied on. That is no proof of what causes the outcome in the real world. LIME is a similar, simpler method.",
+  "example": null,
+  "related": [
+    "explainability",
+    "interpretability",
+    "feature-importance",
+    "black-box",
+    "counterfactual-explanation"
+  ]
+}

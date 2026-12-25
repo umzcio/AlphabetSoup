@@ -1,0 +1,16 @@
+{
+  "slug": "gpt-2",
+  "term": "GPT-2",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "OpenAI's 2019 text generator, first held back over fears it could be misused.",
+  "definition": "GPT-2 was the first of OpenAI's models to write whole paragraphs that sounded plausible. In February 2019 the company released only a small version, saying that the full one could be used to produce fake news and spam. Some researchers praised the caution, others called it a publicity stunt. The full model followed in November, after OpenAI said that it had seen no strong evidence of misuse. It has 1.5 billion parameters, tiny by later standards, and because anyone can run it, it is still popular for teaching and research.",
+  "example": null,
+  "related": [
+    "gpt",
+    "gpt-3",
+    "openai",
+    "open-weights",
+    "dual-use"
+  ]
+}

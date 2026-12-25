@@ -1,0 +1,15 @@
+{
+  "slug": "mnist",
+  "term": "MNIST",
+  "acronym": null,
+  "category": "Data",
+  "short": "A classic set of handwritten digits used to teach and test image recognition.",
+  "definition": "MNIST holds 70,000 small gray pictures of handwritten digits from 0 to 9, collected from American high school students and census employees. It was put together in the 1990s and became the first exercise for a great many people who learn machine learning: train a program to read the digits, then see how many it gets right. Good methods pass 99 percent, so it no longer shows which one is better. It remains popular because it is free, small enough for a laptop, and easy to understand.",
+  "example": null,
+  "related": [
+    "dataset",
+    "image-recognition",
+    "cnn",
+    "benchmark-saturation"
+  ]
+}

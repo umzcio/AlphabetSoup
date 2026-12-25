@@ -1,0 +1,16 @@
+{
+  "slug": "softbank",
+  "term": "SoftBank",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A Japanese investment company, one of OpenAI's largest backers and a partner in the Stargate data center project.",
+  "definition": "SoftBank is a group that began in 1981 by selling software in Japan and later moved into phone networks and stakes in technology firms. It owns most of Arm, whose chip designs are in most smartphones. By October 2026 it had built up about 13 percent of OpenAI, paid for partly with large loans and by selling other holdings, including its NVIDIA shares. The bet ties much of SoftBank's fortune to one company, which makes it a regular subject in the debate over an AI bubble.",
+  "example": null,
+  "related": [
+    "openai",
+    "project-stargate",
+    "ai-bubble",
+    "circular-ai-financing",
+    "nvidia"
+  ]
+}

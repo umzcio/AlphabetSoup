@@ -1,0 +1,16 @@
+{
+  "slug": "tay",
+  "term": "Tay",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A Microsoft chatbot taken offline in 2016, within a day, after trolls got it to post offensive tweets.",
+  "definition": "Tay was a chatbot that Microsoft put on Twitter in March 2016, with the manner of an American teenager. It could be told to repeat things and picked up phrases from the people who wrote to it. Groups of users exploited that, and within hours it was posting racist and hateful messages. Microsoft took it down after about 16 hours and apologized. Tay became a standard example of what can happen when a learning system meets the public without enough protection, and it is often mentioned as a reason to test chatbots before release.",
+  "example": null,
+  "related": [
+    "chatbot",
+    "red-teaming",
+    "online-learning",
+    "toxicity",
+    "microsoft"
+  ]
+}

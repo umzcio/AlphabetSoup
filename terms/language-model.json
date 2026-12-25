@@ -1,0 +1,16 @@
+{
+  "slug": "language-model",
+  "term": "Language Model",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A program that has learned which words tend to follow which, so it can predict or produce text.",
+  "definition": "A language model estimates how likely a piece of text is. The idea is much older than chatbots: simple versions that counted word pairs helped with spelling correction, speech recognition, and phone keyboards for decades. Neural networks made such models far better, and training them on much of the public internet gave the large language models behind ChatGPT, Claude, and Gemini. The basic job stayed the same, working out what plausibly comes next. Plausible text isn't always true, which is why such models can make things up.",
+  "example": null,
+  "related": [
+    "llm",
+    "next-token-prediction",
+    "n-gram",
+    "small-language-model",
+    "hallucination"
+  ]
+}

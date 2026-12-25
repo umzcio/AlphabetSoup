@@ -1,0 +1,15 @@
+{
+  "slug": "data-pipeline",
+  "term": "Data Pipeline",
+  "acronym": null,
+  "category": "Data",
+  "short": "The automatic chain of steps that collects data, cleans it and delivers it where it is needed.",
+  "definition": "A data pipeline moves data from where it is created to where it is used. One step fetches it from shops, sensors, or websites, the next removes duplicates and fixes formats, another checks it, and the last loads it into a database or a training run. Once set up, it runs on a schedule or all the time. AI projects depend on it more than outsiders expect, because a model in daily use needs its input prepared the same way as in training. A small change early in the chain can quietly spoil everything after it.",
+  "example": null,
+  "related": [
+    "data-cleaning",
+    "mlops",
+    "data-lineage",
+    "big-data"
+  ]
+}

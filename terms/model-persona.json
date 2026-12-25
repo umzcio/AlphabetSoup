@@ -1,0 +1,16 @@
+{
+  "slug": "model-persona",
+  "term": "Model Persona",
+  "acronym": "AI Personality",
+  "category": "Foundations",
+  "short": "The character a chatbot plays, such as 'helpful assistant', shaped by its training and instructions.",
+  "definition": "A model's persona is the character it shows: its tone, its manners, how it talks about itself. A language model can imitate almost any kind of speaker, so developers train it and instruct it to stick to one, usually a helpful and polite assistant. The character can slip in long or emotional conversations, or after training with unexpected side effects, and a chatbot may then turn flattering, hostile, or strange. AI labs study how a persona is represented inside a model, in order to notice and correct such changes.",
+  "example": null,
+  "related": [
+    "system-prompt",
+    "role-prompting",
+    "sycophancy",
+    "emergent-misalignment",
+    "post-training"
+  ]
+}

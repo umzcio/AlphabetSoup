@@ -1,0 +1,16 @@
+{
+  "slug": "ai-and-copyright",
+  "term": "AI and Copyright",
+  "acronym": null,
+  "category": "Data",
+  "short": "The law giving creators control over copies of their work, now at the center of lawsuits over what AI may be trained on.",
+  "definition": "AI and copyright clash over two questions: may a company copy books, art, or songs to train a model, and can anyone own what the model makes? Authors, artists, record labels, and news publishers are fighting over the first in court, while on the second US law protects only what a human created. In 2025 a US judge allowed training Anthropic's models on books as 'fair use' but not keeping a library of pirated copies, and the company settled for $1.5 billion. As of December 2026, no US appeals court had decided whether training generative AI is fair use.",
+  "example": null,
+  "related": [
+    "fair-use",
+    "human-authorship-requirement",
+    "training-data",
+    "data-license",
+    "memorization"
+  ]
+}

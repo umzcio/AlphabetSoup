@@ -1,0 +1,16 @@
+{
+  "slug": "metr",
+  "term": "METR",
+  "acronym": "Model Evaluation and Threat Research",
+  "category": "Organizations",
+  "short": "A nonprofit that tests how much advanced AI agents can do by themselves and whether their makers could lose control.",
+  "definition": "METR, pronounced 'meter', is a research group in Berkeley, California, that became independent in 2023. It gives AI agents real computer tasks and reports how hard a job they can manage, measured by the time a skilled person would need for it, and it studies whether agents hide what they do. Labs such as OpenAI and Anthropic have given it access to their models, and in 2026 it helped look into the Hugging Face incident. METR lives mainly on donations and says it takes no money from AI companies, though it uses their models for free.",
+  "example": null,
+  "related": [
+    "time-horizon",
+    "long-horizon-evaluation",
+    "safety-eval",
+    "hugging-face-incident",
+    "ai-safety"
+  ]
+}

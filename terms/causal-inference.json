@@ -1,0 +1,15 @@
+{
+  "slug": "causal-inference",
+  "term": "Causal Inference",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Methods for working out whether one thing really causes another, not just whether they occur together.",
+  "definition": "Causal inference tries to answer 'what happens if we change this?' Ice cream sales and drownings rise together, but banning ice cream would save no one, because hot weather drives both. Most machine learning only finds that two things go together, which is enough to predict but not to decide what to do. The most reliable way to find causes is an experiment in which chance decides who gets the treatment. Where that isn't possible, researchers combine existing data with careful assumptions, and the answer is only as good as those.",
+  "example": null,
+  "related": [
+    "machine-learning",
+    "ab-test",
+    "predictive-analytics",
+    "proxy-variable"
+  ]
+}

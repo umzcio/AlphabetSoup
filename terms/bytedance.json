@@ -1,0 +1,16 @@
+{
+  "slug": "bytedance",
+  "term": "ByteDance",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "The Chinese company behind TikTok, which also makes the Doubao chatbot and the Seedance video models.",
+  "definition": "ByteDance is an internet company, founded in Beijing in 2012, that grew through recommendation software, the kind of AI that picks the next video for each viewer. Its research team, called Seed, builds models that write text and make images, video and sound. US and Indian officials have worried that China's government could get at TikTok users' data. India banned the app in 2020, and in the United States a separate venture, in which ByteDance holds only a minority share, has looked after its data and algorithm since January 2026.",
+  "example": null,
+  "related": [
+    "seedance",
+    "recommendation-system",
+    "alibaba",
+    "tencent",
+    "ai-race"
+  ]
+}

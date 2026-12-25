@@ -1,0 +1,16 @@
+{
+  "slug": "answer-engine",
+  "term": "Answer Engine",
+  "acronym": "AI Search Engine",
+  "category": "Models & Products",
+  "short": "A search tool that writes a direct answer from web sources instead of only listing links.",
+  "definition": "An answer engine looks up web pages for your question and then has a language model write one reply, usually with links to the pages it used. Perplexity made the idea popular, and Google's AI Overviews and the web search in ChatGPT work in a similar way. It saves time, but the reply can misread a source or mix in mistakes, so the links are worth checking. Publishers worry because readers who get their answer on the spot often don't visit the sites it came from.",
+  "example": null,
+  "related": [
+    "perplexity-ai",
+    "ai-overviews",
+    "rag",
+    "zero-click-search",
+    "citation"
+  ]
+}

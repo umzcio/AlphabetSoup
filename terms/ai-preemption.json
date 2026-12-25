@@ -1,0 +1,16 @@
+{
+  "slug": "ai-preemption",
+  "term": "AI Preemption",
+  "acronym": "Federal Preemption",
+  "category": "Safety & Alignment",
+  "short": "The idea that US federal law can override state law, at the heart of the fight over who gets to regulate AI.",
+  "definition": "AI preemption would put one national rule, or none at all, in place of the growing number of state AI laws. Supporters, among them the White House and large tech companies, say that 50 different rulebooks slow AI companies down, while many state lawmakers want to keep their own protections. In July 2025 the Senate voted 99 to 1 against a ten-year freeze on state AI laws, and in December 2025 an executive order told the Justice Department to challenge such laws in court. As of December 2026, Congress had passed no law overriding them.",
+  "example": null,
+  "related": [
+    "ai-governance",
+    "sb-53",
+    "colorado-ai-act",
+    "ai-action-plan",
+    "ai-race"
+  ]
+}

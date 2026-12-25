@@ -1,0 +1,16 @@
+{
+  "slug": "layer",
+  "term": "Layer",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A row of neurons that work side by side; hidden layers are the ones between a network's input and output.",
+  "definition": "A layer is one stage of a neural network. Data enters at the first layer, each layer transforms what it gets and hands the result to the next, and the last one gives the answer. The stages in between are called hidden layers, because their results stay inside the network. Early layers of an image network tend to pick up simple things like edges, later ones whole shapes. 'Deep' learning simply means that there are many layers, and large language models have dozens or even more than a hundred.",
+  "example": null,
+  "related": [
+    "neural-network",
+    "neuron",
+    "deep-learning",
+    "transformer",
+    "feedforward-network"
+  ]
+}

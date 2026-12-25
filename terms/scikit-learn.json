@@ -1,0 +1,16 @@
+{
+  "slug": "scikit-learn",
+  "term": "scikit-learn",
+  "acronym": "sklearn",
+  "category": "Frameworks & Tools",
+  "short": "A free Python library with ready-made tools for classic machine learning, such as sorting, predicting and grouping data.",
+  "definition": "scikit-learn is an open-source collection of machine learning methods for the Python programming language, first released in 2010. With a few lines of code, a student or analyst can train a model to spot spam, predict a price or group similar customers, then test it on data it hasn't seen. It covers long-established methods such as decision trees and linear regression, which work well on tables of numbers. Deep learning, the approach behind chatbots, is mostly left out on purpose, and people turn to tools such as PyTorch for that.",
+  "example": null,
+  "related": [
+    "machine-learning",
+    "random-forest",
+    "linear-regression",
+    "pytorch",
+    "jupyter-notebook"
+  ]
+}

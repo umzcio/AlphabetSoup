@@ -1,0 +1,15 @@
+{
+  "slug": "eliza",
+  "term": "ELIZA",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A 1960s chatbot that posed as a therapist using simple tricks, yet made some users feel understood.",
+  "definition": "ELIZA was written in the mid-1960s by Joseph Weizenbaum at MIT. Its best-known script looked for key words and turned what people typed into questions, so 'I am tired' might come back as 'How long have you been tired?' It understood nothing, yet some users opened up to it, and Weizenbaum's secretary is said to have asked him to leave the room. He was troubled by this and became a critic of handing human roles to computers. The tendency to see a mind in such a program is still called the ELIZA effect.",
+  "example": null,
+  "related": [
+    "chatbot",
+    "anthropomorphism",
+    "nlp",
+    "turing-test"
+  ]
+}

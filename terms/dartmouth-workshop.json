@@ -1,0 +1,15 @@
+{
+  "slug": "dartmouth-workshop",
+  "term": "Dartmouth Workshop",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The 1956 summer meeting usually seen as the birth of AI as a field, whose proposal gave AI its name.",
+  "definition": "The Dartmouth workshop brought a small group of researchers to Dartmouth College in New Hampshire in the summer of 1956. Its proposal, written in 1955 by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, used the words 'artificial intelligence' and guessed that a carefully chosen group could make a significant advance in one summer. That was far too hopeful. The meeting brought no great breakthrough, but it gave the field a name, a program, and many of the people who led it for the next decades.",
+  "example": null,
+  "related": [
+    "artificial-intelligence",
+    "symbolic-ai",
+    "ai-winter",
+    "turing-test"
+  ]
+}

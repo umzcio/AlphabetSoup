@@ -1,0 +1,16 @@
+{
+  "slug": "thinking-machines-lab",
+  "term": "Thinking Machines Lab",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "An AI company started in 2025 by former OpenAI staff; it makes the open-weight Inkling models.",
+  "definition": "Thinking Machines Lab is a company in San Francisco led by OpenAI's former technology chief. Its first product, Tinker, lets customers retrain open-weight models on their own examples without owning the computers. In July 2026 it released Inkling, which anyone may download and change, and a second generation followed that autumn, including a version small enough for a laptop. Most leading US labs keep their best models closed, so reporters described Inkling as an American alternative to the open-weight models from China.",
+  "example": null,
+  "related": [
+    "open-weights",
+    "fine-tuning",
+    "neolab",
+    "openai",
+    "safe-superintelligence"
+  ]
+}

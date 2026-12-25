@@ -1,0 +1,16 @@
+{
+  "slug": "synthetic-media",
+  "term": "Synthetic Media",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "Pictures, video, sound or text made or altered by AI. Deepfakes are the best-known kind.",
+  "definition": "Synthetic media is the umbrella term for content that a computer has generated or changed, instead of a camera, a microphone, or a writer capturing it directly. It covers harmless uses such as film effects, dubbing, and a digital voice for someone who can't speak, as well as faked videos and cloned voices meant to deceive. Because it can be hard to tell from the real thing, companies and lawmakers push for labels, hidden watermarks, and records of where a file came from.",
+  "example": null,
+  "related": [
+    "deepfake",
+    "generative-ai",
+    "content-credentials",
+    "watermarking",
+    "ai-labeling"
+  ]
+}

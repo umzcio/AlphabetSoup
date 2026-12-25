@@ -1,0 +1,16 @@
+{
+  "slug": "china-generative-ai-measures",
+  "term": "China's Generative AI Measures",
+  "acronym": "Interim Measures for the Management of Generative AI Services",
+  "category": "Safety & Alignment",
+  "short": "China's rules for public AI services, in force since August 2023, covering content, training data and user rights.",
+  "definition": "China's Generative AI Measures apply to services that make text, pictures, sound, or video for the public in mainland China, not to research or in-house use. What the AI produces must 'uphold the Core Socialist Values' and must not, for example, call for the overthrow of the political system. Companies must use lawfully obtained training data, label AI-made pictures and video, and protect what users type in. Services that could sway public opinion need a security check and must register their algorithms; separate rules for AI companions took effect in July 2026.",
+  "example": null,
+  "related": [
+    "ai-governance",
+    "deepseek",
+    "ai-labeling",
+    "ai-companion",
+    "korea-ai-basic-act"
+  ]
+}

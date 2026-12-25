@@ -1,0 +1,16 @@
+{
+  "slug": "sk-hynix",
+  "term": "SK hynix",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A South Korean memory-chip maker and a leading supplier of the high-bandwidth memory used in AI chips.",
+  "definition": "SK hynix is a company, founded in 1983 as part of Hyundai, that makes the memory chips in phones, PCs and servers. Its high-bandwidth memory stacks thin memory chips on top of each other, so that an AI chip beside them gets data fast enough to stay busy. SK hynix was early with this and became NVIDIA's main supplier, though Samsung was catching up in 2026. Together with Micron, these two make nearly all of this memory, so their output helps decide how many AI chips can be built.",
+  "example": null,
+  "related": [
+    "hbm",
+    "hbm4",
+    "nvidia",
+    "memory-bandwidth",
+    "memory-chip-shortage"
+  ]
+}

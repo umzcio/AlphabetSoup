@@ -1,0 +1,16 @@
+{
+  "slug": "selection-bias",
+  "term": "Selection Bias",
+  "acronym": null,
+  "category": "Data",
+  "short": "When the examples collected don't represent the people or situations a model will be used on.",
+  "definition": "Selection bias creeps in when data is gathered. A survey answered only by people with time to spare, skin photos that show mostly light skin, or a speech system trained on one accent all give a lopsided view. The model may do well in tests drawn from the same source and fail for everyone who was left out. More data of the same kind doesn't help. What helps is checking who or what is missing, collecting those examples, and reporting results for each group separately.",
+  "example": null,
+  "related": [
+    "bias",
+    "fairness",
+    "training-data",
+    "dataset",
+    "proxy-variable"
+  ]
+}
