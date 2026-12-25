@@ -1,0 +1,16 @@
+{
+  "slug": "ai-safety-institute",
+  "term": "AI Safety Institute",
+  "acronym": "AISI",
+  "category": "Organizations",
+  "short": "A government body that tests powerful AI models and studies their risks. The UK and the US set up the first ones.",
+  "definition": "An AI safety institute gives a government its own experts, so that it doesn't have to rely only on what AI companies say about their models. Some companies let these bodies test a model before its release, for example to see whether it could help with cyberattacks or chemical and biological weapons. The UK and the US launched theirs around the first AI summit in November 2023. The UK's became the AI Security Institute in February 2025, and the US one, renamed twice, was called the Center for Advancing Innovation and Standards for Super Intelligence in December 2026.",
+  "example": null,
+  "related": [
+    "ai-safety",
+    "safety-eval",
+    "ai-summit",
+    "frontier-model",
+    "metr"
+  ]
+}

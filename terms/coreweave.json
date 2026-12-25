@@ -1,0 +1,16 @@
+{
+  "slug": "coreweave",
+  "term": "CoreWeave",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "A US cloud company that rents out data centers full of NVIDIA chips to AI companies.",
+  "definition": "CoreWeave is often called the largest neocloud, a cloud company built around AI rather than general computing. It started in 2017 by mining cryptocurrency with graphics chips and later rented those chips out. Microsoft, OpenAI, Meta and Anthropic have all signed up to use its data centers. CoreWeave borrows heavily, sometimes with its chips as security for the loan, and NVIDIA is both its supplier and one of its owners, so investors watch it closely in the debate over whether AI spending is a bubble.",
+  "example": null,
+  "related": [
+    "neocloud",
+    "nvidia",
+    "ai-bubble",
+    "circular-ai-financing",
+    "gpu"
+  ]
+}

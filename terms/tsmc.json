@@ -1,0 +1,16 @@
+{
+  "slug": "tsmc",
+  "term": "TSMC",
+  "acronym": "Taiwan Semiconductor Manufacturing Company",
+  "category": "Organizations",
+  "short": "The Taiwanese company that manufactures most of the world's advanced chips, including those NVIDIA designs for AI.",
+  "definition": "TSMC is a foundry, a company that makes chips designed by others. Founded in 1987, it builds processors for Apple and AMD as well as NVIDIA's AI chips, and it joins them to fast memory in a single package. Nearly all of the most advanced chip production takes place in Taiwan, which China claims as its own, so governments worry about what a conflict would do to supplies. TSMC has opened factories in Japan and in Arizona, where NVIDIA's Blackwell chips have been made since 2025.",
+  "example": null,
+  "related": [
+    "nvidia",
+    "export-controls",
+    "gpu",
+    "asml",
+    "intel"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "waymo",
+  "term": "Waymo",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "The self-driving car company owned by Google's parent, Alphabet, which runs paid robotaxi rides in several US cities.",
+  "definition": "Waymo is a robotaxi company that began in 2009 as Google's self-driving car project. Its cars use cameras, radar, and lidar and carry passengers with nobody at the wheel, but only inside set areas, which were in 15 US cities in December 2026. A month earlier it had stopped using freeways, after California barred it from them because its cars had driven into construction zones. An outside study in 2026 found that its cars crash less often than human drivers, while US regulators were checking how they behave around school buses.",
+  "example": null,
+  "related": [
+    "robotaxi",
+    "google",
+    "autonomous-vehicle",
+    "lidar",
+    "full-self-driving"
+  ]
+}

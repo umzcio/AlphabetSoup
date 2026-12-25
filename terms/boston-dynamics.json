@@ -1,0 +1,16 @@
+{
+  "slug": "boston-dynamics",
+  "term": "Boston Dynamics",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "The US robot maker, owned by Hyundai, known for the dog-like Spot and the human-shaped Atlas.",
+  "definition": "Boston Dynamics is a robotics company that grew out of the Massachusetts Institute of Technology in 1992 and became famous for videos of machines that run, jump, and dance. It now sells working robots: Spot inspects factories and dangerous sites, and Stretch moves boxes in warehouses. Atlas is being trained for car factory work at a center that opened in Georgia in September 2026. The company belonged to Google and then to SoftBank before Hyundai took control in 2021, and in 2026 Hyundai bought the last shares that SoftBank held.",
+  "example": null,
+  "related": [
+    "humanoid-robot",
+    "robotics",
+    "tesla-optimus",
+    "physical-ai",
+    "google-deepmind"
+  ]
+}

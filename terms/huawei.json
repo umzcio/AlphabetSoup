@@ -1,0 +1,16 @@
+{
+  "slug": "huawei",
+  "term": "Huawei",
+  "acronym": null,
+  "category": "Organizations",
+  "short": "The Chinese technology company whose Ascend chips are China's main home-grown alternative to NVIDIA's.",
+  "definition": "Huawei is a maker of phones and telecom equipment, founded in 1987, that has sold AI chips called Ascend since 2018. US trade limits imposed from 2019 on cut it off from the most advanced foreign chip factories, so it depends on Chinese ones that lag behind. A single Ascend chip is much slower than NVIDIA's best, but Huawei joins hundreds of them into one large computer, and DeepSeek and other Chinese labs have adapted models to them. Whether the US limits hold Huawei back or push China to build its own chips faster is debated.",
+  "example": null,
+  "related": [
+    "export-controls",
+    "nvidia",
+    "accelerator",
+    "tsmc",
+    "ai-race"
+  ]
+}

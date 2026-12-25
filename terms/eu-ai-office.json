@@ -1,0 +1,15 @@
+{
+  "slug": "eu-ai-office",
+  "term": "EU AI Office",
+  "acronym": "European AI Office",
+  "category": "Organizations",
+  "short": "The European Commission's team that helps carry out the AI Act and enforces its rules for general-purpose AI models.",
+  "definition": "The EU AI Office was set up in 2024. Since August 2026 it can demand documents from the makers of general-purpose AI models, test the models itself, order changes, and impose fines of up to 3% of a company's yearly worldwide sales or 15 million euros, whichever is higher. With some exceptions, it also supervises AI products that a company builds on its own model, and AI inside the largest online platforms and search engines. Most other parts of the EU AI Act are enforced by authorities in each member country.",
+  "example": null,
+  "related": [
+    "eu-ai-act",
+    "gpai",
+    "systemic-risk-model",
+    "digital-omnibus"
+  ]
+}
