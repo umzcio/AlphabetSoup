@@ -1,0 +1,16 @@
+{
+  "slug": "ai-factory",
+  "term": "AI Factory",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "NVIDIA's name for a data center built mainly to train and run AI. The 'product' it turns out is AI output, counted in tokens.",
+  "definition": "An AI factory is a large computing site where AI models are trained and then run for many users at once, and it has nothing to do with robots making goods. The name compares it to a plant: electricity and data go in, and text, images, or decisions come out. NVIDIA, which sells the chips for such sites, has promoted the term, and others such as the International Energy Agency have picked it up. In the European Union it means something more specific: centers built around public supercomputers that give startups and researchers computing power.",
+  "example": null,
+  "related": [
+    "datacenter",
+    "nvidia",
+    "token",
+    "hyperscaler",
+    "sovereign-ai"
+  ]
+}

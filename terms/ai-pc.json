@@ -1,0 +1,16 @@
+{
+  "slug": "ai-pc",
+  "term": "AI PC",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "A personal computer with a built-in chip part (an NPU) for running some AI features on the machine instead of online.",
+  "definition": "An AI PC is a laptop or desktop whose processor has a section that does AI math on little battery power, so it can blur a webcam background or caption speech without sending anything away. The label is marketing and has no single definition. Microsoft's stricter 'Copilot+ PC' badge, launched in 2024, asks for an NPU that can do more than 40 trillion operations a second, but in 2026 Microsoft stopped using it for its own laptops. A PC without an NPU can still use chatbots such as ChatGPT, because they run in the cloud. Popular programs for running AI models at home mostly use the graphics chip instead.",
+  "example": null,
+  "related": [
+    "npu",
+    "edge-ai",
+    "phi-silica",
+    "microsoft",
+    "lm-studio"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "orbital-data-center",
+  "term": "Orbital Data Center",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "A data center on satellites, powered by sunlight in space. Large ones are only planned so far; small early versions have flown.",
+  "definition": "An orbital data center puts AI chips on satellites, runs them on solar power, and sends the results to Earth. Supporters say space offers almost constant sunshine and no neighbors to object, but launches are costly, repairs are hard, and heat is difficult to get rid of where there is no air. By December 2026, Google, the companies Starcloud and Kepler, and a Chinese laboratory had launched small computing satellites. SpaceX had won US approval, with conditions, for up to a million satellites, but had not launched any of them. Many experts don't expect large systems before the 2030s.",
+  "example": null,
+  "related": [
+    "datacenter",
+    "hyperscaler",
+    "ai-energy-use",
+    "tpu",
+    "google"
+  ]
+}

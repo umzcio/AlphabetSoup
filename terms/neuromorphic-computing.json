@@ -1,0 +1,16 @@
+{
+  "slug": "neuromorphic-computing",
+  "term": "Neuromorphic Computing",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "Building chips that work more like the brain, with artificial neurons that signal only when needed, to save energy.",
+  "definition": "Neuromorphic computing is a way of designing chips that copies some features of nerve cells. Memory and processor sit together instead of passing data back and forth, and each artificial neuron stays quiet until it has built up enough signal to send a short 'spike'. Since most of the chip rests most of the time, it suits small devices that must listen or watch all day on a battery. The idea dates from the 1980s, and as of 2026 a few small companies sold such chips, while the best-known ones, from Intel and IBM, were used for research.",
+  "example": null,
+  "related": [
+    "neuron",
+    "npu",
+    "edge-ai",
+    "power-efficiency-ai",
+    "asic"
+  ]
+}

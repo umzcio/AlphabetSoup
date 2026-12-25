@@ -1,0 +1,15 @@
+{
+  "slug": "ai-water-use",
+  "term": "AI Water Use",
+  "acronym": null,
+  "category": "Hardware & Systems",
+  "short": "The water used to cool the data centers that run AI, plus the water used in making their electricity.",
+  "definition": "AI water use is the water consumed by data centers, many of which cool their chips by letting it evaporate, and by the power plants that supply them. Lawrence Berkeley National Laboratory estimated that US data centers of all kinds, not only those for AI, directly used up about 17 billion gallons in 2023. Their power plants used more, from 1.5 to 12 times as much, depending on the study. Figures per prompt also vary widely, with the model, the place, and what is counted. The yearly total is modest next to other uses, but demand peaks on hot days and can strain small or dry towns.",
+  "example": null,
+  "related": [
+    "datacenter",
+    "liquid-cooling",
+    "ai-energy-use",
+    "power-efficiency-ai"
+  ]
+}

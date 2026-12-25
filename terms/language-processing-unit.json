@@ -1,0 +1,16 @@
+{
+  "slug": "language-processing-unit",
+  "term": "Language Processing Unit",
+  "acronym": "LPU",
+  "category": "Hardware & Systems",
+  "short": "A chip designed by Groq only for running trained AI models quickly, above all language models; NVIDIA sells a version too.",
+  "definition": "A language processing unit, or LPU, is an alternative to the graphics chips that most AI runs on. It keeps the model's numbers in very fast memory on the chip itself and plans every step in advance, so little time is lost waiting, but each chip holds so little that a large model has to be spread over hundreds of them. In December 2025 NVIDIA licensed Groq's technology and hired its founder. Its own version, the Groq 3 LPU, went into full production in August 2026 and works alongside NVIDIA's graphics chips.",
+  "example": null,
+  "related": [
+    "groq",
+    "inference",
+    "gpu",
+    "nvidia",
+    "latency"
+  ]
+}
