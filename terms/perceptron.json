@@ -1,0 +1,15 @@
+{
+  "slug": "perceptron",
+  "term": "Perceptron",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "An early, very simple neural network that weighs its inputs and answers yes or no.",
+  "definition": "The perceptron was introduced in the late 1950s by the American psychologist Frank Rosenblatt, who also built a machine that learned to tell simple shapes apart. It adds up weighted inputs and answers yes if the total is high enough, and it learns by shifting the weights after each mistake. A 1969 book showed that a single layer of perceptrons can't solve some very simple problems, which cooled interest in neural networks for years. Stacking such units in several layers removes that limit, and that is what modern networks do.",
+  "example": null,
+  "related": [
+    "neural-network",
+    "neuron",
+    "ai-winter",
+    "feedforward-network"
+  ]
+}

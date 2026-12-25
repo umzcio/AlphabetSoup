@@ -1,0 +1,16 @@
+{
+  "slug": "jepa",
+  "term": "JEPA",
+  "acronym": "Joint-Embedding Predictive Architecture",
+  "category": "Architectures",
+  "short": "A model design that learns by predicting the meaning of missing parts of a scene, not every pixel or word.",
+  "definition": "JEPA is a way of training AI on images and video, developed at Meta. Part of a picture or clip is hidden, and the model has to predict a short summary of that part, held as numbers, instead of drawing every hair or leaf. Supporters say that skipping details nobody could predict helps a model grasp how the physical world works, which could help robots plan their movements. Meta published a version for images in 2023 and later ones for video, and AMI Labs, a Paris company founded in 2025, builds on the same idea.",
+  "example": null,
+  "related": [
+    "world-model",
+    "self-supervised-learning",
+    "representation-learning",
+    "meta-ai",
+    "embodied-ai"
+  ]
+}

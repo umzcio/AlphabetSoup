@@ -1,0 +1,16 @@
+{
+  "slug": "neuro-symbolic-ai",
+  "term": "Neuro-Symbolic AI",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "AI that combines neural networks, which learn patterns, with rules and logic, which can be checked.",
+  "definition": "Neuro-symbolic AI tries to get the best of two traditions. Neural networks are good at messy input like speech and images but can be confidently wrong. Symbolic systems follow logic exactly but can't learn from raw data. A combined system might let a language model suggest an idea, such as an extra line in a geometry drawing, and have a strict program work out by logic what follows. Google DeepMind's AlphaGeometry, which solved olympiad geometry problems in 2024, worked this way. Supporters see it as a route to more reliable AI, while others expect larger neural networks to make it unnecessary.",
+  "example": null,
+  "related": [
+    "symbolic-ai",
+    "neural-network",
+    "autoformalization",
+    "hallucination",
+    "reasoning-model"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "word2vec",
+  "term": "Word2Vec",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "A 2013 Google method that turned words into numbers so that similar words end up close together.",
+  "definition": "Word2Vec learned the meaning of words from the company they keep. It read a large amount of text and gave each word a list of numbers, so that words used in similar ways, such as 'coffee' and 'tea', came out close to each other. The numbers even allowed a kind of arithmetic: 'king' minus 'man' plus 'woman' lands near 'queen'. It also picked up prejudices from its texts. Each word got a single list of numbers, so 'bank' was the same for rivers and money, a limit that later models such as BERT removed.",
+  "example": null,
+  "related": [
+    "embedding",
+    "bert",
+    "nlp",
+    "vector",
+    "bias"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "convolution",
+  "term": "Convolution",
+  "acronym": null,
+  "category": "Architectures",
+  "short": "Sliding a small filter across an image or signal to pick out patterns such as edges.",
+  "definition": "A convolution slides a small grid of numbers, called a filter, over a picture and notes at each spot how well the picture matches it. One filter may respond to vertical edges, another to a patch of color. Because the same filter is used everywhere, a cat is found whether it sits in the left corner or the right, and far fewer numbers have to be learned. Networks built from many such filters, called convolutional neural networks, set off the deep learning boom in image recognition.",
+  "example": null,
+  "related": [
+    "cnn",
+    "computer-vision",
+    "image-recognition",
+    "alexnet"
+  ]
+}
