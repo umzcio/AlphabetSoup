@@ -1,0 +1,16 @@
+{
+  "slug": "tensor",
+  "term": "Tensor",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A grid of numbers with any number of dimensions, the form in which neural networks store and process data.",
+  "definition": "A tensor is the general name for numbers arranged in a grid. A single list is a one-dimensional tensor, also called a vector, and a table has two dimensions. A color photo needs three, for height, width, and color, and a stack of photos needs four. Everything in a neural network, from the input to the weights, is held this way, because chips can work on whole grids at once. The word lives on in names such as TensorFlow and Tensor Processing Unit.",
+  "example": null,
+  "related": [
+    "vector",
+    "matrix-multiplication",
+    "tensorflow",
+    "tpu",
+    "pytorch"
+  ]
+}

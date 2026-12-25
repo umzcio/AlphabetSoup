@@ -1,0 +1,16 @@
+{
+  "slug": "named-entity-recognition",
+  "term": "Named Entity Recognition",
+  "acronym": "NER",
+  "category": "Foundations",
+  "short": "Finding the names in a text and sorting them into people, places, companies, dates and so on.",
+  "definition": "Named entity recognition marks the who, where, and when in a text. In 'Apple opened an office in Munich in 2015' it labels a company, a city, and a date, and it has to see from the context that Apple isn't a fruit. It is a building block for many tools: search engines, systems that black out names in court files, programs that read invoices or scan the news for mentions of a company. Small models trained only for this do it quickly and cheaply, and large language models can do it when asked.",
+  "example": null,
+  "related": [
+    "nlp",
+    "bert",
+    "document-ai",
+    "de-identification",
+    "knowledge-graph"
+  ]
+}

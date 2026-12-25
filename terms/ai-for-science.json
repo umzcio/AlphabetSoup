@@ -1,0 +1,16 @@
+{
+  "slug": "ai-for-science",
+  "term": "AI for Science",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Using AI to help make discoveries in fields such as biology, chemistry, physics and climate research.",
+  "definition": "AI for science covers everything from programs that find patterns in telescope data to agents that plan experiments, and its best-known success is AlphaFold, which predicts the shapes of proteins. Governments and AI labs have set up programs for it, such as the Genesis Mission, which the US started in November 2025. AI is good at narrowing down what to test, but its suggestions still have to be checked in the real world. Britain's Royal Society has warned that models nobody can look inside make it harder for other scientists to repeat a result.",
+  "example": null,
+  "related": [
+    "alphafold",
+    "genesis-mission",
+    "ai-scientist",
+    "google-deepmind",
+    "machine-learning"
+  ]
+}

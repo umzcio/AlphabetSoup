@@ -1,0 +1,16 @@
+{
+  "slug": "symbolic-ai",
+  "term": "Symbolic AI",
+  "acronym": "GOFAI",
+  "category": "Foundations",
+  "short": "The older approach to AI: people write down facts and logical rules, and the computer reasons with them.",
+  "definition": "Symbolic AI, nicknamed GOFAI for 'good old-fashioned AI', was the main approach to AI from the 1950s into the 1980s. Knowledge is written as symbols and rules, such as 'all birds have wings' and 'a robin is a bird', and the program draws conclusions. Its reasoning can be followed step by step, and it works well where the rules are clear, as in chess, tax forms, or planning. It struggles with messy things like recognizing a face, because no one can write down all the rules. Learning from examples has largely replaced it, though some researchers want to combine the two.",
+  "example": null,
+  "related": [
+    "expert-system",
+    "rule-based-system",
+    "neuro-symbolic-ai",
+    "connectionism",
+    "knowledge-graph"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "bitter-lesson",
+  "term": "The Bitter Lesson",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A 2019 essay's claim that simple methods with more computing power beat clever hand-built ones in the end.",
+  "definition": "The Bitter Lesson is a short essay by Richard Sutton, a pioneer of reinforcement learning. Looking back on 70 years of AI, he noted that researchers kept building human knowledge into their systems, for chess, Go, speech, and vision, and that each time general methods of search and learning overtook them once computers got faster. The lesson is bitter because hand-made insights feel more satisfying. It is often quoted to justify building ever larger models. Others object that data and good design still matter, and that computing power has limits of its own.",
+  "example": null,
+  "related": [
+    "scaling-laws",
+    "compute-optimal",
+    "deep-learning",
+    "reinforcement-learning"
+  ]
+}

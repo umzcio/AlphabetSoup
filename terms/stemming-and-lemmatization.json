@@ -1,0 +1,15 @@
+{
+  "slug": "stemming-and-lemmatization",
+  "term": "Stemming and Lemmatization",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Two ways to cut words to a base form, so that 'running' and 'runs' both count as 'run'.",
+  "definition": "Stemming and lemmatization help a program see that different forms belong to one word. Stemming chops off endings by simple rules, which is quick but can leave stumps like 'studi' for 'studies'. Lemmatization looks words up and considers grammar, so it knows that 'better' goes with 'good'. Search engines use such methods to find pages about 'running shoes' when you type 'run'. Large language models don't need this step, because they work with pieces of words and learn from context how the forms are related.",
+  "example": null,
+  "related": [
+    "nlp",
+    "tokenization",
+    "keyword-search",
+    "bag-of-words"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "levels-of-driving-automation",
+  "term": "Levels of Driving Automation",
+  "acronym": "SAE Levels",
+  "category": "Foundations",
+  "short": "A six-step scale, from 0 to 5, for how much of the driving a car does itself and how much is left to the person.",
+  "definition": "The levels of driving automation are set by the group once called the Society of Automotive Engineers, which last revised them in September 2026. Up to Level 2, the car may steer and control its speed, but you are still the driver and must watch the road all the time. At Level 3 it drives itself in certain conditions and you must take over when it asks, while at Level 4 it needs no human backup within its limits, such as one part of a city, as with Waymo's robotaxis. Level 5, driving anywhere a person could, does not exist yet.",
+  "example": null,
+  "related": [
+    "autonomous-vehicle",
+    "full-self-driving",
+    "robotaxi",
+    "waymo",
+    "automation"
+  ]
+}

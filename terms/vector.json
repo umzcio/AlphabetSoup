@@ -1,0 +1,16 @@
+{
+  "slug": "vector",
+  "term": "Vector",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "An ordered list of numbers, the form in which AI systems store words, images and other data so they can compare them.",
+  "definition": "A vector is a list of numbers in a fixed order. Two numbers can mark a point on a map. A list of hundreds or thousands can mark a point in a much larger space, and that is how AI systems describe the meaning of a word or the content of a picture. Things that are alike get lists that are close together, so a computer can find similar items by measuring distance. Such a meaningful vector is called an embedding, and a vector database stores many of them and searches them quickly.",
+  "example": null,
+  "related": [
+    "embedding",
+    "vector-database",
+    "cosine-similarity",
+    "tensor",
+    "latent-space"
+  ]
+}

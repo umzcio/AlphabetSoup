@@ -1,0 +1,16 @@
+{
+  "slug": "connectionism",
+  "term": "Connectionism",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The school of thought that intelligence can come from many simple connected units, as in neural networks.",
+  "definition": "Connectionism is one of the two big traditions in the history of AI. It holds that thinking doesn't need written rules: it can arise when many simple units are linked and the strength of the links changes with experience, roughly as in a brain. The rival tradition, symbolic AI, starts from facts and logic. Connectionism went out of fashion in the 1970s, came back in the 1980s when better training methods spread, and has dominated since deep learning took off around 2012. Large language models are among its descendants.",
+  "example": null,
+  "related": [
+    "neural-network",
+    "symbolic-ai",
+    "perceptron",
+    "deep-learning",
+    "backpropagation"
+  ]
+}

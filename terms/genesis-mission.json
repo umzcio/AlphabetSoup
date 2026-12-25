@@ -1,0 +1,16 @@
+{
+  "slug": "genesis-mission",
+  "term": "Genesis Mission",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A US government program, started in November 2025, that uses AI and national lab supercomputers to speed up science.",
+  "definition": "The Genesis Mission is an effort led by the US Department of Energy, under an order the president signed on November 24, 2025, to give scientists shared AI tools. It links the computers, instruments and data of the national laboratories with AI models from private companies and sets problems to solve in fields such as energy, medicine and security. The stated goal is to double the productivity of American research within ten years. Critics say it takes money away from other science, which the official in charge denies.",
+  "example": null,
+  "related": [
+    "ai-for-science",
+    "ai-race",
+    "sovereign-ai",
+    "self-driving-lab",
+    "ai-action-plan"
+  ]
+}

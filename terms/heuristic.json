@@ -1,0 +1,16 @@
+{
+  "slug": "heuristic",
+  "term": "Heuristic",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A rule of thumb that finds a good enough answer quickly, without promising the best one.",
+  "definition": "A heuristic is a shortcut for problems that would take too long to solve perfectly. To plan a delivery route, you might always drive to the nearest next address, which rarely gives the best route but usually a decent one. Early AI relied on heuristics to play chess and solve puzzles without trying every option, and they are still common in navigation, scheduling, and security software. People use them as well, often without noticing. In both cases a shortcut that works most of the time can fail badly in an unusual case.",
+  "example": null,
+  "related": [
+    "algorithm",
+    "expert-system",
+    "symbolic-ai",
+    "rule-based-system",
+    "genetic-algorithm"
+  ]
+}

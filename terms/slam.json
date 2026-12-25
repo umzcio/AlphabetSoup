@@ -1,0 +1,16 @@
+{
+  "slug": "slam",
+  "term": "SLAM",
+  "acronym": "Simultaneous Localization and Mapping",
+  "category": "Foundations",
+  "short": "How a robot or device builds a map of an unknown place while working out where it is on that map.",
+  "definition": "SLAM is a technique for finding the way without GPS or a ready-made map. It is a chicken-and-egg problem, because you need a map to know where you are, and you need to know where you are to draw the map. The machine solves both together by comparing what its cameras or lidar see from moment to moment with how far it has moved, and when it comes back to a place it recognizes, it corrects the errors that have piled up. Robot vacuums, drones, self-driving cars, and augmented-reality headsets use versions of it.",
+  "example": null,
+  "related": [
+    "robotics",
+    "lidar",
+    "autonomous-vehicle",
+    "computer-vision",
+    "drone-ai"
+  ]
+}

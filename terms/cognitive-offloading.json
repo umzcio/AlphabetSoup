@@ -1,0 +1,15 @@
+{
+  "slug": "cognitive-offloading",
+  "term": "Cognitive Offloading",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Letting a tool do some of your thinking or remembering, from a shopping list to a chatbot.",
+  "definition": "Cognitive offloading means using something outside your head to do mental work, such as a calculator, a calendar, or directions on a phone. People have always done it, and it frees attention for other things. AI chatbots widen it from remembering and calculating to writing, planning, and judging. Researchers and teachers ask what happens to skills that are no longer practiced. Some early studies link heavy use of AI with weaker critical thinking, though they can't show that one causes the other. In experiments, people who practiced with a chatbot that gave them answers did worse than others once it was taken away.",
+  "example": null,
+  "related": [
+    "automation-bias",
+    "ai-literacy",
+    "ai-tutor",
+    "chatbot"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "information-retrieval",
+  "term": "Information Retrieval",
+  "acronym": "IR",
+  "category": "Foundations",
+  "short": "The field concerned with finding the most relevant documents for a question in a large collection.",
+  "definition": "Information retrieval is the science behind search. It asks how to store a large collection, how to work out what someone is looking for, and how to put the best matches first. Library catalogs and web search engines draw on it, and so do the ways of measuring whether a search worked. It also feeds language models: in retrieval-augmented generation the system first finds relevant documents and then lets the model write an answer from them, so poor retrieval leads to poor answers.",
+  "example": null,
+  "related": [
+    "rag",
+    "semantic-search",
+    "keyword-search",
+    "bm25",
+    "recall"
+  ]
+}

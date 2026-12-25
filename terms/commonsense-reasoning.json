@@ -1,0 +1,15 @@
+{
+  "slug": "commonsense-reasoning",
+  "term": "Commonsense Reasoning",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Knowing the obvious things people never say, such as that a dropped glass will probably break.",
+  "definition": "Commonsense reasoning draws on what everyone knows and nobody bothers to write down: water is wet, people can't be in two places at once, a trophy that doesn't fit in a suitcase is too big. For decades it was one of the hardest problems in AI, and projects that tried to type in all such facts by hand never got to the end. Language models have picked up a great deal of it from text and do well on many tests. They can still stumble over simple questions about objects and space that a child would get right.",
+  "example": null,
+  "related": [
+    "winograd-schema-challenge",
+    "hellaswag",
+    "world-model",
+    "symbolic-ai"
+  ]
+}

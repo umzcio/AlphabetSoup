@@ -1,0 +1,15 @@
+{
+  "slug": "forward-pass",
+  "term": "Forward Pass",
+  "acronym": "Forward Propagation",
+  "category": "Foundations",
+  "short": "Running an input through a network from start to finish to get its output.",
+  "definition": "A forward pass is one trip through a neural network. The input goes in at the first layer, each layer does its calculation and passes the result on, and the output comes out at the end. Using a finished model consists only of forward passes, and a language model needs about one for every token it writes. Training adds a second trip in the other direction, backpropagation, which works out how each weight contributed to the error so that it can be corrected.",
+  "example": null,
+  "related": [
+    "backpropagation",
+    "inference",
+    "neural-network",
+    "layer"
+  ]
+}

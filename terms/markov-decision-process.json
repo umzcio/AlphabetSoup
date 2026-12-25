@@ -1,0 +1,15 @@
+{
+  "slug": "markov-decision-process",
+  "term": "Markov Decision Process",
+  "acronym": "MDP",
+  "category": "Foundations",
+  "short": "A way to describe step-by-step decisions: the situations, the choices, their chances and their rewards.",
+  "definition": "A Markov decision process is the standard way to write down a problem for reinforcement learning. It lists the situations you can be in, the actions open to you, how likely each action is to lead to each next situation, and what reward you get. One assumption keeps it manageable: what happens next depends only on the present situation and not on how you got there. Board games, warehouse robots, and stock keeping can all be described this way, and the goal is a policy that collects the most reward over time.",
+  "example": null,
+  "related": [
+    "reinforcement-learning",
+    "rl-environments",
+    "markov-chain",
+    "reward"
+  ]
+}

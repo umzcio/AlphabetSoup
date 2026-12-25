@@ -1,0 +1,16 @@
+{
+  "slug": "n-gram",
+  "term": "N-gram",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A run of neighboring words or letters, such as 'New York City', counted to predict or compare text.",
+  "definition": "An n-gram is a group of n items in a row. 'New York' is a 2-gram, or bigram, and 'New York City' a 3-gram, or trigram. Counting how often such groups occur in a large body of text gives a simple language model: after 'New York', 'City' is a good guess. Such models ran spelling correction and speech recognition for decades, until neural networks overtook them. N-grams are still used to measure how similar two texts are, for example when judging translations or looking for copied passages.",
+  "example": null,
+  "related": [
+    "language-model",
+    "ngram-matching",
+    "bleu",
+    "markov-chain",
+    "nlp"
+  ]
+}

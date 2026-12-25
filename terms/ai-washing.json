@@ -1,0 +1,15 @@
+{
+  "slug": "ai-washing",
+  "term": "AI Washing",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "Exaggerating or inventing the role of AI in a product or company to attract customers or investors.",
+  "definition": "AI washing is named after 'greenwashing', where companies make themselves look kinder to the environment than they are. A product may be sold as AI when it runs on simple rules, or when people do the work behind the scenes. Regulators treat false claims as deception: in 2024 the US Securities and Exchange Commission fined two investment advisers for claiming to use AI in ways they didn't. The same trick with agents is called 'agent washing', where an ordinary chatbot or automation is renamed an AI agent. In 2026 'AI washing' was also used for companies that blame job cuts on AI when there are other reasons.",
+  "example": null,
+  "related": [
+    "artificial-intelligence",
+    "ai-bubble",
+    "agent",
+    "responsible-ai"
+  ]
+}

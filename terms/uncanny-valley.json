@@ -1,0 +1,15 @@
+{
+  "slug": "uncanny-valley",
+  "term": "Uncanny Valley",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The uneasy feeling people get from a robot, face or voice that looks or sounds almost, but not quite, human.",
+  "definition": "The uncanny valley was described in 1970 by the Japanese robotics professor Masahiro Mori. He suggested that people like robots more as they become more lifelike, until they are nearly perfect. Then small flaws, such as stiff eyes or an odd smile, make them feel creepy, and that sudden dip is the 'valley'. The idea is often used to explain reactions to humanoid robots, animated films, and AI-made faces. Studies have found the effect in some cases and not in others, so how general it is remains open.",
+  "example": null,
+  "related": [
+    "humanoid-robot",
+    "deepfake",
+    "ai-avatar",
+    "anthropomorphism"
+  ]
+}

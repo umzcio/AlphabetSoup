@@ -1,0 +1,15 @@
+{
+  "slug": "entropy",
+  "term": "Entropy",
+  "acronym": "Information Entropy",
+  "category": "Foundations",
+  "short": "A measure of how uncertain or unpredictable something is: a fair coin has more of it than a loaded one.",
+  "definition": "Entropy puts a number on surprise. If an outcome is certain, the entropy is zero, and the more evenly the chances are spread, the higher it gets. Claude Shannon introduced the idea in 1948 to work out how far messages can be compressed, borrowing a word from physics. In machine learning it shows how unsure a model is about its next word and helps decision trees choose the most useful question. It is also the basis of cross-entropy, the usual measure of error when training language models.",
+  "example": null,
+  "related": [
+    "cross-entropy",
+    "probability-distribution",
+    "decision-tree",
+    "softmax"
+  ]
+}

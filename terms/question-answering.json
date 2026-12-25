@@ -1,0 +1,15 @@
+{
+  "slug": "question-answering",
+  "term": "Question Answering",
+  "acronym": "QA",
+  "category": "Foundations",
+  "short": "The task of having a computer answer questions asked in everyday language.",
+  "definition": "Question answering is one of the oldest goals of language technology. Early systems could only answer questions about one small subject, or pick out a sentence from a given text. Language models answer from what they learned in training, from documents handed to them, or from both. Researchers separate two kinds: 'closed-book', where the model relies on memory, and 'open-book', where it can look things up. The second is easier to check, because the answer can be traced to a source.",
+  "example": null,
+  "related": [
+    "nlp",
+    "rag",
+    "chatbot",
+    "simpleqa"
+  ]
+}

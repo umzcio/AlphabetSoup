@@ -1,0 +1,15 @@
+{
+  "slug": "cosine-similarity",
+  "term": "Cosine Similarity",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "A score for how alike two embeddings are, based on whether they point in the same direction.",
+  "definition": "Cosine similarity compares two vectors, or lists of numbers, by the angle between them, as if they were arrows, and ignores how long the arrows are. Two that point the same way score 1, two at right angles score 0, and opposite ones score -1. Search tools and chatbots that look things up use it to find passages whose meaning is closest to a question, even when the words differ. A high score means that two texts look alike to this particular model. It doesn't mean that the passage is correct.",
+  "example": null,
+  "related": [
+    "vector",
+    "embedding",
+    "semantic-search",
+    "vector-database"
+  ]
+}

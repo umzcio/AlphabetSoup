@@ -1,0 +1,16 @@
+{
+  "slug": "self-driving-lab",
+  "term": "Self-Driving Lab",
+  "acronym": "Autonomous Laboratory",
+  "category": "Foundations",
+  "short": "A laboratory where AI picks the next experiment and robots carry it out, over and over, with little human help.",
+  "definition": "A self-driving lab is a research lab that runs itself in a loop: software suggests an experiment, machines mix and measure samples, and the results decide what to try next. The name compares it to a self-driving car, because people choose the destination, such as a better battery material, and the system works out the route. Such labs look for alloys, catalysts, dyes, and medicines. Some test a few hundred samples in two months, while the fastest can run 1,000 or more experiments a day. They work best on short, simple steps, and many keep people in the loop to check results and correct the plan.",
+  "example": null,
+  "related": [
+    "ai-for-science",
+    "robotics",
+    "human-in-the-loop",
+    "automation",
+    "active-learning"
+  ]
+}

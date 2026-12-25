@@ -1,0 +1,15 @@
+{
+  "slug": "ai-effect",
+  "term": "AI Effect",
+  "acronym": null,
+  "category": "Foundations",
+  "short": "The habit of no longer calling something 'AI' once computers can do it well.",
+  "definition": "The AI effect describes a moving goalpost. Playing chess, reading handwriting, and finding the best route were once seen as signs of intelligence, and when computers managed them, people said it was only calculation. A well-known saying sums it up: AI is whatever hasn't been done yet. The effect makes progress look smaller than it is, because the successes get other names, such as navigation or spam filter. The opposite also happens: ordinary software is sold as AI, which is known as AI washing.",
+  "example": null,
+  "related": [
+    "artificial-intelligence",
+    "deep-blue",
+    "ai-washing",
+    "turing-test"
+  ]
+}
