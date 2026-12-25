@@ -10,6 +10,8 @@
     "generative-ai",
     "diffusion-model",
     "content-credentials",
-    "provenance"
+    "provenance",
+    "synthetic-media",
+    "deepfake-scam"
   ]
 }

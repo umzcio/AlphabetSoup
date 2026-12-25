@@ -11,6 +11,7 @@
     "deduplication",
     "data-curation",
     "pretraining-corpus",
-    "dataset"
+    "dataset",
+    "garbage-in-garbage-out"
   ]
 }

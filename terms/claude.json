@@ -10,6 +10,7 @@
     "claude-sonnet",
     "claude-opus",
     "claude-fable",
-    "anthropic"
+    "anthropic",
+    "claude-artifacts"
   ]
 }

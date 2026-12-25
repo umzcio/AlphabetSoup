@@ -10,6 +10,7 @@
     "vision-language-model",
     "omni-model",
     "multimodal-embedding",
-    "multimodal-reasoning"
+    "multimodal-reasoning",
+    "smart-glasses"
   ]
 }

@@ -10,6 +10,8 @@
     "openai",
     "anthropic",
     "jax",
-    "tensorflow"
+    "tensorflow",
+    "alphago",
+    "alphafold"
   ]
 }

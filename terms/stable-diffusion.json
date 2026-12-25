@@ -11,6 +11,7 @@
     "latent-diffusion",
     "diffusion-model",
     "text-to-image",
-    "sdxl"
+    "sdxl",
+    "flux"
   ]
 }

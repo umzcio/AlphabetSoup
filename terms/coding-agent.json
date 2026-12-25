@@ -10,6 +10,7 @@
     "agent",
     "agentic-workflow",
     "tool-calling",
-    "code-generation"
+    "code-generation",
+    "background-agent"
   ]
 }

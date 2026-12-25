@@ -10,6 +10,7 @@
     "embedding",
     "vector-database",
     "context-window",
-    "prefix-caching"
+    "prefix-caching",
+    "graphrag"
   ]
 }

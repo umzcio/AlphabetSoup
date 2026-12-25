@@ -11,6 +11,7 @@
     "learning-rate",
     "batch-size",
     "validation-set",
-    "learning-rate-scheduler"
+    "learning-rate-scheduler",
+    "automl"
   ]
 }

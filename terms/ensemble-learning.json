@@ -10,6 +10,7 @@
     "random-forest",
     "gradient-boosting",
     "decision-tree",
-    "machine-learning"
+    "machine-learning",
+    "bagging"
   ]
 }

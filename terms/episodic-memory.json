@@ -10,6 +10,7 @@
     "semantic-memory",
     "agent-memory",
     "memory",
-    "memory-persistence"
+    "memory-persistence",
+    "procedural-memory"
   ]
 }

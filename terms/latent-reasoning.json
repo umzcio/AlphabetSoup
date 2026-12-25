@@ -10,6 +10,7 @@
     "chain-of-thought",
     "reasoning-model",
     "chain-of-thought-faithfulness",
-    "test-time-compute"
+    "test-time-compute",
+    "neuralese"
   ]
 }

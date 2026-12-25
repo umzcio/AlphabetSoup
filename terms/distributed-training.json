@@ -10,6 +10,7 @@
     "data-parallelism",
     "tensor-parallelism",
     "all-reduce",
-    "cluster"
+    "cluster",
+    "decentralized-training"
   ]
 }

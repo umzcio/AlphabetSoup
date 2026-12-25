@@ -10,6 +10,7 @@
     "harmlessness",
     "helpfulness",
     "constitutional-ai",
-    "jailbreak"
+    "jailbreak",
+    "over-refusal"
   ]
 }

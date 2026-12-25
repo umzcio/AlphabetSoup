@@ -11,6 +11,7 @@
     "recall",
     "f1-score",
     "ground-truth",
-    "evaluation"
+    "evaluation",
+    "class-imbalance"
   ]
 }

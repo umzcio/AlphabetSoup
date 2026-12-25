@@ -10,6 +10,7 @@
     "bm25",
     "embedding",
     "vector-database",
-    "rag"
+    "rag",
+    "keyword-search"
   ]
 }

@@ -10,6 +10,7 @@
     "agent",
     "benchmark",
     "evaluation",
-    "long-horizon-evaluation"
+    "long-horizon-evaluation",
+    "time-horizon"
   ]
 }

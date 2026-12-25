@@ -10,6 +10,7 @@
     "rag",
     "grounding",
     "vector-database",
-    "hallucination"
+    "hallucination",
+    "ontology"
   ]
 }

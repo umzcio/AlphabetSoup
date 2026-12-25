@@ -11,6 +11,7 @@
     "regularization",
     "generalization",
     "validation-set",
-    "early-stopping"
+    "early-stopping",
+    "memorization"
   ]
 }

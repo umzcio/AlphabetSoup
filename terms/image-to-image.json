@@ -10,6 +10,7 @@
     "image-editing",
     "inpainting",
     "diffusion-model",
-    "image-generation"
+    "image-generation",
+    "style-transfer"
   ]
 }

@@ -10,6 +10,7 @@
     "feature",
     "machine-learning",
     "data-curation",
-    "supervised-learning"
+    "supervised-learning",
+    "one-hot-encoding"
   ]
 }

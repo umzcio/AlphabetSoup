@@ -10,6 +10,8 @@
     "training-data",
     "human-feedback",
     "toxicity",
-    "harmlessness"
+    "harmlessness",
+    "selection-bias",
+    "proxy-variable"
   ]
 }

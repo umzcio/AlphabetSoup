@@ -10,6 +10,8 @@
     "llm",
     "chatgpt",
     "assistant-message",
-    "tool-use"
+    "tool-use",
+    "eliza",
+    "ai-companion"
   ]
 }

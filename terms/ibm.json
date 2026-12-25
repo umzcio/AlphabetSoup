@@ -10,6 +10,8 @@
     "databricks",
     "ai-governance",
     "fine-tuning",
-    "open-weights"
+    "open-weights",
+    "ibm-watson",
+    "deep-blue"
   ]
 }

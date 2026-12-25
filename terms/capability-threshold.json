@@ -11,6 +11,7 @@
     "dual-use",
     "frontier-model",
     "capability-boundary",
-    "astra"
+    "astra",
+    "frontier-safety-framework"
   ]
 }

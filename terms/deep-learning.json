@@ -10,6 +10,7 @@
     "machine-learning",
     "neural-network",
     "transformer",
-    "llm"
+    "llm",
+    "alexnet"
   ]
 }

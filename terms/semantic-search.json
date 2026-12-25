@@ -11,6 +11,7 @@
     "vector-database",
     "rag",
     "reranking",
-    "retrieval-model"
+    "retrieval-model",
+    "keyword-search"
   ]
 }

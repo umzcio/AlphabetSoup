@@ -11,6 +11,7 @@
     "github-copilot",
     "claude-code",
     "swe-bench",
-    "agent"
+    "agent",
+    "opencode"
   ]
 }

@@ -11,6 +11,7 @@
     "hbm4",
     "memory-bandwidth",
     "gpu",
-    "h100"
+    "h100",
+    "sk-hynix"
   ]
 }

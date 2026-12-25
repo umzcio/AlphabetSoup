@@ -11,6 +11,7 @@
     "gpt",
     "gpt-4",
     "few-shot",
-    "autoregressive-model"
+    "autoregressive-model",
+    "gpt-2"
   ]
 }

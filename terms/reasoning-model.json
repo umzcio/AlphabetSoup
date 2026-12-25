@@ -11,6 +11,7 @@
     "test-time-compute",
     "reinforcement-learning",
     "o3",
-    "deepseek-r1"
+    "deepseek-r1",
+    "reasoning-tokens"
   ]
 }

@@ -10,6 +10,8 @@
     "computer-vision",
     "robotics",
     "object-detection",
-    "reinforcement-learning"
+    "reinforcement-learning",
+    "robotaxi",
+    "levels-of-driving-automation"
   ]
 }

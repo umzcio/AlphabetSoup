@@ -10,6 +10,7 @@
     "machine-learning",
     "rlhf",
     "constitutional-ai",
-    "agent"
+    "agent",
+    "policy"
   ]
 }

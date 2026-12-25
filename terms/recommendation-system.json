@@ -10,6 +10,7 @@
     "machine-learning",
     "embedding",
     "predictive-analytics",
-    "bias"
+    "bias",
+    "collaborative-filtering"
   ]
 }

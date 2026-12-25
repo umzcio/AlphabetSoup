@@ -10,6 +10,7 @@
     "provenance",
     "c2pa",
     "synthetic-data",
-    "model-stealing"
+    "model-stealing",
+    "synthid"
   ]
 }

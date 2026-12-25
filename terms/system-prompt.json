@@ -10,6 +10,7 @@
     "prompt-engineering",
     "jailbreak",
     "tool-calling",
-    "llm"
+    "llm",
+    "model-persona"
   ]
 }

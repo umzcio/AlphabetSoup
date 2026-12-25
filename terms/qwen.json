@@ -11,6 +11,7 @@
     "alibaba-cloud",
     "open-weights",
     "qwen3",
-    "multimodal-model"
+    "multimodal-model",
+    "qwen4"
   ]
 }
