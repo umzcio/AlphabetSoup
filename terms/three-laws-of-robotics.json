@@ -1,0 +1,15 @@
+{
+  "slug": "three-laws-of-robotics",
+  "term": "Three Laws of Robotics",
+  "acronym": "Asimov's Laws",
+  "category": "Safety & Alignment",
+  "short": "Science-fiction rules by Isaac Asimov meant to stop robots from harming people; not real law.",
+  "definition": "The Three Laws of Robotics appeared in a 1942 story by Isaac Asimov. A robot may not harm a person or, by doing nothing, let one come to harm. It must obey people unless that breaks the first law. And it must protect itself unless that breaks the first two. They sound sensible, and many of Asimov's stories are about how they go wrong. Ordinary robots don't run on them, because words like 'harm' are too vague to program, though in 2024 Google DeepMind gave some test robots written rules partly inspired by them. The laws are often quoted in talks about AI safety, usually to show why simple rules aren't enough.",
+  "example": null,
+  "related": [
+    "ai-ethics",
+    "robotics",
+    "alignment",
+    "constitutional-ai"
+  ]
+}

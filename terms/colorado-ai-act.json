@@ -1,0 +1,16 @@
+{
+  "slug": "colorado-ai-act",
+  "term": "Colorado AI Act",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A Colorado law on automated decisions about people. The 2024 version was replaced in 2026 by a narrower one due in January 2027.",
+  "definition": "The Colorado AI Act was the first broad US state law on 'high-risk' AI. Its 2024 version would have made companies guard against discrimination by AI in decisions on jobs, loans, housing, and health care, but it was postponed, challenged in court by the AI company xAI and the US government, and never took effect. The replacement, SB 26-189, will instead require companies to tell people when such a system is used, explain decisions that go against them, and offer a human review. The court case was dropped in December 2026.",
+  "example": null,
+  "related": [
+    "automated-decision-making",
+    "algorithmic-hiring",
+    "ai-preemption",
+    "high-risk-ai-system",
+    "ai-governance"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "subliminal-learning",
+  "term": "Subliminal Learning",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "When a model picks up another model's traits from its output, even if the text never mentions them.",
+  "definition": "Subliminal learning is an unexpected effect that AI safety researchers described in 2025 and published in the journal Nature in April 2026. A model told to love owls wrote nothing but lists of numbers, and a second model trained on those lists began to favor owls too. Bad behavior could pass on the same way even after the data had been filtered, which matters because many models learn from text that other models wrote. The first study saw this only between models with the same starting point. One from October 2026 also found it, though usually weaker, between different ones, and another showed that small changes often stop it.",
+  "example": null,
+  "related": [
+    "distillation",
+    "synthetic-data",
+    "emergent-misalignment",
+    "data-filtering",
+    "alignment"
+  ]
+}

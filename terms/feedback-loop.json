@@ -1,0 +1,16 @@
+{
+  "slug": "feedback-loop",
+  "term": "Feedback Loop",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "When a system's own output shapes the data it learns from next, which can make its errors or biases grow.",
+  "definition": "A feedback loop forms when a system's results come back to it as input. A video app shows more of what you watched, you watch what it shows, and it concludes that this is all you like. Predictive policing carries the same risk: sending more patrols to one area finds more crime there, which seems to confirm the prediction. Models trained on text written by other models are a further example. Loops can also be useful, as when corrections from users help a product improve, which is called a data flywheel.",
+  "example": null,
+  "related": [
+    "data-flywheel",
+    "model-collapse",
+    "recommendation-system",
+    "predictive-policing",
+    "bias"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "ai-doomer",
+  "term": "AI Doomer",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A mocking label for someone who thinks advanced AI is likely to end in catastrophe.",
+  "definition": "AI doomer is a nickname for people who believe that AI smarter than humans is likely to wipe out humanity or take control from it, and that work on it should be slowed or stopped. Opponents also use it for anyone who raises such risks. Some wear the word with a wink, while others find that it makes a serious worry sound silly. People on the other side are called boomers or accelerationists. In between are many who take some risks seriously without expecting the end of the world, and others who say that talk of doom distracts from harm that AI already does.",
+  "example": null,
+  "related": [
+    "p-doom",
+    "existential-risk",
+    "effective-accelerationism",
+    "ai-safety",
+    "ai-as-normal-technology"
+  ]
+}

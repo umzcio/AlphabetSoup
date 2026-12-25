@@ -1,0 +1,15 @@
+{
+  "slug": "effective-altruism",
+  "term": "Effective Altruism",
+  "acronym": "EA",
+  "category": "Safety & Alignment",
+  "short": "A movement that tries to do the most good by relying on evidence, and a major backer of work on AI safety.",
+  "definition": "Effective altruism, or EA, began around 2010, largely at Oxford, with the question of how a donation can help the most. It first backed causes such as malaria nets, and part of it came to see advanced AI as one of the greatest risks to humanity. Donors from the movement paid for much of the early research on AI safety, and people close to it work at AI labs and policy groups. Its reputation suffered when the crypto exchange FTX collapsed in 2022 and its founder Sam Bankman-Fried, a prominent supporter, was convicted of fraud a year later. Critics say that it looks too far ahead and neglects present harm.",
+  "example": null,
+  "related": [
+    "ai-safety",
+    "existential-risk",
+    "effective-accelerationism",
+    "ai-doomer"
+  ]
+}

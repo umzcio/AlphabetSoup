@@ -1,0 +1,15 @@
+{
+  "slug": "shadow-ai",
+  "term": "Shadow AI",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Employees using AI tools at work without their employer's approval or knowledge.",
+  "definition": "Shadow AI is the AI version of 'shadow IT': staff quietly use chatbots, note-takers, or coding assistants that their organization hasn't checked or allowed. People usually do it to save time, not to cause harm. The danger is that private documents, customer details, or source code end up with an outside company, or that unchecked AI output slips into real work. A common answer is to offer approved tools with clear rules, since a plain ban is easy to ignore.",
+  "example": null,
+  "related": [
+    "data-privacy",
+    "ai-governance",
+    "workslop",
+    "zero-data-retention"
+  ]
+}

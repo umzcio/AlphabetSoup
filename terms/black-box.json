@@ -1,0 +1,15 @@
+{
+  "slug": "black-box",
+  "term": "Black Box",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A system whose answers you can see but whose reasons you can't, because its inner workings are hidden or too complex.",
+  "definition": "A black box takes something in and gives something out without showing what happens in between. Large neural networks are often called black boxes: even the people who build them can't simply read off why a particular answer came out, because it results from billions of numbers working together. Other systems are black boxes because a company keeps them secret. This matters when AI helps decide about loans, jobs, or medical care, and opening the box is the goal of explainability and interpretability research.",
+  "example": null,
+  "related": [
+    "explainability",
+    "interpretability",
+    "neural-network",
+    "mechanistic-interpretability"
+  ]
+}

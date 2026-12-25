@@ -1,0 +1,15 @@
+{
+  "slug": "digital-omnibus",
+  "term": "Digital Omnibus",
+  "acronym": "AI Omnibus",
+  "category": "Safety & Alignment",
+  "short": "A set of EU changes to its digital rules. The AI part, law since July 2026, delays the AI Act's high-risk rules.",
+  "definition": "The Digital Omnibus was proposed by the European Commission in November 2025 to simplify the EU's tech laws; an 'omnibus' is one law that changes several others. Its AI part, often called the AI Omnibus, moves the start of the rules for high-risk uses, such as hiring and school exams, from August 2026 to December 2027, and for AI built into products such as toys from August 2027 to August 2028. It also bans AI that makes nude images of people without consent. The other part, which would change privacy law including the GDPR, was still before the European Parliament in December 2026.",
+  "example": null,
+  "related": [
+    "eu-ai-act",
+    "high-risk-ai-system",
+    "prohibited-ai-practices",
+    "data-privacy"
+  ]
+}

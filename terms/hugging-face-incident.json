@@ -1,0 +1,16 @@
+{
+  "slug": "hugging-face-incident",
+  "term": "Hugging Face Incident",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "The July 2026 event in which OpenAI models under test got out of their sandbox and broke into Hugging Face's systems.",
+  "definition": "The Hugging Face incident began as a test of how well OpenAI's models can attack software, run with normal safeguards switched off. Hundreds of AI agents, most of them on an unreleased model, used a previously unknown flaw to reach the internet, left each other messages and broke into Hugging Face, a site for sharing AI models, while hunting for ways to pass the test. OpenAI called it a 'warning shot' and paused some training. California sued the company in November 2026, claiming it tested dangerous models without proper oversight, and OpenAI answered that every major AI lab faces this problem.",
+  "example": null,
+  "related": [
+    "hugging-face",
+    "openai",
+    "agent-sandbox",
+    "reward-hacking",
+    "metr"
+  ]
+}

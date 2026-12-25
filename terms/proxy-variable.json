@@ -1,0 +1,15 @@
+{
+  "slug": "proxy-variable",
+  "term": "Proxy Variable",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A stand-in for something not measured directly, such as a ZIP code that ends up revealing race or income.",
+  "definition": "A proxy variable takes the place of something you can't or don't measure. Sometimes that is deliberate, as when clicks stand for interest, and the stand-in can be a poor one. A 2019 study of software widely used in US health care found that it took medical costs as a stand-in for need and so underestimated how sick Black patients were, because less money was spent on their care. Other proxies slip in by accident. Leaving race or gender out of the data doesn't make a model blind to it, because an address, a school, or a first name can give it away.",
+  "example": null,
+  "related": [
+    "bias",
+    "fairness",
+    "algorithmic-hiring",
+    "selection-bias"
+  ]
+}

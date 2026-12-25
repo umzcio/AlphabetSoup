@@ -1,0 +1,15 @@
+{
+  "slug": "social-scoring",
+  "term": "Social Scoring",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Rating people by their behavior or character and treating them better or worse for it. The EU AI Act bans unfair forms of it.",
+  "definition": "Social scoring turns information about how people live into a rating that can open or close doors for them. The EU AI Act has banned it since February 2025, for governments and companies alike, if the score hurts people in an unrelated part of life or more than their behavior justifies. The EU's guidance gives the example of a welfare office that judges fraud risk by people's behavior on social media, while ordinary credit checks are still allowed. China's social credit system is often named as an example, but as of 2022 it had no single national score for each person.",
+  "example": null,
+  "related": [
+    "prohibited-ai-practices",
+    "eu-ai-act",
+    "surveillance-ai",
+    "automated-decision-making"
+  ]
+}

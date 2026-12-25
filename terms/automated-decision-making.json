@@ -1,0 +1,16 @@
+{
+  "slug": "automated-decision-making",
+  "term": "Automated Decision-Making",
+  "acronym": "ADM",
+  "category": "Safety & Alignment",
+  "short": "Letting a computer system decide about people, such as who gets a loan, with little or no human involvement.",
+  "definition": "Automated decision-making covers simple rule lists as well as AI that has learned from past cases. It is quick and cheap, but it can repeat old unfairness on a large scale, and people may never learn why they were turned down. In the EU, the GDPR privacy law gives people a right not to be judged by a machine alone when the result has legal or similarly serious effects, with some exceptions. From January 2027, Colorado requires companies to tell people when such a system is used and to offer a human review of decisions that go against them.",
+  "example": null,
+  "related": [
+    "algorithmic-hiring",
+    "colorado-ai-act",
+    "human-in-the-loop",
+    "explainability",
+    "fairness"
+  ]
+}

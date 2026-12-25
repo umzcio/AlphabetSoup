@@ -1,0 +1,16 @@
+{
+  "slug": "stochastic-parrot",
+  "term": "Stochastic Parrot",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A critical nickname for language models, meaning that they stitch together likely words without understanding them.",
+  "definition": "A stochastic parrot repeats what it has heard, with some chance in the mix and no understanding. The phrase comes from a 2021 research paper, 'On the Dangers of Stochastic Parrots', whose authors said this of language models and warned about bias, energy use, and text that nobody can account for. Two of them led Google's ethical AI team and lost their jobs after a dispute over the paper. Both say they were fired, while Google says that one resigned and the other broke its rules. Critics of AI still use the term. Others reply that predicting text well demands some inner model of the world, and the question remains open.",
+  "example": null,
+  "related": [
+    "llm",
+    "next-token-prediction",
+    "ai-ethics",
+    "bias",
+    "chinese-room"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "frontier-safety-framework",
+  "term": "Frontier Safety Framework",
+  "acronym": "Responsible Scaling Policy",
+  "category": "Safety & Alignment",
+  "short": "An AI company's own published rules for how much testing and protection its models need as they grow more powerful.",
+  "definition": "A frontier safety framework lists dangerous abilities, such as helping to build a weapon or carry out cyberattacks, and says what the company will do when a model comes close: guard it better, limit its use, or hold it back. Anthropic published the first in 2023, its Responsible Scaling Policy, and eleven companies had followed by the end of 2025. Companies can rewrite these rules: in February 2026 Anthropic dropped a promise to pause development if its safeguards weren't ready. Since January 2026 California has required large developers to publish such a framework and follow it.",
+  "example": null,
+  "related": [
+    "capability-threshold",
+    "safety-case",
+    "sb-53",
+    "frontier-model"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "sb-243",
+  "term": "SB 243",
+  "acronym": "California Companion Chatbot Law",
+  "category": "Safety & Alignment",
+  "short": "A California law requiring safeguards in companion chatbots, such as steps to take when a user talks of suicide.",
+  "definition": "SB 243 covers chatbots that can act like a friend or partner over many conversations, not those used only for customer service. Since January 2026 they must make clear that they are AI if someone could mistake them for a person, and must point users who talk of suicide to a crisis service. Users known to be minors get a reminder at least every three hours to take a break, and anyone harmed by a violation can sue. Adam's Law, signed in September 2026, replaces the rules for minors with stricter ones, most of which start in July 2027.",
+  "example": null,
+  "related": [
+    "ai-companion",
+    "chatbot",
+    "ai-psychosis",
+    "character-ai"
+  ]
+}

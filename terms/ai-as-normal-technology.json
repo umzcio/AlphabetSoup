@@ -1,0 +1,16 @@
+{
+  "slug": "ai-as-normal-technology",
+  "term": "AI as Normal Technology",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "The view that AI is a big but ordinary technology, like electricity, that will change life gradually.",
+  "definition": "AI as Normal Technology is the title of a 2025 essay by the Princeton computer scientists Arvind Narayanan and Sayash Kapoor. They don't say that AI is unimportant. They expect it to spread the way electricity and the internet did, over decades, because businesses, laws, and habits change slowly even when the technology moves fast. From this they conclude that policy should make society resilient to misuse and accidents instead of preparing for a sudden superintelligence. It is often quoted as a middle position between great hopes and great fears.",
+  "example": null,
+  "related": [
+    "ai-2027",
+    "ai-doomer",
+    "superintelligence",
+    "ai-governance",
+    "ai-bubble"
+  ]
+}

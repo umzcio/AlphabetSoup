@@ -1,0 +1,15 @@
+{
+  "slug": "predictive-policing",
+  "term": "Predictive Policing",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Using past crime data and algorithms to guess where crimes may happen or who may be involved.",
+  "definition": "Predictive policing comes in two kinds: maps of places and times with a higher risk of crime, and lists that score individual people. Supporters say it helps police use their time better and rely less on instinct. Critics say crime records partly show where police have already been looking, so the software can keep sending them back to the same neighborhoods. Police in Los Angeles and Chicago ended or cut back programs after audits, and since February 2025 the EU has banned AI that predicts from a personal profile alone who will commit a crime, but not crime maps.",
+  "example": null,
+  "related": [
+    "surveillance-ai",
+    "bias",
+    "facial-recognition",
+    "prohibited-ai-practices"
+  ]
+}

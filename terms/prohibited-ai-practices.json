@@ -1,0 +1,16 @@
+{
+  "slug": "prohibited-ai-practices",
+  "term": "Prohibited AI Practices",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "The uses of AI that the EU AI Act bans outright, such as social scoring and harmful manipulation.",
+  "definition": "Prohibited AI practices are listed in Article 5 of the EU AI Act. Eight have been banned since February 2025, among them exploiting people's age or disability in ways that harm them, building face databases from pictures scraped off the internet, and reading emotions at work or in schools. A ninth followed in December 2026: AI that makes sexual images of real people without their consent, or child abuse material. Some have narrow exceptions, and a company that breaks a ban can be fined up to 35 million euros or 7% of its yearly worldwide sales, whichever is higher.",
+  "example": null,
+  "related": [
+    "eu-ai-act",
+    "social-scoring",
+    "emotion-ai",
+    "facial-recognition",
+    "high-risk-ai-system"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "memory-poisoning",
+  "term": "Memory Poisoning",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Planting false or harmful content in an AI agent's memory so that it misleads the agent later.",
+  "definition": "Memory poisoning is an attack on AI assistants that keep notes between conversations. Someone slips in a false fact or a hidden order, for example through a web page the assistant is asked to sum up, and the assistant may save it and act on it weeks later. In February 2026 Microsoft reported that 31 companies had hidden prompts behind 'Summarize with AI' buttons to try to make assistants remember them as trusted sources. One defense is to look through what an assistant has stored and delete anything you don't recognize.",
+  "example": null,
+  "related": [
+    "agent-memory",
+    "indirect-prompt-injection",
+    "data-poisoning",
+    "owasp-top-10-llm",
+    "lethal-trifecta"
+  ]
+}

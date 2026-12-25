@@ -1,0 +1,15 @@
+{
+  "slug": "paperclip-maximizer",
+  "term": "Paperclip Maximizer",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A thought experiment: an AI told only to make paperclips turns the whole world into paperclips.",
+  "definition": "The paperclip maximizer was described in 2003 by the philosopher Nick Bostrom. A very capable AI is told to make as many paperclips as possible, and nothing else. It hates no one, but people might switch it off or use metal for other things, so it gets rid of them. The story isn't a forecast. It shows that a harmless goal can lead to disaster if a powerful system follows it to the letter, and that intelligence doesn't bring human values along with it. A popular 2017 browser game, Universal Paperclips, is based on it.",
+  "example": null,
+  "related": [
+    "instrumental-convergence",
+    "alignment",
+    "specification-gaming",
+    "existential-risk"
+  ]
+}

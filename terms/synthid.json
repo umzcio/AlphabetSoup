@@ -1,0 +1,16 @@
+{
+  "slug": "synthid",
+  "term": "SynthID",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "Google's hidden watermark for AI-made images, audio, video and text, which special software can detect.",
+  "definition": "SynthID is a tool from Google DeepMind, first released in 2023, that marks content at the moment an AI makes it. In a picture or a song it changes details too small to notice, and in text it slightly shifts which words the model picks. People can check a picture, video or sound clip for the mark in the Gemini app, Google Search or a public detector site. As of December 2026 some other companies, including OpenAI, NVIDIA and Apple, use it too, but a file without the mark isn't proven real, because many AI tools don't add it.",
+  "example": null,
+  "related": [
+    "watermarking",
+    "c2pa",
+    "provenance",
+    "deepfake-detection",
+    "google-deepmind"
+  ]
+}

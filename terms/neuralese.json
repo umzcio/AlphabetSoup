@@ -1,0 +1,16 @@
+{
+  "slug": "neuralese",
+  "term": "Neuralese",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A nickname for AI thinking or messaging in raw numbers instead of words, so people can't read it.",
+  "definition": "Neuralese, a word from a 2017 research paper, is a loose name for the strings of numbers that AI models can use to reason inside themselves or to send each other messages. Working in numbers can be faster than writing words, but nobody can then simply read why a system acted as it did. In December 2026 Microsoft urged that AI models be kept from doing this, without naming any product that does. Some researchers reply that written-out reasoning can mislead people too.",
+  "example": null,
+  "related": [
+    "latent-reasoning",
+    "chain-of-thought-faithfulness",
+    "chain-of-thought",
+    "recurrent-depth",
+    "interpretability"
+  ]
+}

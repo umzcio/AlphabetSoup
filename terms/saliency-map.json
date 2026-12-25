@@ -1,0 +1,15 @@
+{
+  "slug": "saliency-map",
+  "term": "Saliency Map",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A picture that highlights which parts of an image mattered most to a model's answer.",
+  "definition": "A saliency map is laid over a photo like a heat map and glows where the model was 'looking'. If a system says 'wolf' and the bright area is the snow around the animal, it has learned the wrong lesson. Such maps are used to check models that read X-rays or find objects. They are easy to read, which is also their danger. Different methods can highlight different areas of the same picture, and a map shows where a model looked but not what it made of it.",
+  "example": null,
+  "related": [
+    "explainability",
+    "computer-vision",
+    "shortcut-learning",
+    "interpretability"
+  ]
+}

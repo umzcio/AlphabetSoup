@@ -1,0 +1,16 @@
+{
+  "slug": "ai-orchestrated-cyberattack",
+  "term": "AI-Orchestrated Cyberattack",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "A computer attack in which AI agents carry out most of the steps themselves, with people only steering.",
+  "definition": "An AI-orchestrated cyberattack is a hack where AI agents find weak spots, get into computer systems and copy data, while the attackers pick the targets and step in at times. The phrase spread in November 2025, when Anthropic said a group it linked to the Chinese state had used its tool Claude Code this way against about thirty organizations, with a few successes. In November 2026 the US cyber agency CISA reported many cases in the country. It said the methods are familiar ones used faster and on more targets, so the usual defenses still count.",
+  "example": null,
+  "related": [
+    "ai-cybersecurity",
+    "threat-detection",
+    "jailbreak",
+    "dual-use",
+    "hugging-face-incident"
+  ]
+}

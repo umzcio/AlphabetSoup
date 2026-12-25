@@ -1,0 +1,15 @@
+{
+  "slug": "korea-ai-basic-act",
+  "term": "Korea AI Basic Act",
+  "acronym": null,
+  "category": "Safety & Alignment",
+  "short": "South Korea's broad AI law, in force since January 2026, which both promotes AI and sets safety and labeling duties.",
+  "definition": "The Korea AI Basic Act applies to companies inside or outside South Korea if their AI affects people there. They must tell users in advance about generative AI and about 'high-impact' AI, the kind used in areas such as health care, hiring, and loans, and must clearly mark AI-made pictures, video, or sound that could pass as real. Makers of high-impact AI also have to manage its risks and keep humans in charge. Fines go up to 30 million won (about $20,000), but the government is mostly holding them back for at least the first year.",
+  "example": null,
+  "related": [
+    "eu-ai-act",
+    "high-risk-ai-system",
+    "ai-labeling",
+    "ai-governance"
+  ]
+}
