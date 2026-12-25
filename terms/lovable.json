@@ -1,0 +1,16 @@
+{
+  "slug": "lovable",
+  "term": "Lovable",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A Swedish service that builds websites and apps from a description in plain language.",
+  "definition": "Lovable is an AI app builder from a Stockholm company founded in 2023. You explain in a chat what you want, an AI writes both the pages people see and the database behind them, and you can publish the result or take the code elsewhere. It grew out of an open-source project called GPT Engineer and took its present name in December 2024. Security has drawn criticism: in 2025 an employee of a rival found apps made with it that let anyone read their users' data, after which Lovable added automatic checks.",
+  "example": null,
+  "related": [
+    "ai-app-builder",
+    "vibe-coding",
+    "replit",
+    "code-generation",
+    "coding-agent"
+  ]
+}

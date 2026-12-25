@@ -1,0 +1,16 @@
+{
+  "slug": "bert",
+  "term": "BERT",
+  "acronym": "Bidirectional Encoder Representations from Transformers",
+  "category": "Models & Products",
+  "short": "Google's 2018 language model that reads the words on both sides at once, built to understand text rather than write it.",
+  "definition": "BERT was trained by hiding words in sentences and guessing them from what stands before and after. That gives it a good sense of meaning in context, so it can tell a river bank from a savings bank. Google published it freely in 2018 and began using it in its search engine a year later. BERT and its many descendants don't chat or write essays. They sort, compare, and search text, jobs they do quickly and cheaply, and they are still at work in many products behind the scenes.",
+  "example": null,
+  "related": [
+    "encoder-only",
+    "transformer",
+    "word2vec",
+    "nlp",
+    "embedding-model"
+  ]
+}

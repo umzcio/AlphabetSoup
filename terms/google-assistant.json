@@ -1,0 +1,16 @@
+{
+  "slug": "google-assistant",
+  "term": "Google Assistant",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Google's voice assistant from 2016, which the company removed from most Android phones in September 2026 in favor of Gemini.",
+  "definition": "Google Assistant is a helper that answers spoken questions, sets timers, plays music and controls lights and other devices, usually after the words 'Hey Google'. It dates from before large language models and works best with short, familiar commands. Phone owners could choose Gemini instead from 2024, and on September 4, 2026 Google began taking Assistant off phones, tablets, watches and headphones, with no way back. As of December 2026 it still runs on many smart speakers and in some cars, where Gemini is arriving in stages.",
+  "example": null,
+  "related": [
+    "virtual-assistant",
+    "gemini",
+    "google",
+    "alexa",
+    "siri"
+  ]
+}

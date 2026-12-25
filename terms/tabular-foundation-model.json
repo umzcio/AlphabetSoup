@@ -1,0 +1,15 @@
+{
+  "slug": "tabular-foundation-model",
+  "term": "Tabular Foundation Model",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A model trained in advance on huge numbers of tables, so it can make predictions on a new table right away.",
+  "definition": "A tabular foundation model brings the idea behind large language models to spreadsheets. It has already seen millions of tables, many of them artificial, and has learned how columns tend to relate. Given a table it has never seen, with some answers filled in, it predicts the missing ones without a separate round of training. TabPFN, developed by researchers in Germany and published in the journal Nature in January 2025, is the best-known example. On smaller tables such models can match or beat methods like XGBoost, long the favorites for this kind of data.",
+  "example": null,
+  "related": [
+    "foundation-model",
+    "xgboost",
+    "in-context-learning",
+    "synthetic-data"
+  ]
+}

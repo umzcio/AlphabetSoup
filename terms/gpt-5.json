@@ -1,0 +1,16 @@
+{
+  "slug": "gpt-5",
+  "term": "GPT-5",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "OpenAI's model of August 2025, which chooses by itself between a quick reply and longer thinking.",
+  "definition": "GPT-5 is the model that took over in ChatGPT on August 7, 2025 from GPT-4o and OpenAI's separate reasoning models. Behind one name sat a fast model, a slower one for hard questions and a 'router', a program that picked between them for each message, so people no longer had to choose from a menu. Some missed the warmer tone of GPT-4o, and OpenAI brought it back for paying users. Versions from GPT-5.1 to GPT-5.6 followed, and OpenAI switched off the original in ChatGPT in February 2026 and for software developers that December.",
+  "example": null,
+  "related": [
+    "gpt",
+    "gpt-4o",
+    "gpt-5-6",
+    "reasoning-model",
+    "chatgpt"
+  ]
+}

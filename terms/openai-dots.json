@@ -1,0 +1,16 @@
+{
+  "slug": "openai-dots",
+  "term": "OpenAI Dots",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "OpenAI's always-on assistants in ChatGPT, which keep working on tasks across your apps and check in with you.",
+  "definition": "OpenAI Dots are personal agents that each have a cloud computer and web browser of their own, so they keep going after you close the app. You name a dot, connect it to services such as email, calendar or Slack, and talk to it by message or voice. It can prepare an invoice or ask a store for a refund, and rules that you can change decide what it may do alone and what needs your approval. Dots began on September 29, 2026 for some paying users and reached ChatGPT Plus worldwide in December, though OpenAI warns that they still make mistakes.",
+  "example": null,
+  "related": [
+    "chatgpt",
+    "personal-ai-agent",
+    "muse",
+    "action-confirmation",
+    "astra"
+  ]
+}

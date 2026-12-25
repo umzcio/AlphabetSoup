@@ -1,0 +1,16 @@
+{
+  "slug": "deep-blue",
+  "term": "Deep Blue",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "The IBM computer that beat world chess champion Garry Kasparov in a match in 1997.",
+  "definition": "Deep Blue was a chess machine built by IBM. It lost its first match against Garry Kasparov in 1996 and won the rematch in New York in May 1997, the first time a computer beat a reigning world champion in a match under tournament conditions. It didn't learn the way modern AI does. Special chips let it examine about 200 million positions per second, guided by knowledge that chess experts had helped to put in. Winning at chess turned out to say little about general intelligence, a lesson often recalled when AI passes another test.",
+  "example": null,
+  "related": [
+    "ibm",
+    "algorithm",
+    "alphago",
+    "symbolic-ai",
+    "ai-effect"
+  ]
+}

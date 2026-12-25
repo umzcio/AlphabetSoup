@@ -1,0 +1,15 @@
+{
+  "slug": "claude-artifacts",
+  "term": "Claude Artifacts",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Documents, designs and small apps that Claude makes in a panel beside the chat, where you can edit and share them.",
+  "definition": "Claude Artifacts are pieces of work that Anthropic's chatbot creates as separate items rather than as text in the conversation, for example a slide deck, a dashboard or a small quiz game. You can come back to them later, ask for changes and export them to formats such as PDF. Anthropic reworked the feature in September 2026, and items made in chats before then are called legacy artifacts. Public ones can be little programs written by strangers, so Anthropic tells people not to use any they don't trust.",
+  "example": null,
+  "related": [
+    "claude",
+    "anthropic",
+    "ai-app-builder",
+    "code-generation"
+  ]
+}

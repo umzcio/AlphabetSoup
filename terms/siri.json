@@ -1,0 +1,16 @@
+{
+  "slug": "siri",
+  "term": "Siri",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Apple's voice assistant, first on the iPhone in 2011 and rebuilt in 2026 as a chatbot called Siri AI.",
+  "definition": "Siri is the assistant on iPhones, Macs and other Apple devices, woken by saying its name or pressing a button. For years it handled short requests such as timers, messages and directions. Siri AI, out as a test version since September 14, 2026 and built on models that Apple made with Google, can hold a conversation, look things up in your messages, mail and photos, and act inside apps. As of December 2026 it needs a device with Apple Intelligence and isn't offered on iPhones in the European Union, which Apple blames on EU competition rules.",
+  "example": null,
+  "related": [
+    "apple-intelligence",
+    "virtual-assistant",
+    "apple",
+    "gemini",
+    "wake-word"
+  ]
+}

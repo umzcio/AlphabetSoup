@@ -1,0 +1,16 @@
+{
+  "slug": "adobe-firefly",
+  "term": "Adobe Firefly",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Adobe's own family of AI models for making and editing images, video and sound, built into apps such as Photoshop.",
+  "definition": "Adobe Firefly, opened as a public test in March 2023, is both a website for making media from written descriptions and the AI behind tools in Photoshop, Illustrator and Premiere, such as filling in or extending a picture. Adobe says the models learned from licensed images and works whose copyright has expired, so businesses can use the results safely. In 2024 Bloomberg reported that some of the training images had been made with rival AI tools such as Midjourney. The website also offers models from other companies, including Google and OpenAI.",
+  "example": null,
+  "related": [
+    "image-generation",
+    "image-editing",
+    "inpainting",
+    "training-data",
+    "midjourney"
+  ]
+}

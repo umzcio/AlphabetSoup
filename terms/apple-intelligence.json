@@ -1,0 +1,16 @@
+{
+  "slug": "apple-intelligence",
+  "term": "Apple Intelligence",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Apple's name for the AI features built into iPhones, iPads and Macs, such as writing help, photo editing and Siri AI.",
+  "definition": "Apple Intelligence is a group of features, first released in October 2024, that works only on some devices, such as the iPhone 15 Pro and later models or Macs with Apple's own chips. Small AI models run on the device itself, and harder requests go to servers that Apple calls Private Cloud Compute, where it says no personal data is kept. The 2026 version uses models that Apple built with Google's help and refined with answers from Google's Gemini models. Some features are missing in certain countries and languages.",
+  "example": null,
+  "related": [
+    "siri",
+    "apple",
+    "edge-ai",
+    "npu",
+    "gemini"
+  ]
+}

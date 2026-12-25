@@ -1,0 +1,16 @@
+{
+  "slug": "smart-glasses",
+  "term": "Smart Glasses",
+  "acronym": "AI Glasses",
+  "category": "Models & Products",
+  "short": "Glasses with built-in electronics, often a camera, microphones, speakers and an AI assistant that can answer questions about what you see.",
+  "definition": "Smart glasses look much like ordinary eyewear but hold a small computer, usually linked to a phone. With models such as Ray-Ban Meta the wearer can film, make calls, hear a translation or ask what a sign says, which also helps blind people. Critics warn that others are recorded without noticing. New York barred such glasses from its state courts in July 2026, and in an interim ruling on December 24, 2026 a Dutch court ordered Meta to stop selling its camera glasses in the Netherlands, which Meta said it would appeal.",
+  "example": null,
+  "related": [
+    "meta-ai",
+    "multimodal-model",
+    "virtual-assistant",
+    "facial-recognition",
+    "surveillance-ai"
+  ]
+}

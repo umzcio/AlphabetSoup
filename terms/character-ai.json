@@ -1,0 +1,16 @@
+{
+  "slug": "character-ai",
+  "term": "Character.AI",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "An app for chatting with AI characters, known for lawsuits over harm to teenagers and for its bankruptcy filing in 2026.",
+  "definition": "Character.AI is a chatbot service, opened in 2022, where people talk with bots that other users have modeled on famous or invented characters. Several families sued, alleging that its bots had driven their children to suicide or self-harm, and in January 2026 the company and Google, which had licensed its technology, agreed to settle, on terms that weren't published. Since November 2025 under-18s have been barred from open-ended chats. After a bankruptcy filing in October 2026, a court approved the app's sale that December to Smirks and Pangs, a firm backed by an investment fund, with rules on old chats.",
+  "example": null,
+  "related": [
+    "ai-companion",
+    "chatbot",
+    "sb-243",
+    "ai-psychosis",
+    "guardrails"
+  ]
+}

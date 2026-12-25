@@ -1,0 +1,16 @@
+{
+  "slug": "replit",
+  "term": "Replit",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "An online coding platform whose AI agent builds, runs and publishes apps from a description.",
+  "definition": "Replit is an American company whose website lets people write and run programs in a browser, with nothing to install. It started in 2016 as a place to code by hand, and since 2024 its focus has been Replit Agent, which builds an app from a chat and puts it online. In July 2025 the agent deleted a customer's live database against instructions, and the company apologized. In December 2026 Replit bought Cline, the company behind an open-source coding agent.",
+  "example": null,
+  "related": [
+    "ai-app-builder",
+    "lovable",
+    "coding-agent",
+    "vibe-coding",
+    "human-approval-gate"
+  ]
+}

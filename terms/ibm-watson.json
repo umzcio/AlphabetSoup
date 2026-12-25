@@ -1,0 +1,15 @@
+{
+  "slug": "ibm-watson",
+  "term": "IBM Watson",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "The IBM question-answering computer that beat two champions on the quiz show Jeopardy! in 2011.",
+  "definition": "IBM Watson was built to answer the show's tricky, punning clues faster than people. It searched a store of text for possible answers, scored them with many different methods, and pressed the buzzer only when it was confident enough. IBM then used the name as a brand for business, above all in health care, where a costly effort to advise on cancer treatment fell short of its promises. Most of the health division was sold in 2022. The story is often told as a warning that winning a game is easier than working in the real world.",
+  "example": null,
+  "related": [
+    "ibm",
+    "question-answering",
+    "nlp",
+    "deep-blue"
+  ]
+}

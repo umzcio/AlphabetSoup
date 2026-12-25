@@ -1,0 +1,16 @@
+{
+  "slug": "qwen4",
+  "term": "Qwen4",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "Alibaba's Qwen generation of late 2026; its top model, Qwen4-Max, was not released for download, but a smaller one was.",
+  "definition": "Qwen4 is the generation that came after Qwen 3.8. Alibaba opened Qwen4-Max on November 16, 2026 as an online service only, although it had let people download the strongest model of the generation before. The first free download, Qwen4-35B-A3B, followed on December 4 under a license that also allows commercial use, and Alibaba has said that more open-weight models will come. The smaller model accepts text, images and video, and its design needs less memory for long inputs, which helps it run on a strong home computer.",
+  "example": null,
+  "related": [
+    "qwen",
+    "qwen-3-8",
+    "alibaba",
+    "open-weights",
+    "moe"
+  ]
+}

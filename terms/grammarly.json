@@ -1,0 +1,16 @@
+{
+  "slug": "grammarly",
+  "term": "Grammarly",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A writing assistant that checks spelling, grammar and tone, and now also drafts and rewrites text with generative AI.",
+  "definition": "Grammarly is a program, first released in 2009, that works inside browsers, email and documents and marks mistakes as you type. It relied on language rules and machine learning long before ChatGPT and added a text generator in 2023, so schools disagree about whether using it counts as using AI. In March 2026 it dropped a feature that gave advice in the names of real writers who had never agreed to it. Its maker has bought several other work apps and in October 2025 took the name of one of them, Superhuman.",
+  "example": null,
+  "related": [
+    "nlp",
+    "generative-ai",
+    "ai-detector",
+    "ai-literacy",
+    "chatgpt"
+  ]
+}

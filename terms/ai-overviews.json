@@ -1,0 +1,16 @@
+{
+  "slug": "ai-overviews",
+  "term": "AI Overviews",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "The AI-written summaries Google shows above its ordinary search results.",
+  "definition": "AI Overviews are short answers that Google's Gemini models write by drawing on several web pages, some of which are linked beside the text. They started in the United States in May 2024 and later spread to most countries. Google says they can contain mistakes, and searchers can't switch them off, though its 'Web' filter shows only links. Many publishers complain that people who read the summary no longer visit their sites, and since August 2026 site owners worldwide can keep their pages out of the feature.",
+  "example": null,
+  "related": [
+    "ai-mode",
+    "google",
+    "gemini",
+    "zero-click-search",
+    "generative-engine-optimization"
+  ]
+}

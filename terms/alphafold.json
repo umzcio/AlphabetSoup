@@ -1,0 +1,16 @@
+{
+  "slug": "alphafold",
+  "term": "AlphaFold",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "DeepMind's AI that predicts the 3D shape of proteins, work that shared the 2024 Nobel Prize in Chemistry.",
+  "definition": "AlphaFold is an AI program that works out how a protein folds up from the list of its building blocks, a puzzle that biologists had worked on for 50 years. The shape matters because it largely decides what a protein does, and finding one in the laboratory can take years. AlphaFold gives a prediction in minutes, and a free database holds more than 200 million of them. A prediction is a starting point, not proof: some parts are marked as uncertain, and it shows less well how proteins move.",
+  "example": null,
+  "related": [
+    "google-deepmind",
+    "ai-for-science",
+    "ai-drug-discovery",
+    "deep-learning",
+    "alphago"
+  ]
+}

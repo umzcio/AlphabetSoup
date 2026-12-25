@@ -1,0 +1,16 @@
+{
+  "slug": "flux",
+  "term": "FLUX",
+  "acronym": null,
+  "category": "Models & Products",
+  "short": "A family of image-making models from Black Forest Labs, a German company started by makers of Stable Diffusion.",
+  "definition": "FLUX is a set of AI models that turn a description or sample pictures into an image, and since FLUX 3 in July 2026 also into short video with sound. Black Forest Labs, founded in Freiburg in 2024, lets people download the smaller versions and run them on a home computer, while the strongest are sold as an online service. Other companies build FLUX into their own apps, and Photoshop offers it as one of the models to choose from. The company hasn't said in detail which pictures the models learned from.",
+  "example": null,
+  "related": [
+    "image-generation",
+    "text-to-image",
+    "stable-diffusion",
+    "open-weights",
+    "diffusion-model"
+  ]
+}
