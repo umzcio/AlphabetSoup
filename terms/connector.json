@@ -1,0 +1,16 @@
+{
+  "slug": "connector",
+  "term": "Connector",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "A link that lets a chatbot read from, and sometimes act in, another service you use, such as your files or email.",
+  "definition": "A connector is an add-on you switch on in an AI assistant's settings, for example for Google Drive, Slack or a company database. Once you sign in and give permission, you can ask the assistant to find a file, sum up a discussion or, with some connectors, send a message, and it normally sees only what your own account can see. Claude uses this word, while ChatGPT, as of December 2026, says connected apps. Anthropic advises connecting only services you trust, because a connector can give access to your data and permission to change it.",
+  "example": null,
+  "related": [
+    "mcp",
+    "tool-use",
+    "indirect-prompt-injection",
+    "agent-permissioning",
+    "enterprise-search"
+  ]
+}

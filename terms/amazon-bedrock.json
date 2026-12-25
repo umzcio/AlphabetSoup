@@ -1,0 +1,16 @@
+{
+  "slug": "amazon-bedrock",
+  "term": "Amazon Bedrock",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "Amazon's cloud service for building apps on AI models from many companies through one connection.",
+  "definition": "Amazon Bedrock is part of Amazon Web Services, Amazon's cloud business, and has been open to customers since September 2023. A company can use it to try out and switch between models without running any computers itself, and as of December 2026 the choice includes Anthropic's Claude, OpenAI's GPT models, DeepSeek and Amazon's own. Bedrock also has tools for connecting a model to the company's documents, filtering unwanted content and building agents. Its rivals include Microsoft Foundry and Google's Gemini platform, formerly Vertex AI.",
+  "example": null,
+  "related": [
+    "amazon-web-services",
+    "microsoft-foundry",
+    "vertex-ai",
+    "foundation-model",
+    "api"
+  ]
+}

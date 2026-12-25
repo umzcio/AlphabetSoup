@@ -1,0 +1,16 @@
+{
+  "slug": "jupyter-notebook",
+  "term": "Jupyter Notebook",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "A document that mixes runnable code, its results and written notes on one page, much used in AI and data science.",
+  "definition": "A Jupyter Notebook is a file made of small blocks called cells, some holding code and some holding text, and the name also covers the web app that opens it. You run one cell at a time and its output, such as a table or a chart, appears right below, which suits lessons and experiments. The free, open-source project behind it began in 2014 and supports dozens of programming languages, including Python and R. Cells can be run in any order, so a notebook that works for its author may give someone else an error or a different result.",
+  "example": null,
+  "related": [
+    "google-colab",
+    "data-science",
+    "scikit-learn",
+    "pytorch",
+    "kaggle"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "automl",
+  "term": "AutoML",
+  "acronym": "Automated Machine Learning",
+  "category": "Frameworks & Tools",
+  "short": "Tools that automatically try out models and settings, so building one takes less expert work.",
+  "definition": "AutoML hands the trial and error of machine learning to a program. You provide data and say what you want to predict, and it tests different kinds of models, adjusts their settings, compares the results, and returns the best one. That opens the field to people without deep training in it and saves specialists time. It doesn't remove the need for judgment. Someone still has to check that the data is sound, that the question makes sense, and that a high score isn't the result of a leak.",
+  "example": null,
+  "related": [
+    "hyperparameter-tuning",
+    "machine-learning",
+    "data-leakage",
+    "model"
+  ]
+}

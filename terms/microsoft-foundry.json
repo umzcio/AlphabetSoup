@@ -1,0 +1,16 @@
+{
+  "slug": "microsoft-foundry",
+  "term": "Microsoft Foundry",
+  "acronym": "Azure AI Foundry",
+  "category": "Frameworks & Tools",
+  "short": "Microsoft's cloud platform for choosing AI models and building apps and agents with them.",
+  "definition": "Microsoft Foundry is part of Azure, Microsoft's cloud computing business. Developers use it to compare models from Microsoft, OpenAI, Anthropic, Meta and others, connect them to a company's own data, and run agents with logging and access rules built in. The product was called Azure AI Studio until November 2024 and Azure AI Foundry until November 2025, so older guides use those names. It's meant for people who build software, unlike Microsoft's Copilot assistants, which people use directly.",
+  "example": null,
+  "related": [
+    "microsoft",
+    "copilot",
+    "amazon-bedrock",
+    "vertex-ai",
+    "microsoft-agent-framework"
+  ]
+}

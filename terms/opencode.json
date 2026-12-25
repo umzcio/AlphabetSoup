@@ -1,0 +1,16 @@
+{
+  "slug": "opencode",
+  "term": "OpenCode",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "A free, open-source coding agent that works with AI models from many different companies.",
+  "definition": "OpenCode is a program that reads a software project, edits its code and runs commands on request, much like Claude Code or OpenAI's Codex. It isn't tied to one AI company: users can plug in a paid subscription they already have, pick from many other providers or use a model that runs on their own computer. It works in the terminal, the text window programmers type commands into, and by December 2026 it also had desktop and phone apps. A company called Anomaly leads the project, and anyone may use and change the code.",
+  "example": null,
+  "related": [
+    "coding-agent",
+    "claude-code",
+    "openai-codex",
+    "agentic-terminal-coding",
+    "open-source-ai"
+  ]
+}

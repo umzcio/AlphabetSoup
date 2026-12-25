@@ -1,0 +1,16 @@
+{
+  "slug": "vertex-ai",
+  "term": "Vertex AI",
+  "acronym": "Gemini platform",
+  "category": "Frameworks & Tools",
+  "short": "The former name of Google Cloud's platform for building AI apps and agents, which was renamed twice in 2026.",
+  "definition": "Vertex AI is the name many courses, job ads and guides still use for Google Cloud's AI service for businesses and developers. In April 2026 Google relaunched it as the Gemini Enterprise Agent Platform, and by December 2026 its own pages had shortened that to the Gemini platform. Customers use it to reach Google's Gemini models and others such as Claude, to train or adjust models of their own, and to build and keep an eye on AI agents. It isn't the same as the Gemini app, the chatbot for everyday use.",
+  "example": null,
+  "related": [
+    "google-cloud",
+    "gemini",
+    "amazon-bedrock",
+    "microsoft-foundry",
+    "mlops"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "ai-detector",
+  "term": "AI Detector",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "Software that guesses whether a text or image was made by AI. It can wrongly flag work done by people.",
+  "definition": "An AI detector is a program that looks for signs of machine-made content, such as very predictable wording, and gives an estimate, not proof. Accuracy varies widely: some tests found almost no false alarms, while a 2023 study found that seven detectors on average wrongly flagged more than half of the essays by people writing in English as a second language. Rewording can also hide AI text. Vanderbilt and some other universities have switched such tools off, because even a small error rate can put many honest students under suspicion.",
+  "example": null,
+  "related": [
+    "false-positive",
+    "deepfake-detection",
+    "watermarking",
+    "synthid",
+    "grammarly"
+  ]
+}

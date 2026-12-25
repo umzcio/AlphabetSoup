@@ -1,0 +1,16 @@
+{
+  "slug": "ai-app-builder",
+  "term": "AI App Builder",
+  "acronym": null,
+  "category": "Frameworks & Tools",
+  "short": "A service that turns a plain-language description into a working website or app, with no coding needed.",
+  "definition": "An AI app builder is an online tool where you say what you want, such as a booking page for a hair salon, and an AI agent writes the code, shows a preview and changes it as you chat. Most can also put the finished app online for you. Examples in December 2026 include Lovable, Bolt, Replit and Vercel's v0. They make it quick to try out an idea, but the result still needs checking: in 2025 a rival's employee scanned 1,645 apps made with Lovable and found 170 that let anyone see their users' details.",
+  "example": null,
+  "related": [
+    "vibe-coding",
+    "lovable",
+    "replit",
+    "coding-agent",
+    "ai-coding-assistant"
+  ]
+}

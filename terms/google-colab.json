@@ -1,0 +1,16 @@
+{
+  "slug": "google-colab",
+  "term": "Google Colab",
+  "acronym": "Colaboratory",
+  "category": "Frameworks & Tools",
+  "short": "A free Google service for running code notebooks in a web browser, with access to powerful chips.",
+  "definition": "Google Colab is a website that runs Jupyter notebooks, pages that mix code and notes, on Google's computers, so there is nothing to install. The notebooks are saved in Google Drive and can be shared like any document there. Users can borrow a GPU or TPU, the kinds of chip used to train AI models, which few students own. In the free version that access isn't guaranteed, and a session ends when it sits idle or runs too long, while paid plans loosen some of the limits.",
+  "example": null,
+  "related": [
+    "jupyter-notebook",
+    "gpu",
+    "tpu",
+    "data-science",
+    "kaggle"
+  ]
+}
