@@ -1,0 +1,16 @@
+{
+  "slug": "q4-k-m",
+  "term": "Q4_K_M",
+  "acronym": null,
+  "category": "Optimization",
+  "short": "A label on downloadable models: the number is roughly the bits kept per weight, so lower means smaller but rougher.",
+  "definition": "Q4_K_M is one of the size options you see when you download a model to run at home, usually as a file ending in .gguf. Q means quantized, or rounded to save space, 4 is the approximate number of bits, K names the rounding method, and M stands for medium, next to S for small and L for large. For a model with 8 billion weights, the numbers it is made of, the file shrinks from about 16 GB to 5 GB. Q8 files stay closer to the original but are much bigger, and Q2 files lose much more quality, which is why Q4_K_M is often the one suggested.",
+  "example": null,
+  "related": [
+    "gguf",
+    "quantization",
+    "llama-cpp",
+    "lm-studio",
+    "int4-quantization"
+  ]
+}

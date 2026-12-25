@@ -1,0 +1,15 @@
+{
+  "slug": "genetic-algorithm",
+  "term": "Genetic Algorithm",
+  "acronym": null,
+  "category": "Optimization",
+  "short": "Finding good solutions by copying evolution: keep the best candidates, mix them, add random changes, repeat.",
+  "definition": "A genetic algorithm breeds answers. It starts with a crowd of random candidates, such as possible antenna shapes or delivery routes, scores each one, and lets the best 'reproduce' by combining parts and changing a little at random. After many generations good solutions emerge that no one designed. In 2006 NASA launched satellites with an antenna found this way. The method needs no formula for the problem, only a way to score results, but it can be slow. The idea has returned in systems where a language model proposes changes to computer code.",
+  "example": null,
+  "related": [
+    "algorithm",
+    "hyperparameter-tuning",
+    "reinforcement-learning",
+    "heuristic"
+  ]
+}
