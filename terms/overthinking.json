@@ -1,0 +1,15 @@
+{
+  "slug": "overthinking",
+  "term": "Overthinking",
+  "acronym": null,
+  "category": "Inference & Serving",
+  "short": "When a reasoning model spends a long time and many tokens on a question that needed a quick answer.",
+  "definition": "Overthinking is what happens when a reasoning model doesn't know when to stop. Asked something as simple as two plus three, it may check its answer several times, doubt itself, and explore other methods. That costs time and money, and now and then the model talks itself out of a correct answer. Developers try to prevent it by training models to match effort to difficulty, by setting a limit on thinking, or by letting the model choose when to reason at all.",
+  "example": null,
+  "related": [
+    "reasoning-model",
+    "reasoning-tokens",
+    "thinking-budget",
+    "adaptive-thinking"
+  ]
+}

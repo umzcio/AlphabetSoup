@@ -1,0 +1,16 @@
+{
+  "slug": "approximate-nearest-neighbor-search",
+  "term": "Approximate Nearest Neighbor Search",
+  "acronym": "ANN",
+  "category": "Inference & Serving",
+  "short": "Quickly finding the stored items most similar to a query, accepting a near-perfect answer to save time.",
+  "definition": "Approximate nearest neighbor search is what makes searching by meaning fast. Every stored text or image is a vector, a list of numbers, and the ones closest to your question are the best matches. Comparing the question with every item gives the exact answer but takes too long with millions of them. Approximate methods organize the items in advance, for example as a network of neighbors to hop through, and check only a small part. They miss a good match now and then, a trade that most vector databases accept.",
+  "example": null,
+  "related": [
+    "vector-database",
+    "embedding",
+    "cosine-similarity",
+    "semantic-search",
+    "k-nearest-neighbors"
+  ]
+}

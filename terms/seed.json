@@ -1,0 +1,16 @@
+{
+  "slug": "seed",
+  "term": "Seed",
+  "acronym": "Random Seed",
+  "category": "Inference & Serving",
+  "short": "A number that sets the random starting point of a generation; reusing it with the same settings gives a similar or same result.",
+  "definition": "A seed is a number that fixes the 'random' choices a program makes. Image generators begin from random noise, and the seed decides which noise. Use the same seed, prompt, model, and settings again and you get nearly the same picture, which lets you change one word and see what it does. Leave the seed open and every try looks different. Some language models accept a seed too, but identical answers aren't guaranteed, because small differences in the hardware can still creep in.",
+  "example": null,
+  "related": [
+    "sampling",
+    "nondeterminism",
+    "diffusion-model",
+    "image-generation",
+    "temperature"
+  ]
+}

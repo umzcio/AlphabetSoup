@@ -1,0 +1,16 @@
+{
+  "slug": "reasoning-tokens",
+  "term": "Reasoning Tokens",
+  "acronym": "Thinking Tokens",
+  "category": "Inference & Serving",
+  "short": "The text a model writes to itself while working out an answer; often hidden, but usually still billed.",
+  "definition": "Reasoning tokens are the notes a reasoning model makes before it gives its final answer. It may try an approach, check it, and start again, and all of that is produced as text, piece by piece, like any other output. Many products show only a summary or nothing at all, yet the tokens take time and count toward the cost. More of them tend to help with math, coding, and planning, and do little for simple questions. What they say isn't always a faithful record of how the model reached its answer.",
+  "example": null,
+  "related": [
+    "reasoning-model",
+    "chain-of-thought",
+    "thinking-budget",
+    "token-pricing",
+    "chain-of-thought-faithfulness"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "nondeterminism",
+  "term": "Nondeterminism",
+  "acronym": null,
+  "category": "Inference & Serving",
+  "short": "When the same AI can give different answers to the same question, asked in exactly the same way.",
+  "definition": "Nondeterminism means that the same input doesn't always give the same output. Most computer programs are deterministic, but language models usually are not. They pick each next word partly at random, to keep the text natural, and a setting called temperature controls how much. Even with that randomness turned off, tiny differences in how chips add up numbers can change a word, and everything after it. For users this means that one good answer doesn't prove a system is reliable, and for testers that they should ask the same thing more than once.",
+  "example": null,
+  "related": [
+    "temperature",
+    "sampling",
+    "seed",
+    "evaluation"
+  ]
+}

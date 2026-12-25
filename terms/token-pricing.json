@@ -1,0 +1,15 @@
+{
+  "slug": "token-pricing",
+  "term": "Token Pricing",
+  "acronym": null,
+  "category": "Inference & Serving",
+  "short": "Charging for AI by the amount of text read and written, usually per million tokens, with output costing more.",
+  "definition": "Token pricing is how most AI companies bill developers who use their models. Each request is measured in tokens, the small pieces of text a model reads and writes. A thousand tokens is roughly 550 to 800 English words, depending on the model. What the model writes usually costs several times more than what it reads, because it is produced one piece at a time. Long conversations, large documents, and hidden reasoning all add to the bill. A monthly chatbot plan hides this from its users, but the costs behind it work the same way.",
+  "example": null,
+  "related": [
+    "token",
+    "openai-api",
+    "reasoning-tokens",
+    "prompt-caching"
+  ]
+}
