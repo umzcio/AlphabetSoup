@@ -1,0 +1,15 @@
+{
+  "slug": "custom-instructions",
+  "term": "Custom Instructions",
+  "acronym": null,
+  "category": "Prompting",
+  "short": "Standing notes you give a chatbot about yourself and how it should answer, applied across your chats.",
+  "definition": "Custom instructions are a setting where you write something once, such as 'I teach third grade' or 'keep answers short', and the chatbot considers it each time it replies. OpenAI added them to ChatGPT in 2023, and Claude and Gemini have the same thing as 'Instructions for Claude' and 'Instructions for Gemini'. They work much like a system prompt, the behind-the-scenes text that sets how a chatbot behaves, and the chatbot can still overlook them. As of December 2026, OpenAI may use what you write there to improve its models unless you opt out.",
+  "example": null,
+  "related": [
+    "system-prompt",
+    "temporary-chat",
+    "memory",
+    "prompt-engineering"
+  ]
+}
