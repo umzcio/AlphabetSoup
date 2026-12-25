@@ -1,0 +1,16 @@
+{
+  "slug": "algorithmic-hiring",
+  "term": "Algorithmic Hiring",
+  "acronym": "AI Hiring",
+  "category": "Patterns",
+  "short": "Using software to sort résumés, score interviews or rank job applicants.",
+  "definition": "Algorithmic hiring ranges from programs that scan résumés for keywords to AI that judges recorded video interviews. It saves time when hundreds of people apply, but a system that learned from past hiring can copy past bias, and applicants often can't see how it works. New York City has enforced a law since July 2023 that requires a bias audit and a notice to applicants. Since January 2026 Illinois has banned employers from using AI that leads to discrimination, and the EU's strict rules for such tools start in December 2027.",
+  "example": null,
+  "related": [
+    "automated-decision-making",
+    "ai-audit",
+    "bias",
+    "proxy-variable",
+    "high-risk-ai-system"
+  ]
+}

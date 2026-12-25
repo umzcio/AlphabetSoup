@@ -1,0 +1,16 @@
+{
+  "slug": "ai-scientist",
+  "term": "AI Scientist",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "An AI system built to do research itself: suggest ideas, run experiments and write up the results.",
+  "definition": "An AI scientist is usually a group of AI agents that share the steps of a research project, from reading earlier papers to drafting the report. The best known is The AI Scientist from the Tokyo company Sakana AI, described in the journal Nature in 2026, which only does experiments in software. One of its papers scored well enough with human reviewers to be accepted at a conference workshop, though its makers also report weak ideas, mistakes, and made-up citations. Google's Co-Scientist has a narrower job: it proposes ideas for people to test.",
+  "example": null,
+  "related": [
+    "sakana-ai",
+    "ai-for-science",
+    "deep-research",
+    "multi-agent-system",
+    "recursive-self-improvement"
+  ]
+}

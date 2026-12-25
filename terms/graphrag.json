@@ -1,0 +1,15 @@
+{
+  "slug": "graphrag",
+  "term": "GraphRAG",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "A form of RAG that first builds a map of the people, things and links in the documents, then searches it.",
+  "definition": "GraphRAG prepares a pile of documents by pulling out the people, places, and things in them and noting how they are connected, which gives a knowledge graph. When a question comes in, the system follows those connections instead of only fetching passages that sound similar. That helps with questions that span many documents, such as 'what are the main themes here?' or 'how are these two companies linked?' The price is more work up front. Microsoft Research made the name known in 2024, and it is now used for the approach in general.",
+  "example": null,
+  "related": [
+    "rag",
+    "knowledge-graph",
+    "agentic-rag",
+    "vector-database"
+  ]
+}

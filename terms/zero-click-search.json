@@ -1,0 +1,16 @@
+{
+  "slug": "zero-click-search",
+  "term": "Zero-Click Search",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "A search that ends on the results page because the answer is already there, so no website gets a visit.",
+  "definition": "A zero-click search is one where the person reads the answer at the top of the results and never opens a link. It existed before AI, with weather boxes and short extracts from web pages, but AI-written summaries such as Google's AI Overviews answer many more questions this way. That is handy for the person searching. For news sites, recipe pages, and other publishers it can mean fewer visitors and less income, although their pages supplied the facts in the answer.",
+  "example": null,
+  "related": [
+    "ai-overviews",
+    "answer-engine",
+    "generative-engine-optimization",
+    "google",
+    "perplexity-ai"
+  ]
+}

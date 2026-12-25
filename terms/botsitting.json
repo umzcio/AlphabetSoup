@@ -1,0 +1,15 @@
+{
+  "slug": "botsitting",
+  "term": "Botsitting",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "Workplace slang for the time spent feeding AI tools information, checking their work and fixing their mistakes.",
+  "definition": "Botsitting plays on 'babysitting'. It names the work that comes with using AI on the job: explaining the task, watching what the tool does, correcting errors, and starting over when it goes wrong. The word spread in 2026 after a survey report by Glean, a company that sells AI for the workplace. The report set the hours people said AI saved them against the hours they spent minding it. Whether AI saves time overall depends a lot on the task and on how easy its mistakes are to spot.",
+  "example": null,
+  "related": [
+    "workslop",
+    "human-in-the-loop",
+    "tokenmaxxing",
+    "shadow-ai"
+  ]
+}

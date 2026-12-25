@@ -1,0 +1,15 @@
+{
+  "slug": "collaborative-filtering",
+  "term": "Collaborative Filtering",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "Recommending things to you based on what people with similar tastes liked.",
+  "definition": "Collaborative filtering recommends things without knowing anything about the things themselves. If you and a thousand others loved the same ten films, and most of them also loved an eleventh, it suggests that one to you. Online shops and streaming services grew up with this idea, and a contest that Netflix ran from 2006 to 2009 pushed it forward. Its weak spot is the 'cold start': a brand-new user or film has no history to compare. Many services therefore mix it with information about the items.",
+  "example": null,
+  "related": [
+    "recommendation-system",
+    "machine-learning",
+    "embedding",
+    "feedback-loop"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "plan-mode",
+  "term": "Plan Mode",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "A setting in which a coding agent studies the task and proposes a plan before it changes anything.",
+  "definition": "Plan mode is a setting in AI coding tools that is meant to stop the agent from editing files while it reads the project, asks questions and writes out the steps it intends to take. You can correct the plan, for example by telling it to leave the login page alone, and then give the go-ahead. It's useful for bigger jobs, where a wrong turn is cheaper to fix in a plan than in finished code. In December 2026 Claude Code, GitHub Copilot in the VS Code editor and Grok Build (called Cursor until November 2026) all had one.",
+  "example": null,
+  "related": [
+    "coding-agent",
+    "planning",
+    "human-approval-gate",
+    "claude-code",
+    "spec-driven-development"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "personal-ai-agent",
+  "term": "Personal AI Agent",
+  "acronym": null,
+  "category": "Patterns",
+  "short": "An AI assistant that keeps working for one person in the background and speaks up first, instead of waiting for questions.",
+  "definition": "A personal AI agent is a program with access to one person's accounts, such as email, calendar and shops, and often a cloud computer of its own. It watches for things that need attention, suggests a step and carries it out, and is meant to ask before it sends a message or spends money. Meta's Muse, OpenAI's dots, Claude Duet and the Gemini agent all launched between September and December 2026. Security experts warn that instructions hidden in a web page or email could trick such an agent into leaking data or acting against its owner.",
+  "example": null,
+  "related": [
+    "muse",
+    "openai-dots",
+    "personal-agent-protocol",
+    "action-confirmation",
+    "prompt-injection"
+  ]
+}

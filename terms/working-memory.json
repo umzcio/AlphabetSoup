@@ -1,0 +1,16 @@
+{
+  "slug": "working-memory",
+  "term": "Working Memory",
+  "acronym": "Short-Term Memory",
+  "category": "Patterns",
+  "short": "The information an AI agent keeps at hand for the task it is doing right now.",
+  "definition": "Working memory is what an AI agent has in front of it at this moment: its instructions, the conversation so far, the files it has opened, and the results of its last steps. In practice this is the model's context window, so it has a limit, and things can drop out or get lost when a task runs long. The name comes from psychology, where it means what a person can hold in mind at once. Facts that should last longer go into long-term stores, such as semantic or episodic memory.",
+  "example": null,
+  "related": [
+    "context-window",
+    "agent-memory",
+    "episodic-memory",
+    "semantic-memory",
+    "procedural-memory"
+  ]
+}
