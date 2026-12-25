@@ -1,10 +1,10 @@
 {
   "slug": "cursor",
   "term": "Cursor",
-  "acronym": null,
+  "acronym": "Grok Build",
   "category": "Models & Products",
-  "short": "An AI-first code editor with inline edits, codebase chat, and an agent mode.",
-  "definition": "Cursor is an AI-first code editor from Anysphere, built as a fork of Visual Studio Code. It integrates large language models from several providers directly into the editing workflow, offering inline completions, a chat interface with codebase context, multi-file refactoring from natural-language instructions, and an agent mode that plans and executes multi-step coding tasks. It is one of the prominent AI-native developer tools.",
+  "short": "An AI-first code editor with an agent that plans and makes changes, being renamed Grok Build since late 2026.",
+  "definition": "Cursor is a code editor with AI built in, made by the startup Anysphere on the basis of Microsoft's Visual Studio Code. It can complete code as you type, answer questions about a whole project, change many files from a plain-language request, and run agents that plan and carry out longer coding tasks, using models from several companies. SpaceX, which also owns the maker of Grok, bought it in August 2026. On November 30, 2026 it announced that Cursor would become the desktop app of its Grok Build coding tools, so both names are in use.",
   "example": null,
   "related": [
     "copilot",

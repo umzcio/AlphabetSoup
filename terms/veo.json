@@ -3,14 +3,15 @@
   "term": "Veo",
   "acronym": null,
   "category": "Models & Products",
-  "short": "Google DeepMind's text-to-video model family.",
-  "definition": "Veo is Google DeepMind's family of video-generation models, which produce video clips from text prompts and other inputs. It aims for high visual quality and coherent motion across frames, and is part of Google's broader push into generative media alongside its image and language systems. Veo represents the company's entry into the competitive area of AI video generation.",
+  "short": "Google DeepMind's family of text-to-video models, which Gemini Omni began to replace in 2026.",
+  "definition": "Veo is Google DeepMind's family of video-generation models, which produce video clips from text prompts and images. First shown in 2024, it gained built-in sound with Veo 3 in 2025, so that speech and noises fit the picture. In 2026 Google began replacing it with Gemini Omni, a model that handles text, pictures, sound, and video together. Omni has taken Veo's place in the Gemini app, and in October 2026 Google closed Veo in the service it offers to independent developers. As of December 2026, business customers of Google Cloud could still use it.",
   "example": null,
   "related": [
     "google-deepmind",
     "video-generation",
     "text-to-video",
     "generative-ai",
-    "sora"
+    "sora",
+    "gemini-omni"
   ]
 }
