@@ -1,0 +1,16 @@
+{
+  "slug": "vanishing-gradient",
+  "term": "Vanishing Gradient",
+  "acronym": null,
+  "category": "Training",
+  "short": "When the learning signal shrinks as it travels back through a deep network, so early layers barely learn.",
+  "definition": "A vanishing gradient is a classic problem in training deep neural networks. The correction signal starts at the output and is passed back layer by layer, and if each layer makes it a little smaller, almost nothing is left for the first ones. The opposite, a signal that grows out of control, is called an exploding gradient. The problem held back deep learning for years. Better activation functions such as ReLU, careful starting weights, normalization, and shortcut links that skip layers have largely tamed it.",
+  "example": null,
+  "related": [
+    "gradient",
+    "backpropagation",
+    "relu",
+    "residual-connection",
+    "lstm"
+  ]
+}

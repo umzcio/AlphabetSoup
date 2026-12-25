@@ -1,0 +1,15 @@
+{
+  "slug": "meta-learning",
+  "term": "Meta-Learning",
+  "acronym": "Learning to Learn",
+  "category": "Training",
+  "short": "Training a model on many tasks so that it can pick up a new one quickly.",
+  "definition": "Meta-learning is about learning how to learn. Instead of becoming good at one task, a model practices on many small ones, until it can handle an unfamiliar one after seeing only a few examples. The aim is to come closer to people, who can recognize a strange animal after a single picture. Large language models show a related skill without being trained for it directly: given two or three examples in a prompt, they often catch on to the pattern, which is called in-context learning.",
+  "example": null,
+  "related": [
+    "few-shot",
+    "transfer-learning",
+    "in-context-learning",
+    "machine-learning"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "mode-collapse",
+  "term": "Mode Collapse",
+  "acronym": null,
+  "category": "Training",
+  "short": "When a generator keeps making nearly the same thing instead of showing real variety.",
+  "definition": "Mode collapse was first described in GANs, image generators that learned to fool a judge with a few convincing pictures and then stopped exploring. Ask such a system for a hundred faces, and many look alike. The term is now also used for chatbots: after training on human ratings, a model may give the same joke, the same story names, or the same turns of phrase again and again. Each result can look fine on its own, so the problem shows only when you compare many of them side by side.",
+  "example": null,
+  "related": [
+    "gan",
+    "generative-ai",
+    "rlhf",
+    "model-collapse"
+  ]
+}

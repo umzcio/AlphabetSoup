@@ -1,0 +1,15 @@
+{
+  "slug": "bagging",
+  "term": "Bagging",
+  "acronym": "Bootstrap Aggregating",
+  "category": "Training",
+  "short": "Training many models on different random samples of the data and combining their answers.",
+  "definition": "Bagging, short for 'bootstrap aggregating', makes a shaky model steadier. It draws many random samples from the training data, trains one model on each, and then averages their predictions or lets them vote. Each model makes its own mistakes, and many of those cancel out. A random forest is the best-known example, with decision trees as the models. Boosting, the other main way to combine models, works differently: there the models are trained one after another, each fixing the errors of the last.",
+  "example": null,
+  "related": [
+    "ensemble-learning",
+    "random-forest",
+    "gradient-boosting",
+    "decision-tree"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "policy",
+  "term": "Policy",
+  "acronym": null,
+  "category": "Training",
+  "short": "In reinforcement learning, the strategy an agent follows to pick its next action in each situation.",
+  "definition": "A policy is an agent's rule of behavior: given what it sees, what does it do? For a chess program it picks the move, for a robot the next movement of its arm. It can be a simple table or a large neural network, and training in reinforcement learning means improving it until it earns as much reward as possible. A language model can be seen this way too, with the next word as its action, which is why papers on chatbots speak of policies. It has nothing to do with the rules made by governments or companies.",
+  "example": null,
+  "related": [
+    "reinforcement-learning",
+    "policy-gradient",
+    "reward",
+    "ppo",
+    "exploration-and-exploitation",
+    "q-learning"
+  ]
+}

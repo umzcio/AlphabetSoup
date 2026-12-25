@@ -1,0 +1,16 @@
+{
+  "slug": "online-learning",
+  "term": "Online Learning",
+  "acronym": "Incremental Learning",
+  "category": "Training",
+  "short": "Updating a model bit by bit as new data arrives, instead of training it once on a fixed set.",
+  "definition": "In machine learning, online learning means learning on the go and has nothing to do with online courses. The model adjusts after each example or small batch, so it can follow things that change quickly, such as prices, spam, or what people click on. It also helps when there is too much data to store. The risk is that it learns bad lessons just as fast. Chatbots such as ChatGPT usually don't learn this way while you talk to them. Their makers train them in separate rounds, with checks in between.",
+  "example": null,
+  "related": [
+    "continual-learning",
+    "catastrophic-forgetting",
+    "data-drift",
+    "machine-learning",
+    "tay"
+  ]
+}

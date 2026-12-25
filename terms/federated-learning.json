@@ -1,0 +1,15 @@
+{
+  "slug": "federated-learning",
+  "term": "Federated Learning",
+  "acronym": null,
+  "category": "Training",
+  "short": "Training a shared model across many devices or sites without gathering their raw data in one place.",
+  "definition": "In federated learning the model travels instead of the data. Each phone or hospital trains a copy on what it has and sends back only the changes to the model, and a central server blends them into a better version that goes out again. Google used it early on to improve the suggestions of its phone keyboard. It helps where data is private or may not leave a building. It isn't airtight, because the changes themselves can reveal something, so it is often combined with other protections such as differential privacy.",
+  "example": null,
+  "related": [
+    "data-privacy",
+    "differential-privacy",
+    "distributed-training",
+    "edge-ai"
+  ]
+}

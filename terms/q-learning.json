@@ -1,0 +1,15 @@
+{
+  "slug": "q-learning",
+  "term": "Q-Learning",
+  "acronym": null,
+  "category": "Training",
+  "short": "A reinforcement-learning method that learns how good each action is in each situation, then picks the best.",
+  "definition": "Q-learning keeps a running estimate, called Q, of how much reward an action will bring in the long run when taken in a given situation. After each try the estimate is corrected a little, and in time the best choice is simply the action with the highest number. It dates from 1989. In 2013 researchers at DeepMind replaced the table of estimates with a neural network, the deep Q-network, which learned to play Atari games from only the screen and the score and helped bring reinforcement learning to wide attention.",
+  "example": null,
+  "related": [
+    "reinforcement-learning",
+    "reward",
+    "google-deepmind",
+    "exploration-and-exploitation"
+  ]
+}
