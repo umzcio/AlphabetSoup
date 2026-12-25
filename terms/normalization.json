@@ -1,0 +1,15 @@
+{
+  "slug": "normalization",
+  "term": "Normalization",
+  "acronym": "Feature Scaling",
+  "category": "Data",
+  "short": "Rescaling numbers to a similar range so none dominates just because its values are bigger.",
+  "definition": "Normalization puts numbers on a common scale. If a table lists age in years and income in dollars, the income column can look thousands of times more important to a learning program simply because its numbers are bigger. Rescaling both, for example to values between 0 and 1, fixes that. The same idea is used inside neural networks, where batch and layer normalization keep the numbers flowing between layers from growing or shrinking out of control, which makes training faster and steadier.",
+  "example": null,
+  "related": [
+    "feature-engineering",
+    "batch-normalization",
+    "layer-normalization",
+    "data-cleaning"
+  ]
+}

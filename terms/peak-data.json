@@ -1,0 +1,16 @@
+{
+  "slug": "peak-data",
+  "term": "Peak Data",
+  "acronym": "Data Wall",
+  "category": "Data",
+  "short": "The worry that AI makers are running out of fresh human-written text to train on.",
+  "definition": "Peak data is the idea that the supply of good text for training AI has a limit, and that the largest models have already used much of what the public internet offers. The phrase echoes 'peak oil', the point after which the world's oil output would only fall. In December 2024 Ilya Sutskever, a co-founder of OpenAI, told a research conference that 'we've achieved peak data'. Developers look for ways around it: licensing private archives, training on video and sound, paying experts to write examples, and using synthetic data made by other models, which brings risks of its own.",
+  "example": null,
+  "related": [
+    "training-data",
+    "synthetic-data",
+    "common-crawl",
+    "scaling-laws",
+    "model-collapse"
+  ]
+}

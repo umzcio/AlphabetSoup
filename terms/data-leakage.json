@@ -1,0 +1,16 @@
+{
+  "slug": "data-leakage",
+  "term": "Data Leakage",
+  "acronym": null,
+  "category": "Data",
+  "short": "When training data contains hints that won't exist in real use, making a model look better than it is.",
+  "definition": "Data leakage gives a model the answer by accident. A hospital model may learn that patients with a certain form are ill, when that form is only filled in after the diagnosis. Or the same person's scans end up in both the training set and the test set. The test results look excellent, and the model fails in practice. Leakage has undermined many published studies, so it is a first suspect when results seem too good to be true. In security the same words mean something else: private data getting out.",
+  "example": null,
+  "related": [
+    "overfitting",
+    "test-set",
+    "benchmark-contamination",
+    "training-data",
+    "shortcut-learning"
+  ]
+}

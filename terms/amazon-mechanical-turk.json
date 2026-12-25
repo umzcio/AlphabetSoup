@@ -1,0 +1,16 @@
+{
+  "slug": "amazon-mechanical-turk",
+  "term": "Amazon Mechanical Turk",
+  "acronym": "MTurk",
+  "category": "Data",
+  "short": "An Amazon site, closed in September 2026, where people earned small sums for tasks such as labeling data.",
+  "definition": "Amazon Mechanical Turk, opened in 2005, was a marketplace for tiny jobs that computers did badly, such as describing a photo, writing down speech, or answering a survey, often for a few cents each. It was named after an 18th-century chess 'machine' with a person hidden inside. It mattered to AI because about 49,000 of its workers labeled the pictures in ImageNet. Critics said the pay was low and workers had few rights, while others valued being able to work from home, and similar work continues on other platforms.",
+  "example": null,
+  "related": [
+    "data-labeling",
+    "ghost-work",
+    "imagenet",
+    "annotation",
+    "scale-ai"
+  ]
+}

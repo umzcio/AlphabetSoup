@@ -1,0 +1,15 @@
+{
+  "slug": "fair-use",
+  "term": "Fair Use",
+  "acronym": null,
+  "category": "Data",
+  "short": "A US rule allowing some use of copyrighted work without permission. Whether AI training qualifies is still being fought in court.",
+  "definition": "Fair use is the part of US copyright law that can protect quoting a book in a review, parodying a song, or handing out copies in class. Judges weigh four things case by case: the purpose of the use, the kind of work, how much was taken, and the effect on the original's market. In September 2026 a US appeals court ruled that copying a rival's legal summaries to train a search tool was not fair use. That tool didn't generate text, so in December 2026 the question was still open for generative AI, although two trial judges had sided with AI companies in 2025.",
+  "example": null,
+  "related": [
+    "ai-and-copyright",
+    "training-data",
+    "web-scraping",
+    "memorization"
+  ]
+}

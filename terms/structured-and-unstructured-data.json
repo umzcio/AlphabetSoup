@@ -1,0 +1,15 @@
+{
+  "slug": "structured-and-unstructured-data",
+  "term": "Structured and Unstructured Data",
+  "acronym": null,
+  "category": "Data",
+  "short": "Data in neat rows and columns (structured) versus free-form data such as text, photos and audio (unstructured).",
+  "definition": "Structured data fits a table: each column has a meaning, such as a date, a price, or a name, and ordinary software can sort it and add it up. Unstructured data has no such frame. Emails, contracts, photos, and phone calls belong here, and they are usually said to make up most of what organizations keep. For a long time computers could do little with it, and much of the interest in AI comes from the fact that language and image models can read it. Files with some labels inside, such as web pages, are called semi-structured.",
+  "example": null,
+  "related": [
+    "dataset",
+    "big-data",
+    "document-ai",
+    "data-mining"
+  ]
+}

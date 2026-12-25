@@ -1,0 +1,16 @@
+{
+  "slug": "memorization",
+  "term": "Memorization",
+  "acronym": null,
+  "category": "Data",
+  "short": "When a model stores pieces of its training data and can repeat them almost word for word.",
+  "definition": "Memorization happens when a model keeps parts of its training data instead of only learning general patterns from it. Text that appeared many times, such as famous speeches or song lyrics, is most at risk. When the model then repeats it, this is called regurgitation. It matters for two reasons: private details can leak out, and long copied passages are evidence in copyright cases. Removing duplicates from training data and blocking outputs that match known texts reduce the problem but don't rule it out.",
+  "example": null,
+  "related": [
+    "overfitting",
+    "training-data",
+    "deduplication",
+    "ai-and-copyright",
+    "membership-inference"
+  ]
+}

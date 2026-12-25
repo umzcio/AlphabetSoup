@@ -1,0 +1,17 @@
+{
+  "slug": "imagenet",
+  "term": "ImageNet",
+  "acronym": null,
+  "category": "Data",
+  "short": "A huge collection of labeled photos whose yearly contest helped set off the deep learning boom.",
+  "definition": "ImageNet is a collection of more than 14 million photos, each labeled by people with what it shows. It was led by the computer scientist Fei-Fei Li and presented in 2009, when most researchers worked on better programs and few on better data. From 2010 a yearly contest asked programs to sort its pictures into 1,000 categories. In 2012 a neural network called AlexNet won by a wide margin, and the field turned to deep learning. The collection was later criticized for labels that described people in offensive ways, and many of those were removed.",
+  "example": null,
+  "related": [
+    "alexnet",
+    "computer-vision",
+    "dataset",
+    "deep-learning",
+    "data-labeling",
+    "mnist"
+  ]
+}

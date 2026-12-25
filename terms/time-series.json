@@ -1,0 +1,16 @@
+{
+  "slug": "time-series",
+  "term": "Time Series",
+  "acronym": null,
+  "category": "Data",
+  "short": "Data recorded in order over time, such as daily sales or hourly temperatures, often used for forecasting.",
+  "definition": "A time series is a sequence of measurements in which the order matters: heart rate by the second, electricity use by the hour, prices by the day. Such data often has a trend, a rhythm that repeats, and random noise, and forecasting (guessing what comes next) often starts by telling the three apart. One rule is special to it: a model must be tested on later data than it was trained on, because otherwise it peeks into the future. Methods range from simple averages to neural networks trained on many series at once.",
+  "example": null,
+  "related": [
+    "predictive-analytics",
+    "lstm",
+    "rnn",
+    "data-leakage",
+    "anomaly-detection"
+  ]
+}
