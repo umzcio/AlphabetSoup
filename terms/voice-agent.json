@@ -1,0 +1,16 @@
+{
+  "slug": "voice-agent",
+  "term": "Voice Agent",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "An AI agent you talk to out loud, often on the phone, that can answer questions and carry out tasks such as bookings.",
+  "definition": "A voice agent is software that holds a spoken conversation and acts on what you say. It either turns speech into text, lets a language model decide what to do, and reads out the reply, or handles sound directly in one model. Linked to a booking or ordering system, it can change an appointment or take a food order at any hour, so call centers, clinics, and restaurant drive-throughs use such agents. Noise, accents, and last-minute changes still cause mistakes, and many are set up to hand difficult calls to a person.",
+  "example": null,
+  "related": [
+    "customer-service-ai",
+    "full-duplex-voice",
+    "speech-to-speech",
+    "conversational-ai",
+    "voice-mode"
+  ]
+}

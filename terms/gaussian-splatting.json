@@ -1,0 +1,16 @@
+{
+  "slug": "gaussian-splatting",
+  "term": "Gaussian Splatting",
+  "acronym": "3DGS",
+  "category": "Multimodal",
+  "short": "Showing a real place in 3D as millions of soft colored blobs worked out from photos, fast enough to move around in live.",
+  "definition": "Gaussian splatting is a way of turning photos or video of a scene into a 3D model you can explore on screen. Each blob, called a Gaussian after the bell curve, has its own position, size, color, and transparency, and the computer draws a view by layering the blobs, or 'splatting' them. Unlike a NeRF, the finished model contains no neural network, so it is quick to draw. Published in 2023 by researchers in France and Germany, it is used in games, film, mapping, and checks on bridges, though some views show smears or blobs that pop in and out.",
+  "example": null,
+  "related": [
+    "nerf",
+    "3d-generation",
+    "computer-vision",
+    "digital-twin",
+    "world-model"
+  ]
+}

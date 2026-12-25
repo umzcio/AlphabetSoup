@@ -1,0 +1,16 @@
+{
+  "slug": "image-to-video",
+  "term": "Image-to-Video",
+  "acronym": "I2V",
+  "category": "Multimodal",
+  "short": "Turning a still picture into a short moving clip with AI, often guided by a written prompt.",
+  "definition": "Image-to-video is a way of making clips in which the AI starts from an image you supply and invents the movement that follows. The image usually becomes the first frame and fixes the subject, colors, and style, so the prompt only has to say what should move, such as 'the camera pulls back'. Tools such as Runway and Kling AI offer it, and it gives more control than starting from words alone. The movement is made up, so a clip made from a photo of a real person shows something that never happened and can be misused as a deepfake.",
+  "example": null,
+  "related": [
+    "text-to-video",
+    "video-generation",
+    "runway",
+    "kling-ai",
+    "deepfake"
+  ]
+}

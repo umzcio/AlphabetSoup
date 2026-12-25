@@ -1,0 +1,16 @@
+{
+  "slug": "ai-dubbing",
+  "term": "AI Dubbing",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "Translating the speech in a video into another language with AI, often keeping the speaker's own voice.",
+  "definition": "AI dubbing is a chain of three steps: turning speech into text, translating it, and reading it out in a synthetic voice timed to the picture. YouTube makes dubs automatically for many channels, marks them as auto-dubbed, and lets viewers switch back to the original sound. This opens up videos that nobody would have paid to dub, but names, idioms, and background noise can lead to errors. Voice actors fear for their work, and in December 2025 Amazon removed AI dubs of several anime series after viewers mocked them.",
+  "example": null,
+  "related": [
+    "voice-cloning",
+    "machine-translation",
+    "tts",
+    "speech-to-text",
+    "elevenlabs"
+  ]
+}

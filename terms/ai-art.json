@@ -1,0 +1,16 @@
+{
+  "slug": "ai-art",
+  "term": "AI Art",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "Pictures, music or writing made with generative AI, and a long argument over whether it counts as art.",
+  "definition": "AI art is usually made by describing what you want to a generator such as Midjourney or Stable Diffusion and then choosing and refining the results. Some artists use it as one tool among others. Many object to it, because models were often trained on artworks without asking, and because cheap AI images compete with paid work. An AI-made picture that won a prize at the Colorado State Fair in 2022 set off a heated debate. In the United States a work made entirely by AI can't be copyrighted, since the law protects only what people create.",
+  "example": null,
+  "related": [
+    "image-generation",
+    "midjourney",
+    "ai-and-copyright",
+    "human-authorship-requirement",
+    "nightshade"
+  ]
+}

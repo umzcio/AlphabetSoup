@@ -1,0 +1,17 @@
+{
+  "slug": "ai-avatar",
+  "term": "AI Avatar",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "A realistic computer-made person who speaks any text you type, common in training videos.",
+  "definition": "An AI avatar is a digital presenter that takes the place of a person on camera. You pick a ready-made one, describe one in words, or have your own face and voice copied, then type a script, and the software makes a video with matching lip movements, often in dozens of languages. Synthesia and HeyGen are well-known makers, and some avatars can also hold a live conversation. The method is close to that of a deepfake, so both firms require a person's consent before copying them. The name is also used for the stylized profile pictures that some apps make from selfies.",
+  "example": null,
+  "related": [
+    "deepfake",
+    "voice-cloning",
+    "tts",
+    "digital-replica",
+    "ai-dubbing",
+    "uncanny-valley"
+  ]
+}

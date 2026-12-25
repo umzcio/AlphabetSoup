@@ -1,0 +1,15 @@
+{
+  "slug": "style-transfer",
+  "term": "Style Transfer",
+  "acronym": null,
+  "category": "Multimodal",
+  "short": "Repainting a picture in the style of another one, such as turning a photo into a Van Gogh.",
+  "definition": "Style transfer takes two pictures and makes a third, with the content of one and the look of the other. It became popular after a 2015 paper showed that a network trained to recognize objects keeps 'what is in the picture' and 'how it is painted' partly separate, so that the two can be mixed. Phone apps such as Prisma soon offered it to everyone. Modern image generators do the same from a written request, which has sharpened the question of whether copying a living artist's style is fair.",
+  "example": null,
+  "related": [
+    "image-generation",
+    "cnn",
+    "ai-art",
+    "image-to-image"
+  ]
+}

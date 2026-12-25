@@ -1,0 +1,16 @@
+{
+  "slug": "nerf",
+  "term": "NeRF",
+  "acronym": "Neural Radiance Field",
+  "category": "Multimodal",
+  "short": "A neural network that learns a 3D scene from ordinary photos, so it can be viewed from new angles.",
+  "definition": "A NeRF, short for neural radiance field, stores one place or object inside a small neural network. Trained on photos taken from different spots, the network can tell how solid any point is and what color it has when seen from any side, and a program uses those answers to draw views that nobody photographed. The method was published in 2020 by researchers in California, and Google has used it for indoor views of restaurants and other places in Maps. Gaussian splatting, published in 2023, draws scenes much faster and is often used instead.",
+  "example": null,
+  "related": [
+    "gaussian-splatting",
+    "3d-generation",
+    "neural-network",
+    "depth-estimation",
+    "computer-vision"
+  ]
+}
