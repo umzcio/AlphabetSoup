@@ -3,8 +3,8 @@
   "term": "HBM4",
   "acronym": null,
   "category": "Hardware & Systems",
-  "short": "The newest generation of high-bandwidth memory, with a wider connection to the chip for even faster AI data feeding.",
-  "definition": "HBM4 is the latest generation of High Bandwidth Memory, the stacked memory chips that sit next to AI accelerators and feed them data. Finalized as an industry standard in 2025, it widens the interface between the memory stack and the processor compared to HBM3E, which pushes bandwidth per stack past two terabytes per second and raises capacity per stack. Memory suppliers began high-volume production of HBM4 through 2026 to supply next-generation AI platforms such as NVIDIA's Rubin, since a GPU's achievable training and inference speed is often limited by how fast memory can supply it with numbers rather than by raw compute power.",
+  "short": "A generation of high-bandwidth memory with a wider chip connection for faster AI data feeding, now being followed by HBM4E and HBM5.",
+  "definition": "HBM4 is a generation of High Bandwidth Memory, the stacked memory chips that sit next to AI accelerators and feed them data. Finalized as an industry standard in 2025, it widens the interface between the memory stack and the processor compared to HBM3E, which pushes bandwidth per stack past two terabytes per second and raises capacity per stack. Memory suppliers ramped up HBM4 production through 2026 to supply AI platforms such as NVIDIA's Rubin, but by mid-2026 they had already begun sampling the faster, higher-capacity HBM4E update, and an early HBM5 prototype was unveiled the same year, with mass production not expected before 2028. A GPU's achievable training and inference speed is often limited by how fast memory can supply it with numbers rather than by raw compute power, which is why each new HBM generation matters so much to AI hardware makers.",
   "example": null,
-  "related": ["hbm", "hbm3", "memory-bandwidth", "nvidia-rubin"]
+  "related": ["hbm", "hbm3", "hbm4e", "memory-bandwidth", "nvidia-rubin"]
 }
